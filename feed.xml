@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:34:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:05:05 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>¿Es un delito guardar semillas? Patentes, Monsanto, Bayer y el derecho a guardar semilla</title>
+      <link>https://mundomag.fyi/articulos/semillas-patentadas-monsanto-bayer.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/semillas-patentadas-monsanto-bayer.html</guid>
+      <description>Dos sentencias, una fusión de 63.000 millones y tratados comerciales: qué es verdad y qué es mito sobre Monsanto, Bayer y la prohibición de guardar semillas.</description>
+      <category>sistema-alimentario</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO)</title>
       <link>https://mundomag.fyi/articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://mundomag.fyi/articulos/grusch-el-hombre-que-cambio-todo.html</guid>
       <description>David Grusch pasó de oficial de inteligencia en las sombras al Capitolio. Sus declaraciones sobre craft no humanos son el punto de no retorno en el debate UAP.</description>
       <category>documentos</category>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El mito del Primer Contacto — Parte 1</title>
-      <link>https://mundomag.fyi/articulos/hollywood-et-p1.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/hollywood-et-p1.html</guid>
-      <description>Hollywood construyó el guión del primer contacto antes que ningún gobierno. De Méliès a Spielberg: cómo el cine programó lo que el mundo espera ver.</description>
-      <category>cultura</category>
       <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
