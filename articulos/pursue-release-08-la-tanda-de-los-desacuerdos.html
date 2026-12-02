@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<!-- MM-META
+slug: pursue-release-08-la-tanda-de-los-desacuerdos
+titulo: PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO)
+categoria: documentos
+blurb: La Release 08 de war.gov/UFO (20 nov 2026) trae un radar a Mach 2,5 con su propia salvedad, un plan de bóveda que la DIA no apoyó y una CIA de 1952 que cambia de idea en dos meses. Repasamos quién discute con quién en los 43 archivos.
+fecha: 2026-11-27
+formato: ranking-editorial-v1
+actualizado: 2026-11-27 — cobertura de Release 08 (20 nov 2026)
+-->
+<html lang="es" data-page="pursue-release08">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO) · Mundo Maravilloso</title>
+  <meta name="description" content="La Release 08 de PURSUE son 43 archivos en los que casi nadie coincide: un radar a Mach 2,5 con salvedad, la bóveda de BAASS que la DIA no apoyó y la CIA de 1952. Qué se puede comprobar y qué no.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../css-articulos.css">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8483516296039231"
+       crossorigin="anonymous"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LRSJ1EYEPD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LRSJ1EYEPD');
+  </script>
+
+  <style>
+    /* ══════════════════════════════════════════════════════════════════
+       RESET + BASE
+       ══════════════════════════════════════════════════════════════════ */
+    *{ box-sizing:border-box; }
+    html[data-page="pursue-release08"]{
+      --ink:        #0d0d0f;
+      --ink-mid:    #161619;
+      --ink-soft:   #1e1e23;
+      --paper:      #f5f0e8;
+      --gold:       #c9a84c;
+      --gold-light: #e8c97a;
+      --ice:        #8fd3d8;
+      --violet:     #9a8cf0;
+      --red:        #c0392b;
+      --muted:      #6b6b7a;
+      --border:     rgba(201,168,76,0.16);
+    }
+    html[data-page="pursue-release08"] body{
+      background:var(--ink); color:var(--paper); margin:0;
+      font-family:"Source Serif 4",Georgia,serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{ color:inherit; }
+
+    /* ══════════════════════════════════════════════════════════════════
+       HERO — fotografía de fondo + franja de datos debajo
+       ══════════════════════════════════════════════════════════════════ */
+    .hero-brief{
+      position:relative; min-height:78svh; overflow:hidden;
+      display:flex; align-items:flex-end; background:#08090a;
+    }
+    .hero-brief-bg{
+      position:absolute; inset:0; z-index:0;
+      background-image:
+        linear-gradient(rgba(3,3,3,0.05), rgba(3,3,3,0.05)),
+        radial-gradient(ellipse at 72% 28%, rgba(143,211,216,0.20), transparent 55%), url('hero/8rel.jpg'), linear-gradient(160deg,#10131a,#08090a);
+      background-size:cover; background-position:center 42%;
+    }
+    .hero-brief::after{
+      content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+      background:linear-gradient(to top, var(--ink) 0%, rgba(13,13,15,0.92) 20%, rgba(13,13,15,0.5) 50%, rgba(13,13,15,0.15) 75%, transparent 100%);
+    }
+    .hero-brief-stamp{
+      position:absolute; top:2.25rem; right:2.25rem; z-index:2;
+      font-family:"JetBrains Mono",monospace; font-size:0.58rem; letter-spacing:0.14em;
+      color:var(--gold-light); border:1px solid rgba(201,168,76,0.45);
+      padding:0.4rem 0.75rem; text-transform:uppercase; background:rgba(8,9,10,0.5);
+    }
+    .hero-brief-credit{
+      position:absolute; bottom:1rem; right:clamp(1.5rem,6vw,5rem); z-index:2;
+      font-family:"JetBrains Mono",monospace; font-size:0.52rem; letter-spacing:0.04em;
+      color:rgba(245,240,232,0.4); text-align:right;
+    }
+    .hero-brief-eyebrow{
+      display:inline-flex; align-items:center; gap:0.65rem;
+      font-family:"JetBrains Mono",monospace; font-size:0.62rem;
+      letter-spacing:0.32em; text-transform:uppercase; color:var(--ice);
+      margin-bottom:1.5rem; max-width:1040px; margin-left:auto; margin-right:auto;
+    }
+    .hero-brief-inner{ position:relative; z-index:2; max-width:1040px; margin:0 auto; width:100%; padding:0 clamp(1.5rem,6vw,5rem) 4rem; }
+    .hero-brief-eyebrow::before{ content:""; width:22px; height:1px; background:var(--ice); }
+    .hero-brief-title{
+      font-family:"Audiowide",sans-serif;
+      font-size:clamp(1.9rem,5vw,3.6rem);
+      font-weight:900; line-height:1.1; letter-spacing:-0.01em;
+      color:var(--paper); max-width:900px; text-shadow:0 4px 40px rgba(0,0,0,0.55);
+    }
+    .hero-brief-title .accent{ color:var(--gold-light); }
+    .hero-brief-subtitle{
+      font-family:"Space Grotesk",sans-serif; font-weight:500;
+      font-size:clamp(1rem,1.7vw,1.18rem); color:rgba(245,240,232,0.85);
+      max-width:66ch; margin-top:1.25rem; line-height:1.6;
+    }
+    .hero-brief-meta{
+      display:flex; flex-wrap:wrap; align-items:center; gap:0.9rem;
+      margin-top:1.9rem;
+      font-family:"JetBrains Mono",monospace; font-size:0.62rem;
+      letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.55);
+    }
+    .hero-brief-meta .dot{ width:3px; height:3px; border-radius:50%; background:var(--muted); }
+    .hero-brief-meta .tag{
+      color:var(--gold-light); border:1px solid rgba(201,168,76,0.35);
+      padding:0.3rem 0.65rem; border-radius:2px; letter-spacing:0.12em;
+    }
+    @media (max-width:600px){ .hero-brief-stamp{ display:none; } }
+
+    .hero-ticker{
+      position:relative; display:flex; flex-wrap:wrap;
+      max-width:1040px; margin:0 auto; padding:0 clamp(1.5rem,6vw,5rem);
+      border-top:1px solid var(--border); border-left:1px solid var(--border);
+      background:var(--ink);
+    }
+    .ticker-item{
+      flex:1 1 148px; padding:1.35rem 1.5rem;
+      border-right:1px solid var(--border); border-bottom:1px solid var(--border);
+    }
+    .ticker-val{ display:block; font-family:"Audiowide",sans-serif; font-size:1.5rem; color:var(--gold-light); }
+    .ticker-val.dim{ color:var(--muted); }
+    .ticker-label{ display:block; margin-top:0.35rem; font-family:"JetBrains Mono",monospace; font-size:0.55rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+
+    /* ══════════════════════════════════════════════════════════════════
+       LEAD + CONTEXTO
+       ══════════════════════════════════════════════════════════════════ */
+    .article{ max-width:820px; margin:0 auto; padding:0 2rem 6rem; }
+
+    .kicker-line{
+      display:flex; align-items:center; gap:0.75rem; max-width:720px; margin:4rem auto 1.25rem; padding:0 2rem;
+      font-family:"JetBrains Mono",monospace; font-size:0.6rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted);
+    }
+    .kicker-line::after{ content:""; flex:1; height:1px; background:var(--border); }
+
+    .lead-section{ max-width:720px; margin:0 auto; padding:0 2rem; }
+    .lead-section p{ font-size:1.1rem; color:rgba(245,240,232,0.85); line-height:1.85; margin-bottom:1.25rem; }
+
+    .context-strip{
+      max-width:820px; margin:2rem auto 3rem; padding:0 2rem;
+      display:grid; grid-template-columns:1fr 1fr; gap:1.25rem;
+    }
+    .context-card{ border:1px solid var(--border); background:var(--ink-mid); padding:1.5rem 1.75rem; }
+    .context-card .tag{ font-family:"JetBrains Mono",monospace; font-size:0.55rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--violet); margin-bottom:0.65rem; display:block; }
+    .context-card h4{ font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1rem; color:var(--paper); margin:0 0 0.6rem; }
+    .context-card p{ font-size:0.92rem; color:rgba(245,240,232,0.72); line-height:1.65; margin:0; }
+    @media (max-width:680px){ .context-strip{ grid-template-columns:1fr; } }
+
+    /* ══════════════════════════════════════════════════════════════════
+       RANKING
+       ══════════════════════════════════════════════════════════════════ */
+    .rank-head{ max-width:720px; margin:0 auto; padding:1rem 2rem 0.5rem; }
+    .rank-head p{ font-size:1.02rem; color:var(--muted); line-height:1.75; }
+
+    .rank-list{ max-width:820px; margin:1rem auto 0; padding:0 2rem; }
+    .rank-item{
+      display:grid; grid-template-columns:88px 1fr; gap:1.5rem;
+      padding:2.5rem 0; border-bottom:1px solid var(--border);
+    }
+    .rank-item:last-child{ border-bottom:none; }
+    .rank-num{ font-family:"Audiowide",sans-serif; font-size:2.4rem; line-height:1; color:var(--muted); }
+    .rank-item.top .rank-num{ color:var(--gold-light); }
+    .rank-body h3{ font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1.22rem; color:var(--paper); line-height:1.35; margin:0 0 0.75rem; }
+    .rank-chip{
+      display:inline-block; font-family:"JetBrains Mono",monospace; font-size:0.56rem;
+      letter-spacing:0.1em; text-transform:uppercase; color:var(--ice);
+      border:1px solid rgba(143,211,216,0.35); padding:0.25rem 0.6rem; margin-bottom:0.9rem;
+    }
+    .rank-body p{ font-size:0.98rem; line-height:1.78; color:rgba(245,240,232,0.82); margin-bottom:1rem; }
+    .rank-body p:last-child{ margin-bottom:0; }
+    .rank-body p strong{ color:var(--paper); }
+
+    .rank-photo{ margin:1.1rem 0 1.25rem; }
+    .rank-photo img{ width:100%; display:block; border:1px solid var(--border); background:var(--ink-mid); aspect-ratio:16/10; object-fit:cover; }
+    .rank-photo-caption{ font-family:"JetBrains Mono",monospace; font-size:0.62rem; line-height:1.6; color:var(--muted); margin-top:0.6rem; letter-spacing:0.01em; }
+    .rank-photo-caption .src-tag{ display:inline-block; margin-top:0.35rem; font-size:0.56rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-light); border:1px solid rgba(201,168,76,0.3); padding:0.15rem 0.5rem; }
+
+    .rank-photo-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1.1rem 0 1.25rem; }
+    .rank-photo-grid img{ width:100%; display:block; border:1px solid var(--border); background:var(--ink-mid); aspect-ratio:4/3; object-fit:cover; }
+    .rank-photo-grid .rank-photo-caption{ margin-top:0.5rem; }
+    @media (max-width:560px){ .rank-photo-grid{ grid-template-columns:1fr; } }
+
+    .doc-facsimile{ border:1px solid var(--border); background:var(--ink-mid); padding:1.5rem 1.75rem; margin:1.1rem 0 1.25rem; }
+    .doc-facsimile-head{ display:flex; justify-content:space-between; align-items:center; gap:1rem; font-family:"JetBrains Mono",monospace; font-size:0.54rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:1.1rem; padding-bottom:0.85rem; border-bottom:1px dashed var(--border); }
+    .doc-facsimile-head .stamp{ color:#e0776a; border:1px solid rgba(192,57,43,0.5); padding:0.2rem 0.55rem; white-space:nowrap; }
+    .doc-lines{ display:flex; flex-direction:column; gap:0.55rem; }
+    .doc-line{ height:7px; border-radius:1px; background:rgba(245,240,232,0.14); }
+    .doc-line.redacted{ background:repeating-linear-gradient(45deg, rgba(192,57,43,0.4), rgba(192,57,43,0.4) 4px, rgba(192,57,43,0.18) 4px, rgba(192,57,43,0.18) 8px); }
+    .doc-facsimile-note{ margin-top:1rem; font-size:0.72rem; color:var(--muted); font-style:italic; }
+
+    .audio-wave{ border:1px solid var(--border); background:var(--ink-mid); padding:1.5rem 1.75rem; margin:1.1rem 0 1.25rem; }
+    .audio-wave-head{ display:flex; justify-content:space-between; align-items:center; gap:1rem; font-family:"JetBrains Mono",monospace; font-size:0.54rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:1.1rem; padding-bottom:0.85rem; border-bottom:1px dashed var(--border); }
+    .audio-wave-head .stamp{ color:var(--ice); border:1px solid rgba(143,211,216,0.4); padding:0.2rem 0.55rem; white-space:nowrap; }
+    .wave-bars{ display:flex; align-items:flex-end; gap:3px; height:56px; }
+    .wave-bars span{ flex:1; background:var(--ice); opacity:0.55; border-radius:1px; }
+    .audio-wave-note{ margin-top:1rem; font-size:0.72rem; color:var(--muted); font-style:italic; }
+
+    .img-placeholder{
+      border:1px dashed rgba(245,240,232,0.28); background:var(--ink-mid);
+      aspect-ratio:16/10; display:flex; flex-direction:column; align-items:center; justify-content:center;
+      text-align:center; gap:0.65rem; padding:1.5rem; margin:1.1rem 0 1.25rem;
+    }
+    .img-placeholder .ph-icon{ font-size:1.7rem; opacity:0.4; }
+    .img-placeholder .ph-label{ font-family:"JetBrains Mono",monospace; font-size:0.62rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .img-placeholder .ph-hint{ font-family:"JetBrains Mono",monospace; font-size:0.58rem; color:rgba(245,240,232,0.42); max-width:44ch; line-height:1.65; }
+
+    .opinion-box{ border:1px solid var(--border); border-left:2px solid var(--violet); background:rgba(154,140,240,0.06); padding:1.5rem 1.75rem; margin:1.25rem 0; }
+    .opinion-box .op-label{ font-family:"JetBrains Mono",monospace; font-size:0.54rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--violet); margin-bottom:0.85rem; }
+    .opinion-box p{ font-size:0.96rem; line-height:1.75; color:rgba(245,240,232,0.85); margin:0 0 0.85rem; }
+    .opinion-box p:last-child{ margin-bottom:0; }
+    .opinion-box footer{ margin-top:0.9rem; font-family:"JetBrains Mono",monospace; font-size:0.55rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); }
+
+    .quote-doc{
+      border-left:2px solid var(--ice); background:rgba(143,211,216,0.05);
+      padding:1.1rem 1.5rem; margin:1rem 0 1.25rem;
+    }
+    .quote-doc p{ font-style:italic; font-size:0.98rem; color:rgba(245,240,232,0.85); line-height:1.65; margin:0; }
+    .quote-doc footer{ margin-top:0.6rem; font-family:"JetBrains Mono",monospace; font-size:0.55rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); }
+
+    .quote-official{
+      max-width:720px; margin:3rem auto; padding:0 2rem;
+    }
+    .quote-official-inner{ border:1px solid var(--border); border-left:2px solid var(--gold); padding:1.75rem 2rem; background:var(--ink-mid); }
+    .quote-official-label{ font-family:"JetBrains Mono",monospace; font-size:0.56rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-light); margin-bottom:0.9rem; }
+    .quote-official p{ font-size:1rem; color:rgba(245,240,232,0.85); line-height:1.75; margin:0 0 0.9rem; }
+    .quote-official footer{ font-family:"JetBrains Mono",monospace; font-size:0.58rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); }
+
+    /* ══════════════════════════════════════════════════════════════════
+       VEREDICTO + CIFRAS
+       ══════════════════════════════════════════════════════════════════ */
+    .verdict-grid{
+      max-width:820px; margin:1rem auto 3rem; padding:0 2rem;
+      display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;
+    }
+    .verdict-col{ border:1px solid var(--border); padding:1.6rem 1.85rem; }
+    .verdict-col.change{ border-top:3px solid var(--ice); }
+    .verdict-col.same{ border-top:3px solid var(--red); }
+    .verdict-col h4{ font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:0.98rem; color:var(--paper); margin:0 0 1.1rem; }
+    .verdict-col ul{ list-style:none; margin:0; padding:0; }
+    .verdict-col li{
+      font-size:0.92rem; color:rgba(245,240,232,0.78); line-height:1.6;
+      padding:0.6rem 0 0.6rem 1.15rem; border-bottom:1px solid rgba(201,168,76,0.08); position:relative;
+    }
+    .verdict-col li:last-child{ border-bottom:none; }
+    .verdict-col li::before{ content:"—"; position:absolute; left:0; color:var(--muted); }
+    @media (max-width:680px){ .verdict-grid{ grid-template-columns:1fr; } }
+
+    .facts-band{ max-width:820px; margin:0 auto 3rem; padding:0 2rem; }
+    .facts-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--border); border:1px solid var(--border); }
+    .fact-card{ background:var(--ink-mid); padding:1.5rem 1rem; text-align:center; }
+    .fact-val{ display:block; font-family:"Audiowide",sans-serif; font-size:1.55rem; color:var(--gold-light); }
+    .fact-label{ display:block; margin-top:0.4rem; font-family:"JetBrains Mono",monospace; font-size:0.52rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+    .facts-note{ font-family:"JetBrains Mono",monospace; font-size:0.6rem; letter-spacing:0.02em; color:var(--muted); line-height:1.7; margin-top:1rem; opacity:0.85; }
+
+    /* ══════════════════════════════════════════════════════════════════
+       CIERRE, FUENTES, RELACIONADOS
+       ══════════════════════════════════════════════════════════════════ */
+    .closing-note{ max-width:720px; margin:0 auto 3.5rem; padding:0 2rem; }
+    .closing-note p{ font-size:1.04rem; color:rgba(245,240,232,0.8); line-height:1.85; }
+
+    .sources-mini{ max-width:720px; margin:0 auto; padding:0 2rem; }
+    .sources-mini ol{ margin:0; padding-left:1.35rem; counter-reset:none; }
+    .sources-mini li{ font-size:0.9rem; color:rgba(245,240,232,0.72); line-height:1.75; margin-bottom:0.85rem; }
+    .sources-mini li:last-child{ margin-bottom:0; }
+    .sources-mini strong{ color:var(--paper); font-family:"Space Grotesk",sans-serif; }
+
+    .see-also{ max-width:820px; margin:4.5rem auto 0; padding:0 2rem; }
+    .see-also-label{ font-family:"JetBrains Mono",monospace; font-size:0.58rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted); margin-bottom:1.5rem; padding-bottom:1rem; border-bottom:1px solid var(--border); }
+    .see-also-grid{ display:grid; gap:1rem; }
+    .see-also-card{ display:block; border:1px solid var(--border); padding:1.25rem 1.5rem; text-decoration:none; transition:border-color 0.2s; }
+    .see-also-card:hover{ border-color:var(--gold); }
+    .see-also-cat{ font-family:"JetBrains Mono",monospace; font-size:0.52rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--violet); margin-bottom:0.6rem; }
+    .see-also-title{ font-family:"Space Grotesk",sans-serif; font-size:0.95rem; font-weight:600; color:var(--paper); line-height:1.4; }
+
+    @media (max-width:600px){
+      .article{ padding:0 1.25rem 4rem; }
+      .kicker-line, .lead-section, .context-strip, .rank-head, .rank-list, .quote-official, .verdict-grid, .facts-band, .closing-note, .sources-mini, .see-also{ padding-left:0; padding-right:0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a href="../" class="site-nav-logo">Mundo Maravilloso</a>
+    <div class="site-nav-sep"></div>
+    <div class="site-nav-articles">
+      <a href="../articulos.html" class="site-nav-link">Artículos</a>
+      <a href="../seguimientos/3i-atlas.html" class="site-nav-link">3I/ATLAS</a>
+      <a href="../seguimientos/uap.html" class="site-nav-link">UAP WATCH</a>
+      <a href="../seguimientos/pursue-releases.html" class="site-nav-link active">PURSUE</a>
+      <a href="../seguimientos/voyager-1.html" class="site-nav-link">VOYAGER 1</a>
+      <a href="../seguimientos/hitos-medicos.html" class="site-nav-link">HITOS MÉDICOS</a>
+      <a href="../glosario.html" class="site-nav-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
+    </div>
+    <button class="site-nav-hamburger" id="navHamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDrawer">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <line x1="2" y1="5" x2="18" y2="5"/><line x1="2" y1="10" x2="18" y2="10"/><line x1="2" y1="15" x2="18" y2="15"/>
+      </svg>
+    </button>
+  </div>
+  <div class="site-nav-drawer" id="navDrawer">
+    <a href="../articulos.html" class="drawer-link">Artículos</a>
+    <a href="../seguimientos/3i-atlas.html" class="drawer-link">3I/ATLAS</a>
+    <a href="../seguimientos/uap.html" class="drawer-link">UAP WATCH</a>
+    <a href="../seguimientos/pursue-releases.html" class="drawer-link">PURSUE</a>
+    <a href="../seguimientos/voyager-1.html" class="drawer-link">VOYAGER 1</a>
+    <a href="../seguimientos/hitos-medicos.html" class="drawer-link">HITOS MÉDICOS</a>
+    <a href="../glosario.html" class="drawer-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
+  </div>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero-brief">
+  <div class="hero-brief-bg"></div>
+  <div class="hero-brief-stamp">Release 08 · 20 nov</div>
+  <!-- hero: sustituir el degradado por una imagen propia si se desea -->
+  <div class="hero-brief-inner">
+    <div class="hero-brief-eyebrow">Mundo Maravilloso · PURSUE · Análisis</div>
+    <h1 class="hero-brief-title">RELEASE 08: <span class="accent">LA TANDA DE LOS DESACUERDOS</span></h1>
+    <p class="hero-brief-subtitle">La octava tanda de PURSUE (20 de noviembre de 2026) son 43 archivos en los que casi nadie está de acuerdo con nadie: una traza de radar a Mach 2,5 con la salvedad escrita en la misma página, un senador al que la DIA le dijo que no, una CIA que cambió de idea en dos meses y un ingeniero de Lockheed contra la Fuerza Aérea. Vamos caso por caso a ver quién discute con quién.</p>
+    <div class="hero-brief-meta">
+      <span>La Redacción</span><span class="dot"></span>
+      <span>27 noviembre 2026</span><span class="dot"></span>
+      <span>~10 min de lectura</span>
+    </div>
+  </div>
+</section>
+<div class="hero-ticker">
+    <div class="ticker-item"><span class="ticker-val">43</span><span class="ticker-label">Archivos nuevos</span></div>
+    <div class="ticker-item"><span class="ticker-val">6</span><span class="ticker-label">Memorandos de la CIA (1952)</span></div>
+    <div class="ticker-item"><span class="ticker-val">3</span><span class="ticker-label">Videos de CENTCOM</span></div>
+    <div class="ticker-item"><span class="ticker-val">84 s</span><span class="ticker-label">Traza de radar de 2023</span></div>
+    <div class="ticker-item"><span class="ticker-val">538</span><span class="ticker-label">Páginas del informe de BAASS</span></div>
+    <div class="ticker-item"><span class="ticker-val dim">0</span><span class="ticker-label">Restos o muestras</span></div>
+</div>
+
+<!-- ══════════ ARTÍCULO ══════════ -->
+<main class="article">
+
+  <div class="kicker-line">// De qué va esta tanda</div>
+  <div class="lead-section">
+    <p>La octava entrega de PURSUE salió el viernes 20 de noviembre con 43 archivos: 40 PDF y tres videos, los tres del Comando Central de EE. UU. (CENTCOM) en Medio Oriente. Cuatro cosas van a ocupar los titulares: una traza de radar a Mach 2,5, el informe completo de Kelly Johnson de 1953, el plan de una bóveda subterránea para guardar «material exótico» y seis memorandos de la CIA de 1952. Las cuatro están en el portal y ninguna cierra el tema.</p>
+    <p>Esta vez nos fijamos en otra cosa: con quién discute cada documento. Casi todos discuten con alguien. La ficha del radar lleva su propia salvedad. Un senador pidió secreto máximo para un programa y la agencia que lo pagaba contestó que no hacía falta. La CIA pasó de vigilar sin hacer ruido a hablar de guerra psicológica en dos meses. A Kelly Johnson, que vio un objeto oscuro sobre su rancho, la Fuerza Aérea le archivó una nube.</p>
+    <p>Por eso la tanda no se parece a las anteriores, que eran más bien testimonios sueltos. Aquí hay gente con firma y cargo diciéndose que no. Ordenamos los seis casos de más a menos peso, según nuestro criterio, y a cada uno le hacemos la misma pregunta: ¿quién tiene la última palabra? Casi siempre, nadie.</p>
+  </div>
+
+  <div class="context-strip">
+    <div class="context-card">
+      <span class="tag">// Lo que sí es nuevo</span>
+      <h4>El primer análisis de un radar</h4>
+      <p>Según Marik von Rennenkampff, ex funcionario de Estado y Defensa citado por NewsNation, es la primera pieza del archivo que analiza trazas de radar. Los tres videos son los únicos archivos de imagen en movimiento de esta tanda.</p>
+    </div>
+    <div class="context-card">
+      <span class="tag">// Lo que ya circulaba</span>
+      <h4>El informe de la bóveda estaba en internet</h4>
+      <p>CBS recuerda que una copia del informe de BAASS circuló en la red el año pasado. Lo que cambia es que ahora lo publica el propio Pentágono, que no es poca cosa, pero tampoco es un descubrimiento.</p>
+    </div>
+  </div>
+
+  <div class="kicker-line">// Seis desacuerdos</div>
+  <div class="rank-head">
+    <p>Seis expedientes de la Release 08 con su código de archivo, de más a menos peso. Los números son solo de orden, no de ranking oficial. Cuando un dato viene de un solo medio, lo decimos.</p>
+  </div>
+
+  <div class="rank-list">
+
+    <div class="rank-item top">
+      <div class="rank-num">01</div>
+      <div class="rank-body">
+        <h3>Un radar a Mach 2,5 con la salvedad escrita en la misma página</h3>
+        <span class="rank-chip">DOW-UAP-D165 · radar civil · 2023</span>
+        <div class="rank-photo">
+          <img src="images/DOW-UAP-D165.jpg" alt="Diapositiva de AARO sobre ocho detecciones de radar en 84 segundos sobre el oeste de Estados Unidos en 2023." loading="lazy" style="aspect-ratio:auto;object-fit:contain">
+          <p class="rank-photo-caption">Diapositiva de AARO sobre la traza de radar de 2023 (DOW-UAP-D165): ocho detecciones en 84 segundos.<br><span class="src-tag">Documento oficial war.gov/UFO</span></p>
+        </div>
+        <p>Es la pieza más reciente de la parte dura de la tanda y, según Von Rennenkampff, la primera del archivo con análisis de radar. Un radar civil de vigilancia aérea en el oeste de EE. UU. registró ocho detecciones en 84 segundos, a una altitud estimada de entre 55.000 y 70.000 pies (de 16.760 a 21.300 metros). Si todas fueran un solo objeto, la distancia entre puntos suma unas 38,5 millas (62 km), lo que da una velocidad media mínima sobre el suelo de 1.650 mph: unos 2.700 km/h, o Mach 2,5 a esa altura. Tras unos 48 segundos hay además un cambio de rumbo aparente de 39 grados en sentido antihorario.</p>
+        <p>Todo depende de ese «si». La propia diapositiva explica que el radar barre cada 12 segundos y que eso no alcanza para asegurar que las ocho detecciones sean del mismo objeto ni que formen una traza continua. AARO deja la naturaleza y el origen sin resolver porque los datos no alcanzan. Avi Loeb dijo en NewsNation que podrían ser varios objetos.</p>
+        <p>Hicimos una cuenta nuestra, que la diapositiva no incluye: siete intervalos de 12 segundos suman justo 84, así que las ocho detecciones encajan con una por barrido. Eso es coherente con un solo objeto muy rápido y también con ocho cosas distintas que pasaron por ahí. Lo que habría zanjado la discusión son los datos crudos del radar, y en lo que hemos revisado no aparecen.</p>
+      </div>
+    </div>
+
+    <div class="rank-item top">
+      <div class="rank-num">02</div>
+      <div class="rank-body">
+        <h3>Un senador pidió secreto máximo y la DIA contestó que no hacía falta</h3>
+        <span class="rank-chip">DOW-UAP-D172 · D182 a D188 · 2008–2010</span>
+        <div class="rank-photo">
+          <img src="images/DOW-UAP-D183.jpg" alt="Primera página de la carta del senador Harry Reid del 24 de junio de 2009 sobre el programa AAWSAP." loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff">
+          <p class="rank-photo-caption">Carta del senador Harry Reid del 24 de junio de 2009 (DOW-UAP-D183), con la que pidió poner parte del programa bajo acceso especial restringido.<br><span class="src-tag">Documento oficial war.gov/UFO</span></p>
+        </div>
+        <p>AAWSAP fue el programa de la DIA que el Congreso financió con 10 millones de dólares en el año fiscal 2008, por impulso de los senadores Harry Reid y Daniel Inouye. BAASS, la empresa de Robert Bigelow, fue la única que se presentó al concurso y firmó el contrato en septiembre de 2008. De sus papeles ya vimos una buena parte en las Releases 06 y 07. Esta tanda trae el informe de diez meses de BAASS, del 30 de julio de 2009 y con 538 páginas, y con él, por fin, el lado del gobierno.</p>
+        <p>El informe describe la bóveda que contamos en la Release 07 a partir de la lectura de Leonard David: unos 465 m² (5.000 pies cuadrados) bajo entre 4,5 y 6 metros de tierra, muros de casi un metro y una puerta de acero gruesa, en las instalaciones de Bigelow en North Las Vegas. Era para guardar hardware y muestras biológicas que BAASS quería conseguir de empresas o de particulares, incluso en Brasil, y lo que el texto llama «material o tejido exótico». Según CBS, no hay registro público de que se construyera y los informes posteriores de BAASS ni la mencionan.</p>
+        <p>Mientras tanto, el 24 de junio de 2009, Reid le escribió al subsecretario de Defensa William Lynn para pedirle que partes del programa pasaran a un régimen de acceso especial restringido: decía que ya había producido hallazgos «altamente sensibles» y no convencionales. La DIA dijo que no el 13 de noviembre de 2009. Según la carta de su subdirectora, Letitia Long, los documentos del primer año eran todos públicos porque el contratista no había montado una instalación segura, y ella no conocía ningún informe tan sensible como para pedir protección extra. En diciembre de 2010, un memorando de la DIA hizo cuentas: 10 millones en 2008 y otros 12 en el año fiscal 2010, 26 informes en la primera fase y 12 más después, y un juicio de «poco valor» para la agencia. El programa terminó en 2012.</p>
+        <p>Hay una lectura que salta a la vista, aunque ningún documento la hace: la DIA dice que no había instalación segura, y BAASS diseñaba una enterrada. Es una lectura nuestra y la damos como tal.</p>
+      </div>
+    </div>
+
+    <div class="rank-item">
+      <div class="rank-num">03</div>
+      <div class="rank-body">
+        <h3>La CIA de 1952: de vigilar sin hacer ruido a la guerra psicológica en dos meses</h3>
+        <span class="rank-chip">CIA-UAP-D024 a D029 · agosto–octubre de 1952</span>
+        <div class="rank-photo">
+          <img src="images/CIA-UAP-D028.jpg" alt="Primera página del memorando de S. Q. Reber sobre cuestiones de seguridad nacional relacionadas con los platillos voladores, 1952." loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff">
+          <p class="rank-photo-caption">Memorando de S. Q. Reber sobre seguridad nacional y «platillos voladores» (CIA-UAP-D028), octubre de 1952.<br><span class="src-tag">Documento oficial war.gov/UFO</span></p>
+        </div>
+        <p>Seis memorandos de la CIA cubren la segunda mitad de 1952, después del aumento de reportes de julio. El 1 de agosto, Edward Tauss, de la Oficina de Inteligencia Científica, escribe que la Fuerza Aérea tenía entre 1.000 y 2.000 reportes, muchos falsos o explicados, y que menos de 100 eran creíbles y seguían sin explicación. Recomienda seguir el asunto junto a la Fuerza Aérea y no mostrar el interés de la CIA en público. Trece días después, la oficina cuenta unos 1.500 reportes desde 1947, 250 de ellos solo en julio de 1952, y alrededor de un 20 % sin explicar. Es la misma proporción que dio el capitán Ruppelt en su presentación de marzo, que salió en la Release 06.</p>
+        <p>En octubre el tono cambia. Un borrador del director de la CIA, Walter B. Smith, dirigido a la Junta de Estrategia Psicológica, plantea que los reportes podrían importar para la guerra psicológica y propone un programa de investigación central. El memorando de Reber del 13 de octubre lista las preguntas que importaban: qué sabían los soviéticos, si podían aprovechar el fenómeno y qué podían hacerle los reportes al sistema de alerta de EE. UU. A fines de 1952 hay además una solicitud para reunir un panel de científicos, el que dio lugar al informe de la Release 03.</p>
+        <p>Aquí están las dos frases que van a circular. Reber escribe que es demasiado pronto para que los planificadores de guerra psicológica empiecen a pensar cómo usar «platillos voladores» estadounidenses contra el enemigo. Y que una evaluación nacional de inteligencia debería preceder a cualquier política pública pensada para reducir o frenar la preocupación del público. Se pueden leer como prueba de que había algo que ocultar. También como una oficina que ve 250 reportes en un mes y quiere ordenar los pasos antes de hablar. Los documentos, solos, no deciden entre una lectura y otra.</p>
+      </div>
+    </div>
+
+    <div class="rank-item">
+      <div class="rank-num">04</div>
+      <div class="rank-body">
+        <h3>Kelly Johnson vio un objeto oscuro en 1953 y la Fuerza Aérea archivó una nube</h3>
+        <span class="rank-chip">DOW-UAP-D206 · 16 de diciembre de 1953</span>
+        <div class="rank-photo">
+          <img src="images/DOW-UAP-D206.jpg" alt="Bocetos de Kelly Johnson del objeto observado cerca de Agoura, California, el 16 de diciembre de 1953." loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff">
+          <p class="rank-photo-caption">Bocetos del objeto incluidos en el informe de Johnson (DOW-UAP-D206).<br><span class="src-tag">Documento oficial war.gov/UFO</span></p>
+        </div>
+        <p>Clarence «Kelly» Johnson fundó Skunk Works, la división de Lockheed que diseñó el U-2 y el SR-71. El 16 de diciembre de 1953, hacia las cinco de la tarde, vio desde su rancho al oeste de Agoura, California, un objeto oscuro y elíptico. Pensó primero en una nube o en una estela de humo. Según el informe, el objeto estuvo quieto varios minutos, se movió hacia el oeste y desapareció. Casi a la misma hora, personal de un vuelo de pruebas de Lockheed frente a Point Mugu describió algo parecido: oscuro, alargado o con forma de ala, que también se fue hacia el oeste.</p>
+        <p>El expediente incluye declaraciones, bocetos y correspondencia. Johnson escribió que llevaba al menos cinco años creyendo en la posibilidad de que existieran los platillos voladores, que tras ver este objeto estaba más convencido que nunca y que había ganado «algunos conversos muy técnicos». El Departamento de Guerra subraya su reputación como uno de los grandes ingenieros aeroespaciales de EE. UU. La Fuerza Aérea, a través de su centro de inteligencia técnica (ATIC), terminó clasificando el caso como nube lenticular, aunque según Interesting Engineering los testigos cuestionaron esa explicación por el movimiento y los bordes bien definidos del objeto. El informe no trae datos de radar, fotografías ni evidencia física.</p>
+        <p>Las nubes lenticulares son una de las explicaciones clásicas de platillo: se quedan quietas, tienen forma de lente y bordes nítidos. Lo que les cuesta más es el desplazamiento hacia el oeste que cuentan los testigos. Aun así, que un ingeniero de primer nivel se equivoque con una nube, con la luz baja de una tarde de diciembre, no sería ninguna vergüenza, y que la Fuerza Aérea acertara tampoco está demostrado. Lo nuevo es que ahora está el informe completo. Lo que sigue faltando es un dato que se pueda medir.</p>
+      </div>
+    </div>
+
+    <div class="rank-item">
+      <div class="rank-num">05</div>
+      <div class="rank-body">
+        <h3>Tres videos de CENTCOM: puntos blancos y un físico que ve pájaros</h3>
+        <span class="rank-chip">DOW-UAP-PR166 · PR168 · PR169 · 2020, 2023 y 2026</span>
+        <div class="rank-photo">
+          <div style="position:relative;width:100%;aspect-ratio:16/9;border:1px solid var(--border);background:var(--ink-mid)">
+            <iframe src="https://www.youtube.com/embed/JxuqBJif41E" title="Video sobre los tres videos de CENTCOM de la Release 08" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="rank-photo-caption">Video sobre los registros de CENTCOM de la Release 08 (DOW-UAP-PR166, PR168 y PR169).<br><span class="src-tag">Video · YouTube</span></p>
+        </div>
+        <p>Son los únicos videos de la tanda y los tres fueron enviados a AARO por el Comando Central. El de 2020 dura 20 segundos y es infrarrojo: un punto diminuto pasa junto a un buque de guerra. El de 2023, de 13 segundos, muestra un punto que cambia de dirección de golpe. El de 2026, de 54 segundos, es el más reciente: varios puntos se mueven sobre el mar, el sensor hace zoom sobre dos de ellos y por momentos pierde el contacto.</p>
+        <p>Las descripciones oficiales evitan cualquier adjetivo. Hablan de «áreas de contraste» y advierten que nada de lo escrito es un juicio analítico ni una conclusión sobre la naturaleza del evento. Avi Loeb, en NewsNation, dijo que los tres podrían ser pájaros. Es la lectura más sencilla y no podemos descartarla: sin distancia ni tamaño, que las descripciones publicadas no mencionan, un punto en infrarrojo puede ser casi cualquier cosa. Que los tres sigan en el portal como no resueltos no significa que alguien haya descartado a los pájaros. Significa que nadie pudo cerrar el caso, y el portal solo publica de esos.</p>
+      </div>
+    </div>
+
+    <div class="rank-item">
+      <div class="rank-num">06</div>
+      <div class="rank-body">
+        <h3>El otoño de 1957: Levelland, un F-86D sobre Japón y un oficial que no pudo resolverlo</h3>
+        <span class="rank-chip">DOW-UAP-D189 a D205 · 1956–1957</span>
+        <div class="rank-photo">
+          <img src="images/DOW-UAP-D190.jpg" alt="Boceto del objeto cilíndrico visto frente a Martha’s Vineyard el 12 de octubre de 1957." loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff">
+          <p class="rank-photo-caption">Boceto del objeto visto a unas 800 yardas de la costa de Martha’s Vineyard, Massachusetts, el 12 de octubre de 1957 (DOW-UAP-D190).<br><span class="src-tag">Documento oficial war.gov/UFO</span></p>
+        </div>
+        <p>Diecisiete de los 43 archivos son informes de inteligencia aérea de 1956 y 1957, la mayoría de las semanas en torno al lanzamiento del Sputnik. El más completo es el de Levelland, Texas, del 2 y 3 de noviembre de 1957: seis testigos describen luces ovaladas muy brillantes y fallas temporales en motores, faros y radios de sus vehículos. El caso es famoso desde entonces; lo que se suma es este informe de inteligencia aérea. Según la descripción oficial, el oficial revisó el tráfico aéreo, los globos meteorológicos, las llamas de gas de los campos petroleros y los cables caídos, anotó inconsistencias entre los relatos y admitió que el clima podía explicar una parte. Al final escribió que ni su oficina ni la evidencia alcanzaban para resolver el incidente.</p>
+        <p>El otro caso con instrumentos es el del 17 de diciembre de 1956 sobre Japón (D205). Un piloto de F-86D, en una práctica de interceptación guiada por radar cerca de Ube, tuvo un contacto a 20 millas náuticas que se mantuvo siete u ocho minutos, y después lo vio a simple vista. Cuando el objeto se alejó, estimó su velocidad de salida entre 1.500 y 1.800 nudos, de 2.800 a 3.300 km/h. El informe anota que podía haber interferencia electrónica en su pantalla y que ni el radar de tierra ni el otro piloto lo detectaron. Lo describió como algo parecido a la mitad superior de una esfera.</p>
+        <p>Y está el boceto de la foto. El 12 de octubre de 1957, cinco personas, entre ellas dos oficiales de la Fuerza Aérea y dos patrones de buques de investigación, pescaban a unas 800 yardas (unos 730 metros) de la costa de Martha’s Vineyard y vieron un objeto cilíndrico, de color metálico y con protuberancias. Bajó rápido, cambió de dirección dos veces y se fue a gran velocidad tras unos 20 segundos. Hasta donde alcanzamos a ver, la oficina que recibió el informe no pidió investigar más.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="kicker-line">// Nuestra opinión</div>
+  <div class="lead-section">
+    <div class="opinion-box">
+      <p class="op-label">// Opinión de la Redacción</p>
+      <p>Lo que más nos gustó de esta tanda es lo menos vistoso: ver al gobierno discutiendo consigo mismo. La DIA le dice que no a un senador. AARO escribe en su propia diapositiva que sus números podrían no significar lo que parecen. Un oficial de 1957 anota que su oficina no pudo resolver Levelland. Eso se parece más a un trabajo de investigación, con sus dudas y sus papeles cruzados, que a un encubrimiento o a una revelación.</p>
+      <p>El radar es lo único realmente nuevo y lo tratamos con cuidado. Mach 2,5 impresiona y depende de una condición: que sea un solo objeto. Si lo fue, hay un asunto serio de seguridad aérea en un espacio donde también vuela tráfico civil. Si no, tenemos ocho puntos y una línea roja. Con los datos crudos se podría discutir con números en la mano. Mientras no estén, es una pregunta bien formulada y poco más.</p>
+      <p>La bóveda es lo que más se va a compartir y nos parece lo peor leído. Un plan para guardar «material exótico» cuenta lo que BAASS quería hacer, no lo que tenía. Hasta donde se sabe, nunca se construyó, y la DIA no le vio valor al programa. Lo que sí nos deja pensando es otra cosa: un senador escribió que había hallazgos muy sensibles y la agencia que pagaba contestó que no veía ninguno. Alguien tenía razón, y ninguno de los documentos publicados dice quién.</p>
+      <p>Y las frases de la CIA sobre frenar la preocupación pública van a circular sin contexto. Con contexto son una oficina asustada por 250 reportes en un mes. Se puede criticar esa prudencia; llamarla conspiración ya es otra cosa.</p>
+      <p>Van ocho tandas y 521 archivos, y seguimos sin una pieza física, sin una foto nítida y sin un video que se explique solo: los tres de esta vez son puntos. Eso no prueba que no haya nada. Lo que sí muestra es que un portal que solo publica casos sin resolver no está hecho para resolverlos. Seguiremos leyendo cada tanda completa y separando lo que se puede comprobar de lo que es palabra de alguien. Esta vez, además, de lo que es palabra de una agencia contra otra.</p>
+    </div>
+  </div>
+
+  <div class="quote-official">
+    <div class="quote-official-inner">
+      <p class="quote-official-label">// Declaración oficial · Departamento de Guerra · 20 noviembre 2026</p>
+      <p>«Hoy, el Departamento de Guerra publica la octava entrega de archivos desclasificados e históricos sobre fenómenos anómalos no identificados (UAP) como parte del PURSUE. La colección sigue alojada en WAR.GOV/UFO y el Departamento publicará más archivos de forma progresiva.»</p>
+      <p>El comunicado añade que el Departamento y sus agencias socias trabajan en la próxima entrega, sin fecha ni cantidad. Según Newsweek, el secretario Pete Hegseth dijo ese mismo día que ya es hora de que el pueblo estadounidense lo vea por sí mismo.</p>
+      <footer>Sean Parnell, portavoz del Departamento de Guerra · vía war.gov</footer>
+    </div>
+  </div>
+
+  <div class="kicker-line">// El balance</div>
+  <div class="verdict-grid">
+    <div class="verdict-col change">
+      <h4>Lo que cambia con la Release 08</h4>
+      <ul>
+        <li>Entra al archivo el primer análisis de trazas de radar, con la advertencia de AARO de que no prueba que sea un solo objeto</li>
+        <li>El Pentágono publica el informe de diez meses de BAASS (538 páginas) con el plan de la bóveda, y con él la respuesta de la DIA a Reid</li>
+        <li>Aparece completo el informe de Kelly Johnson de 1953, junto a la explicación de la época: una nube lenticular</li>
+        <li>Seis memorandos de la CIA de 1952 muestran la cuenta interna: unos 1.500 reportes, un 20 % sin explicar y el giro hacia la guerra psicológica</li>
+      </ul>
+    </div>
+    <div class="verdict-col same">
+      <h4>Lo que no cambia</h4>
+      <ul>
+        <li>Ningún documento confirma origen no humano, y todo sigue marcado como caso sin resolver</li>
+        <li>No hay restos, muestras ni una imagen que se explique sola; los tres videos son puntos en infrarrojo</li>
+        <li>No hay registro público de que la bóveda llegara a construirse</li>
+        <li>El ritmo sigue irregular: 14, 21, 28, 28, 42, 35 y ahora 28 días</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="facts-band">
+    <div class="facts-grid">
+      <div class="fact-card"><span class="fact-val">8</span><span class="fact-label">Tandas publicadas</span></div>
+      <div class="fact-card"><span class="fact-val">43</span><span class="fact-label">Archivos nuevos</span></div>
+      <div class="fact-card"><span class="fact-val">28</span><span class="fact-label">Días desde la Release 07</span></div>
+      <div class="fact-card"><span class="fact-val">521</span><span class="fact-label">Archivos acumulados</span></div>
+    </div>
+    <p class="facts-note">Nota de conteo: EarthSky, CBS News e Interesting Engineering coinciden en 43 archivos nuevos, 40 PDF y 3 videos. El acumulado de 521 sale del archivo público según Interesting Engineering y coincide con los 478 del índice independiente que citamos en la Release 07 más los 43 de esta tanda; eso respalda ese índice, y la diferencia de tres archivos con nuestra propia cuenta de la Release 06 sigue sin explicación. Los datos de cada expediente vienen de las descripciones oficiales del portal tal como las recogen esos medios y NewsNation; lo que no pudimos contrastar con el PDF original lo marcamos como secundario.</p>
+  </div>
+
+  <div class="closing-note">
+    <p>Nada de esto confirma actividad extraterrestre, y tampoco la descarta. Lo que muestran los archivos es que, durante décadas, distintas oficinas del gobierno de EE. UU. discutieron estos casos entre ellas y, en la mayoría, no llegaron a una respuesta. Si la lectura de 2026 aporta algo, es esa: el desacuerdo está documentado. Para cerrarlo hace falta algo medible, y sigue sin aparecer.</p>
+  </div>
+
+  <div class="kicker-line">// Fuentes</div>
+  <div class="sources-mini">
+    <ol>
+      <li><strong>Departamento de Guerra de EE. UU. (war.gov)</strong> — comunicado de Sean Parnell y portal PURSUE, Release 08, 20 de noviembre de 2026.</li>
+      <li><strong>EarthSky (Paul Scott Anderson)</strong> — «Pentagon UAP files part 8: Radar track analysis and more», 22 de noviembre de 2026.</li>
+      <li><strong>CBS News</strong> — «New UFO files show Pentagon contractor planned underground vault for “exotic material”», 20 de noviembre de 2026.</li>
+      <li><strong>NewsNation</strong> — cobertura del análisis de radar y del informe de Kelly Johnson, y nota con la reacción de Avi Loeb, noviembre de 2026.</li>
+      <li><strong>Interesting Engineering</strong> — «US releases 1953 report on dark, elliptical UFO and CIA records in new Pentagon files», 20 de noviembre de 2026.</li>
+      <li><strong>Leonard David, Inside Outer Space</strong> — «Unidentified Anomalous Phenomena: Eighth Release of UAP Files», 20 de noviembre de 2026.</li>
+      <li><strong>New York Post, vía ByteWire News</strong> — carta de Reid, respuesta de la DIA y memorando de diciembre de 2010, 26 de noviembre de 2026 (secundaria, sin verificar en el PDF original).</li>
+      <li><strong>UNN</strong> — resumen de los casos de Levelland y del F-86D (secundaria, sin verificar en el PDF original).</li>
+      <li><strong>Newsweek, vía EarthSky</strong> — declaración de Pete Hegseth del 20 de noviembre de 2026.</li>
+      <li><strong>Archivos de la tanda citados — war.gov/UFO, Release 08</strong>: DOW-UAP-D165; D172; D182 a D188; D189 a D205; D206; CIA-UAP-D024 a D029; DOW-UAP-PR166, PR168 y PR169.</li>
+    </ol>
+  </div>
+
+  <div class="see-also">
+    <p class="see-also-label">// Seguimiento relacionado</p>
+    <div class="see-also-grid">
+      <a href="../seguimientos/pursue-releases.html" class="see-also-card">
+        <p class="see-also-cat">// PURSUE · Seguimiento</p>
+        <p class="see-also-title">PURSUE Releases: registro completo de las tandas desclasificadas</p>
+      </a>
+      <a href="pursue-release-07-la-tanda-de-los-relatos.html" class="see-also-card">
+        <p class="see-also-cat">// PURSUE · Documentos</p>
+        <p class="see-also-title">PURSUE Release 07: la tanda de los relatos (war.gov/UFO) — el triángulo negro de 2026 y la bóveda de BAASS</p>
+      </a>
+    </div>
+  </div>
+
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-kicker">// Revista de exploración y pensamiento</p>
+        <a href="../" class="footer-logo">Mundo Maravilloso</a>
+        <p class="footer-tagline">Ciencia · Misterio · Fenómenos · Futuro</p>
+        <p class="footer-desc">Una publicación independiente sobre los grandes misterios que la ciencia todavía no ha resuelto.</p>
+        <span class="footer-edition-badge">Documentos · PURSUE · Actualizado 27 Nov 2026</span>
+      </div>
+      <div class="footer-nav-grid">
+        <div class="footer-nav-col">
+          <p class="footer-nav-col-label">// Artículos</p>
+          <ul class="footer-nav-list">
+            <li><a href="../articulos.html">Todos los artículos</a></li>
+            <li><a href="pursue-release-08-la-tanda-de-los-desacuerdos.html" class="active">Release 08: la tanda de los desacuerdos</a></li>
+            <li><a href="pursue-release-07-la-tanda-de-los-relatos.html">Release 07: la tanda de los relatos</a></li>
+            <li><a href="pursue-release-06-lo-mas-destacado.html">Release 06: lo más destacado</a></li>
+            <li><a href="../glosario.html">Glosario</a></li>
+          </ul>
+          <p class="footer-nav-col-label" style="margin-top:1.5rem;">// Publicación</p>
+          <ul class="footer-nav-list">
+            <li><a href="../acerca-de.html">Acerca de</a></li>
+            <li><a href="../contacto.html">Contacto</a></li>
+            <li><a href="../privacidad.html">Privacidad</a></li>
+            <li><a href="../terminos.html">Términos</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-col-label">// Seguimientos</p>
+          <ul class="footer-nav-list">
+            <li><a href="../seguimientos/3i-atlas.html">3I/ATLAS</a></li>
+            <li><a href="../seguimientos/uap.html">UAP WATCH</a></li>
+            <li><a href="../seguimientos/pursue-releases.html">PURSUE RELEASES</a></li>
+            <li><a href="../seguimientos/voyager-1.html">VOYAGER 1</a></li>
+            <li><a href="../seguimientos/hitos-medicos.html">HITOS MÉDICOS</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-col-label">// Síguenos</p>
+          <div class="footer-social-links">
+            <a href="https://www.facebook.com/revistamundo" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M16 8a8 8 0 1 0-9.25 7.9v-5.6H4.9V8h1.85V6.4c0-1.83 1.09-2.84 2.76-2.84.8 0 1.64.14 1.64.14v1.8h-.92c-.91 0-1.19.56-1.19 1.14V8h2.03l-.32 2.3H9.04v5.6A8 8 0 0 0 16 8z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/mundo.m.mag/" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M4.7 0h6.6A4.7 4.7 0 0 1 16 4.7v6.6a4.7 4.7 0 0 1-4.7 4.7H4.7A4.7 4.7 0 0 1 0 11.3V4.7A4.7 4.7 0 0 1 4.7 0zm-.15 1.5A3.05 3.05 0 0 0 1.5 4.55v6.9a3.05 3.05 0 0 0 3.05 3.05h6.9a3.05 3.05 0 0 0 3.05-3.05v-6.9A3.05 3.05 0 0 0 11.45 1.5h-6.9zM8 4.1a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 0 1 0-7.8zm0 1.5a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8zm4.05-2.65a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9z"/></svg>
+            </a>
+            <a href="https://x.com/uap_mag" aria-label="X (Twitter)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M12.6 1h2.45L9.95 6.91 15.7 15h-4.5l-3.52-4.6L3.7 15H1.25l5.4-6.18L1.15 1h4.62l3.19 4.22L12.6 1zm-.86 12.6h1.36L4.32 2.32H2.86l8.88 11.28z"/></svg>
+            </a>
+            <a href="https://substack.com/@mundomag" aria-label="Substack" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M1.5 1.5h13v2.3h-13V1.5zm0 4.1h13v2.1h-13V5.6zm0 4.1 6.5 5.8 6.5-5.8H1.5z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">Mundo Maravilloso · Hecho en El Salvador · 2026</p>
+      <p class="footer-signal">// Artículo · pursue-release-08-la-tanda-de-los-desacuerdos</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('navDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(){
+    var isOpen = drawer.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
