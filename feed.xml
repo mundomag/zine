@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:37:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:21:22 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PURSUE Release 07: la tanda de los relatos (war.gov/UFO)</title>
+      <link>https://mundomag.fyi/articulos/pursue-release-07-la-tanda-de-los-relatos.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/pursue-release-07-la-tanda-de-los-relatos.html</guid>
+      <description>La Release 07 de war.gov/UFO (23 oct 2026) no trae una sola prueba física: trae testigos, un contratista y una declaración jurada. Repasamos qué se puede comprobar de cada documento y qué es palabra de alguien.</description>
+      <category>documentos</category>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>PURSUE Release 06: lo más destacado (war.gov/UFO)</title>
       <link>https://mundomag.fyi/articulos/pursue-release-06-lo-mas-destacado.html</link>
@@ -236,14 +244,6 @@
       <link>https://mundomag.fyi/articulos/hollywood-et-p2.html</link>
       <guid isPermaLink="true">https://mundomag.fyi/articulos/hollywood-et-p2.html</guid>
       <description>Documentales y series sobre UAPs que moldearon el debate público: desde los pioneros de los 90 hasta Netflix. Guía de dónde ver cada producción.</description>
-      <category>cultura</category>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El mito del Primer Contacto — Parte 3</title>
-      <link>https://mundomag.fyi/articulos/hollywood-et-p3.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/hollywood-et-p3.html</guid>
-      <description>Cuatro hipótesis sobre por qué Hollywood y los gobiernos narran los ETs en sincronía. El mito del Primer Contacto como fenómeno político y cultural.</description>
       <category>cultura</category>
       <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
