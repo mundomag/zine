@@ -15,7 +15,7 @@
   gtag('config', 'G-LRSJ1EYEPD');
 </script>
 	<script type="application/json" id="fixed-card-data">
-{"update_label": "3 jun 2026", "stat_strong": "22", "stat_label": "anomalías catalogadas"}
+{"update_label": "2 dic 2026", "stat_strong": "22", "stat_label": "anomalías catalogadas"}
 </script>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -961,7 +961,19 @@
       0%, 100% { opacity: 1; transform: scale(1); }
       50%      { opacity: 0.35; transform: scale(0.65); }
     }
- </style>
+ 
+    .update-box{background:var(--ink-mid);border:1px solid var(--border);border-left:3px solid var(--gold);padding:1.75rem;margin:3rem 0 1rem}
+    .update-box h2{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;color:var(--paper);margin-bottom:.4rem}
+    .update-box .upd-sub{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+    .update-box h3{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:1.4rem 0 .6rem}
+    .update-box ul{list-style:none}
+    .update-box li{font-size:.92rem;line-height:1.7;color:rgba(245,240,232,.78);padding:.55rem 0;border-bottom:1px solid rgba(201,168,76,.08)}
+    .update-box li:last-child{border-bottom:none}
+    .update-box li b{color:var(--paper)}
+    .upd-tag{font-family:'JetBrains Mono',monospace;font-size:.48rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-right:.5rem}
+    .anomalia-update{font-size:.8rem;line-height:1.6;color:var(--gold-light);border-top:1px dashed rgba(201,168,76,.25);margin-top:.8rem;padding-top:.6rem}
+    .anomalia-update::before{content:"ACTUALIZACIÓN 2 DIC 2026 · ";font-family:'JetBrains Mono',monospace;font-size:.45rem;letter-spacing:.15em;color:var(--gold)}
+</style>
 <style>
   /* ── Comentarios (Giscus) ── */
   .comments-section {
@@ -1055,7 +1067,7 @@
       </h1>
       <p class="hero-subtitle">El tercer visitante interestelar.<br>10–12 mil millones de años de edad.<br>Química que no conocemos.</p>
 
-      <p class="hero-byline">La Redacción · Mundo Maravilloso · Actualizado 10 Jun 2026</p>
+      <p class="hero-byline">La Redacción · Mundo Maravilloso · Actualizado 2 Dic 2026</p>
 
       <p class="hero-lead">
         Un cometa con más deuterio que cualquier objeto solar, metano detectado por primera vez en un visitante interestelar, y una velocidad de 50 km/s que confirma que viajó desde otro sistema estelar. 3I/ATLAS es el fósil cósmico más antiguo que ha cruzado nuestro vecindario.
@@ -1078,7 +1090,7 @@
       </div>
       <div class="stat-row">
         <span class="stat-key">Diámetro núcleo</span>
-        <span class="stat-val">≤ 5.6 km</span>
+        <span class="stat-val">&lt; 1 km (prob.)</span>
       </div>
       <div class="stat-row">
         <span class="stat-key">Perihelio</span>
@@ -1094,11 +1106,11 @@
       </div>
       <div class="stat-row">
         <span class="stat-key">Distancia al Sol</span>
-        <span class="stat-val">~5.2 UA</span>
+        <span class="stat-val">~14 UA (est.)</span>
       </div>
       <div class="stat-row">
         <span class="stat-key">Distancia a la Tierra</span>
-        <span class="stat-val">~5.7 UA</span>
+        <span class="stat-val">~13–15 UA (est.)</span>
       </div>
       <div class="stat-row">
         <span class="stat-key">Estado</span>
@@ -1145,11 +1157,11 @@
     </div>
     <div class="status-item">
       <span class="status-label">Distancia al Sol (hoy)</span>
-      <span class="status-value">~5.2 UA · alejándose</span>
+      <span class="status-value">~14 UA (est.) · alejándose</span>
     </div>
     <div class="status-item">
       <span class="status-label">Distancia a la Tierra (hoy)</span>
-      <span class="status-value">~5.7 UA</span>
+      <span class="status-value">~13–15 UA (est.)</span>
     </div>
     <div class="status-item">
       <span class="status-label">Peligro para la Tierra</span>
@@ -1190,11 +1202,11 @@
     </div>
     <div class="status-item">
       <span class="status-label">Distancia al Sol (hoy)</span>
-      <span class="status-value">~5.2 UA · alejándose</span>
+      <span class="status-value">~14 UA (est.) · alejándose</span>
     </div>
     <div class="status-item">
       <span class="status-label">Distancia a la Tierra (hoy)</span>
-      <span class="status-value">~5.7 UA</span>
+      <span class="status-value">~13–15 UA (est.)</span>
     </div>
     <div class="status-item">
       <span class="status-label">Peligro para la Tierra</span>
@@ -1242,6 +1254,28 @@
   </div>
 
   <!-- SECCIÓN 01: COMPOSICIÓN -->
+  <div class="update-box" id="sec-actualizaciones">
+    <h2>Actualización · 2 de diciembre de 2026</h2>
+    <p class="upd-sub">Qué cambió desde el último registro (10 jun 2026)</p>
+    <h3>Correcciones a datos anteriores</h3>
+    <ul>
+      <li><span class="upd-tag">Distancia</span><b>Ya no está a ~5.2 UA.</b> Ese valor correspondía al paso por Júpiter (16 mar 2026, 5.10 UA del Sol). Con los elementos orbitales de JPL, nuestra estimación es ~8 UA en junio y ~14 UA hoy, a unos 59 km/s. Son cifras aproximadas: conviene verificarlas en JPL Horizons.</li>
+      <li><span class="upd-tag">Núcleo</span><b>Probablemente menor de 1 km.</b> El "≤5.6 km" de Hubble es un límite superior, inflado por el brillo de la coma. La aceleración no gravitacional implica una masa de ~4.4×10¹⁰ kg, es decir, 0.52–0.75 km con densidades cometarias típicas. En noviembre de 2026, MNRAS publicó nuevas restricciones con JWST/MIRI.</li>
+      <li><span class="upd-tag">Colas</span><b>Sí hay cola iónica.</b> ESA reportó dos colas (polvo e iones) con Juice/JANUS y una cola de gas de ~5 millones de km (abr 2026). Esto matiza la anomalía #4.</li>
+      <li><span class="upd-tag">Agua</span>Juice midió ~2,000 kg/s de vapor de agua el 2 nov 2025, sobre todo desde el lado iluminado, una cantidad que no es excepcional. La razón CO₂/H₂O varía mucho con la distancia al Sol, lo que matiza las anomalías #9 y #14.</li>
+      <li><span class="upd-tag">Visibilidad</span>Hacia abril de 2026 su magnitud era ~19.9: solo grandes telescopios pueden seguirlo.</li>
+    </ul>
+    <h3>Novedades científicas</h3>
+    <ul>
+      <li><span class="upd-tag">Química</span>ALMA halló metanol muy abundante. Subaru detectó que la razón CO₂/agua cambió tras el perihelio, lo que sugiere un interior distinto de la superficie. Varios estudios indican que pasó de estar muy empobrecido en cadenas de carbono a una composición más típica.</li>
+      <li><span class="upd-tag">Minerales</span>JWST/MIRI: silicatos amorfos y ninguno cristalino, algo que no se ve en cometas solares. Apunta a formación fría y lejana.</li>
+      <li><span class="upd-tag">Metales</span>Nuevos estudios con VLT/UVES (A&amp;A, nov 2026) confirman una producción excepcionalmente alta de níquel y hierro atómicos frente a cometas solares y 2I/Borisov.</li>
+      <li><span class="upd-tag">Estabilidad</span>Ningún estudio recoge fragmentación del núcleo durante todo su paso.</li>
+      <li><span class="upd-tag">SETI</span>Allen Telescope Array (9 jun 2026): más de 7 h entre 1 y 9 GHz, solo interferencia humana.</li>
+      <li><span class="upd-tag">Futuro</span>Una misión de encuentro es inviable (Δv ≥ 24 km/s). Alcanzará la nube de Oort interna hacia 2189 y su borde externo en ~8,000 años.</li>
+    </ul>
+  </div>
+
   <div class="section-head" id="sec-composicion">
     <span class="section-num">01</span>
     <h2 class="section-title">Una química que no conocemos</h2>
@@ -1377,7 +1411,7 @@
       <tr>
         <td>Diámetro núcleo</td>
         <td>Variable (1–50 km)</td>
-        <td>≤5.6 km (estimado Hubble)</td>
+        <td>&lt;1 km probable (Hubble: ≤5.6 km)</td>
       </tr>
     </tbody>
   </table>
@@ -1625,6 +1659,35 @@
       </div>
     </div>
 
+    <div class="timeline-entry">
+      <div class="timeline-date">
+        16 Mar 2026
+        <span class="tl-agency">JPL · Juno · Juice</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Paso por Júpiter</span>
+        <p class="tl-title">Máxima aproximación a Júpiter</p>
+        <p class="tl-body">3I/ATLAS pasa a 0.358 UA (53.6 millones de km) de Júpiter, a 5.10 UA del Sol. Es su último gran encuentro con un planeta antes de abandonar el sistema solar.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Distancia <span>0.358 UA</span></span></div>
+      </div>
+    </div>
+
+    <div class="timeline-entry">
+      <div class="timeline-date">
+        Abr 2026
+        <span class="tl-agency">ESA · Juice</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Resultados ESA</span>
+        <p class="tl-title">Juice: agua hacia el Sol y dos colas</p>
+        <p class="tl-body">La misión Juice, en ruta a Júpiter, observó el cometa en noviembre de 2025. Midió ~2 toneladas de vapor de agua por segundo (≈70 piscinas olímpicas al día), emitidas sobre todo hacia el Sol, y su cámara JANUS reveló coma y dos colas: comportamiento de cometa típico. ESA estima la cola de gas en ~5 millones de km.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Agua <span>~2,000 kg/s</span></span>
+          <span class="tl-pill">Cola de gas <span>~5 M km</span></span></div>
+      </div>
+    </div>
+
     <div class="timeline-entry milestone">
       <div class="timeline-date">
         23 Abr 2026
@@ -1638,6 +1701,20 @@
           <span class="tl-pill">D/H ratio <span>≥30× cometas sol.</span></span>
           <span class="tl-pill">Temperatura formación <span>≲30 K</span></span>
         </div>
+      </div>
+    </div>
+
+    <div class="timeline-entry">
+      <div class="timeline-date">
+        8 May 2026
+        <span class="tl-agency">Univ. de Míchigan</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Agua pesada</span>
+        <p class="tl-title">Un estudio detalla el deuterio extremo</p>
+        <p class="tl-body">Un estudio liderado por la Universidad de Míchigan confirma que el agua de 3I/ATLAS tiene un contenido de deuterio muy superior a cualquier cosa vista en el sistema solar, coherente con la medición de ALMA (Nature Astronomy, abril).</p>
+        <div class="tl-data">
+          <span class="tl-pill">D/H <span>≥30× solar</span></span></div>
       </div>
     </div>
 
@@ -1669,22 +1746,77 @@
       </div>
     </div>
 
+    <div class="timeline-entry">
+      <div class="timeline-date">
+        9 Jun 2026
+        <span class="tl-agency">SETI Institute · ATA</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Radio · Technofirmas</span>
+        <p class="tl-title">Sin señales artificiales</p>
+        <p class="tl-body">El Allen Telescope Array observó 3I/ATLAS más de siete horas entre 1 y 9 GHz. Solo detectó interferencia de origen humano.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Banda <span>1–9 GHz</span></span>
+          <span class="tl-pill">Resultado <span>Sin señal</span></span></div>
+      </div>
+    </div>
+
     <div class="timeline-entry milestone">
       <div class="timeline-date">
         10 Jun 2026
-        <span class="tl-agency">Hoy · Estado actual</span>
+        <span class="tl-agency">Estado a esa fecha</span>
       </div>
       <div class="timeline-content">
         <span class="tl-tag">Salida definitiva</span>
         <p class="tl-title">3I/ATLAS sigue alejándose, rumbo al espacio interestelar</p>
-        <p class="tl-body">El cometa continúa su trayectoria hiperbólica definitiva fuera del Sistema Solar, a unas ~5.2 UA del Sol y ~5.7 UA de la Tierra, todavía visible —con brillo decreciente— en el cielo matutino hasta primavera de 2026. Los datos de ALMA, Webb y MAVEN permanecen en archivos públicos de NASA y ESA. La misión MAVEN, despedida oficialmente el 3 de junio, deja como legado los espectros más cercanos jamás obtenidos de un visitante interestelar desde la órbita de otro planeta. 3I/ATLAS no regresará: una vez fuera de la influencia gravitacional del Sol, seguirá para siempre hacia el espacio interestelar.</p>
+        <p class="tl-body">El cometa continúa su trayectoria hiperbólica definitiva fuera del Sistema Solar, a unas ~8 UA del Sol (estimación; en la versión original de este registro figuraban ~5.2 UA, valor que corresponde al paso por Júpiter de marzo), ya demasiado tenue para telescopios modestos. Los datos de ALMA, Webb y MAVEN permanecen en archivos públicos de NASA y ESA. La misión MAVEN, despedida oficialmente el 3 de junio, deja como legado los espectros más cercanos jamás obtenidos de un visitante interestelar desde la órbita de otro planeta. 3I/ATLAS no regresará: una vez fuera de la influencia gravitacional del Sol, seguirá para siempre hacia el espacio interestelar.</p>
         <div class="tl-data">
-          <span class="tl-pill">Dist. al Sol <span>~5.2 UA</span></span>
-          <span class="tl-pill">Dist. a la Tierra <span>~5.7 UA</span></span>
+          <span class="tl-pill">Dist. al Sol <span>~8 UA (est.)</span></span>
           <span class="tl-pill">Rumbo <span>Espacio interestelar</span></span>
         </div>
       </div>
     </div>
+
+    <div class="timeline-entry">
+      <div class="timeline-date">
+        Jul–Sep 2026
+        <span class="tl-agency">Varias misiones · EPSC</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Resultados</span>
+        <p class="tl-title">Juice presenta sus datos finos</p>
+        <p class="tl-body">En el Europlanet Science Congress (sept 2026), los equipos de MAJIS y JANUS (Juice) presentan sus resultados. Hallan variaciones fuertes de CO₂/H₂O con la distancia al Sol y ninguna producción extendida desde granos de hielo cerca del perihelio.</p>
+      </div>
+    </div>
+
+    <div class="timeline-entry">
+      <div class="timeline-date">
+        Nov 2026
+        <span class="tl-agency">A&amp;A · MNRAS</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Publicaciones</span>
+        <p class="tl-title">Una oleada de artículos revisados por pares</p>
+        <p class="tl-body">Se publican en A&amp;A estudios de polvo anisotrópico (Hubble + ZTF), espectroscopía de alta resolución (UVES/VLT) y níquel/hierro. MNRAS publica restricciones del núcleo con JWST/MIRI. Siguen sin hallarse indicios de naturaleza artificial.</p>
+      </div>
+    </div>
+
+    <div class="timeline-entry milestone">
+      <div class="timeline-date">
+        2 Dic 2026
+        <span class="tl-agency">Hoy · Estado actual</span>
+      </div>
+      <div class="timeline-content">
+        <span class="tl-tag">Salida definitiva</span>
+        <p class="tl-title">Más de 10 UA y alejándose a ~59 km/s</p>
+        <p class="tl-body">Tras casi 17 meses de observaciones (arco de 378 días), el cometa es ya un objeto muy débil, a ~14 UA del Sol (estimación). Los datos quedan en archivos públicos. Seguirá su camino hasta la nube de Oort interna hacia 2189.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Dist. al Sol <span>~14 UA (est.)</span></span>
+          <span class="tl-pill">Velocidad <span>~59 km/s</span></span>
+          <span class="tl-pill">Rumbo <span>Espacio interestelar</span></span></div>
+      </div>
+    </div>
+
 
   </div>
 
@@ -1731,6 +1863,7 @@
       <p class="anomalia-cat">Morfológica</p>
       <h3 class="anomalia-title">Ausencia de cola de iones bien definida</h3>
       <p class="anomalia-body">Para su nivel de actividad y distancia heliocéntrica, la cola de plasma (iones) es significativamente más débil de lo esperado. La cola de polvo es normal; la cola iónica —siempre apuntando al Sol— aparece difusa o ausente en varios conjuntos de imágenes.</p>
+      <p class="anomalia-update">Juice/JANUS (ESA) detectó dos colas, de polvo y de iones, y una cola de gas de ~5 millones de km. La anomalía se debilita mucho.</p>
       <span class="loeb-signal">⚑ Loeb</span>
     </div>
 
@@ -1760,6 +1893,7 @@
       <p class="anomalia-cat">Química</p>
       <h3 class="anomalia-title">CO₂ relativo al agua muy superior a cometas locales</h3>
       <p class="anomalia-body">El dióxido de carbono detectado por Webb (MIRI) muestra una proporción CO₂/H₂O que excede el rango estadístico normal de la nube de Oort. Implica que el cometa nunca se acercó suficientemente a una estrella para perder este compuesto volátil.</p>
+      <p class="anomalia-update">Subaru y Juice muestran que la razón CO₂/H₂O cambió tras el perihelio y varía con la distancia al Sol: no es un valor fijo.</p>
     </div>
 
     <div class="anomalia-card fisica">
@@ -1767,6 +1901,7 @@
       <p class="anomalia-cat">Física</p>
       <h3 class="anomalia-title">Actividad hídrica a 3 UA: imposible en modelo solar estándar</h3>
       <p class="anomalia-body">La tasa de liberación de agua de ~40 kg/s detectada por Swift a 3 UA del Sol no tiene precedente en cometas conocidos. A esa distancia, la irradiación solar es insuficiente para sublimar agua según los modelos estándar, a menos que haya un mecanismo alternativo de activación.</p>
+      <p class="anomalia-update">Juice midió ~2,000 kg/s cerca del perihelio, una cantidad no excepcional. El agua parece salir sobre todo del lado iluminado.</p>
     </div>
 
     <div class="anomalia-card fisica">
@@ -1774,6 +1909,7 @@
       <p class="anomalia-cat">Física</p>
       <h3 class="anomalia-title">Brillo intrínseco desproporcionado para el tamaño estimado</h3>
       <p class="anomalia-body">La luminosidad cometaria de 3I/ATLAS, comparada con el tamaño máximo de su núcleo (5.6 km según Hubble), resulta estadísticamente elevada. O el núcleo es altamente reflectivo, o la actividad superficial es excepcional, o el núcleo real es significativamente más pequeño.</p>
+      <p class="anomalia-update">El núcleo probablemente mide menos de 1 km (no 5.6 km), por lo que la comparación con el "tamaño máximo" exagera el desajuste.</p>
     </div>
 
     <div class="anomalia-card fisica">
@@ -1781,6 +1917,7 @@
       <p class="anomalia-cat">Física</p>
       <h3 class="anomalia-title">Ausencia de fragmentación en perihelio</h3>
       <p class="anomalia-body">Cometas de similar tamaño y actividad sufren fragmentación parcial al pasar cerca del Sol. 3I/ATLAS mantuvo su núcleo intacto durante todo el perihelio, lo que sugiere una cohesión estructural inusual para un objeto de su naturaleza y origen.</p>
+      <p class="anomalia-update">Estudios posteriores confirman que no hubo evidencia de desintegración durante todo el tránsito.</p>
     </div>
 
     <div class="anomalia-card origen">
@@ -1824,6 +1961,7 @@
       <p class="anomalia-cat">Física</p>
       <h3 class="anomalia-title">Rotación más lenta de lo esperado para este tamaño</h3>
       <p class="anomalia-body">Los datos de curva de luz de TESS sugieren un período de rotación más largo que el estadístico para núcleos cometarios de tamaño similar. Un cuerpo rotando lentamente bajo estrés de sublimación debería haber experimentado torque rotacional mayor, generando fragmentación u otras señales no observadas.</p>
+      <p class="anomalia-update">Se han publicado períodos de ~16.2 h (curva de luz) y ~15.5 h (chorro oscilante); conviene contrastarlos con el criterio de "rotación lenta".</p>
     </div>
 
     <div class="anomalia-card quimica">
@@ -1859,6 +1997,7 @@
       <p class="anomalia-cat">Origen</p>
       <h3 class="anomalia-title">Posible origen en disco protoplanetario de estrella de baja masa</h3>
       <p class="anomalia-body">La combinación de alta abundancia de volátiles fríos, edad cinemática extrema y ratio D/H récord es más consistente con formación en el disco externo de una estrella de tipo M (enana roja) que con un sistema tipo solar. Si esto se confirma, la mayoría de los interestelares serían eyectados por los sistemas más comunes de la galaxia.</p>
+      <p class="anomalia-update">JWST/MIRI: silicatos amorfos sin cristalinos, coherente con formación fría y lejana en un disco exterior.</p>
     </div>
 
   </div>
@@ -1883,7 +2022,7 @@
         <li>Las aceleraciones no gravitacionales observadas son compatibles con la sublimación normal de hielos</li>
         <li>La coma activa con agua, CO₂ y orgánicos confirma comportamiento cometario</li>
         <li>El ratio D/H extremo indica formación en un entorno frío, no artificio tecnológico</li>
-        <li>La ausencia de señales artificiales en ondas de radio descarta tecnología activa</li>
+        <li>La ausencia de señales artificiales en ondas de radio descarta tecnología activa (ATA, 9 jun 2026: solo interferencia humana)</li>
         <li>"Hay mucha evidencia de que estos objetos son completamente naturales" — Ken Gailey, Univ. Iowa</li>
       </ul>
     </div>
@@ -1942,13 +2081,13 @@
 
   <!-- PREGUNTAS ABIERTAS -->
   <div class="open-questions">
-    <p class="open-q-label">// Preguntas que siguen abiertas · Actualizado 10 Jun 2026</p>
+    <p class="open-q-label">// Preguntas que siguen abiertas · Actualizado 2 Dic 2026</p>
     <ul class="open-q-list">
       <li>¿De qué sistema estelar proviene 3I/ATLAS? ¿Podemos rastrear su trayectoria hacia atrás hasta identificar su estrella de origen?</li>
       <li>¿Qué tipo de entorno estelar produce cometas con un ratio D/H 30 veces superior al de los nuestros?</li>
       <li>¿La abundancia de metano y CO₂ indica que se formó en una región protoplanetaria con química radicalmente diferente, o en un disco circunestelar muy antiguo?</li>
       <li>¿Cuántos otros objetos como este han cruzado el Sistema Solar sin ser detectados? ¿Cuál es la tasa real de paso de interestelares?</li>
-      <li>¿Podría alguna misión futura alcanzar al cometa antes de que abandone definitivamente el sistema? La ventana se cierra rápidamente.</li>
+      <li>¿Podría alguna misión futura alcanzar al cometa antes de que abandone definitivamente el sistema? Actualización: la ventana ya se cerró; un encuentro requeriría un Δv ≥ 24 km/s, fuera del alcance actual.</li>
       <li>¿Qué nos dice su química sobre la distribución de materiales orgánicos en la galaxia? ¿Es compatible con la panspermia interestelar?</li>
       <li>¿La señal de agua activa a 3 UA del Sol implica un mecanismo de calentamiento interno desconocido, o simplemente una composición de hielos más volátiles que los nuestros?</li>
       <li>¿Existe alguna relación real entre las anomalías técnicas de MAVEN y sus observaciones de 3I/ATLAS, o se trata de una coincidencia cronológica sin causalidad?</li>
@@ -1970,7 +2109,7 @@
       Lo que resulta más perturbador no es la posibilidad —remota, según el consenso— de que sea artificial. Lo perturbador es lo que implica si es natural: que en la Vía Láctea abundan sistemas planetarios tan antiguos y tan fríos que producen cometas con una química completamente diferente a la nuestra. Y que esos cometas viajan durante miles de millones de años a través del espacio interestelar, cargados de agua semipesada, metano y orgánicos, cruzando sistemas solares a su paso.
     </p>
     <p>
-      La señal ha pasado. Los datos quedan. El archivo de NASA y ESA permanece abierto, aunque uno de sus principales contribuyentes ya no está operativo: la sonda MAVEN, que desde Marte obtuvo algunas de las imágenes más cercanas del cometa, cerró su misión el 3 de junio de 2026. Y en algún lugar más allá de la héliopausa, el fósil sigue su camino hacia donde vino —a casi 5.5 UA de nosotros y alejándose— sin saber, si es que algo puede saber, que durante casi un año fue el objeto más estudiado del sistema solar.
+      La señal ha pasado. Los datos quedan. El archivo de NASA y ESA permanece abierto, aunque uno de sus principales contribuyentes ya no está operativo: la sonda MAVEN, que desde Marte obtuvo algunas de las imágenes más cercanas del cometa, cerró su misión el 3 de junio de 2026. Y en algún lugar más allá de la héliopausa, el fósil sigue su camino hacia donde vino —a más de 10 UA de nosotros y alejándose— sin saber, si es que algo puede saber, que durante casi un año fue el objeto más estudiado del sistema solar.
     </p>
   </div>
 
@@ -2007,7 +2146,7 @@
         <a href="../" class="footer-logo">Mundo Maravilloso</a>
         <p class="footer-tagline">Ciencia · Misterio · Fenómenos · Futuro</p>
         <p class="footer-desc">Una publicación independiente sobre los grandes misterios que la ciencia todavía no ha resuelto.</p>
-        <span class="footer-edition-badge">Seguimiento activo · Junio 2026</span>
+        <span class="footer-edition-badge">Seguimiento activo · Diciembre 2026</span>
       </div>
       <div class="footer-nav-grid">
         <div class="footer-nav-col">
