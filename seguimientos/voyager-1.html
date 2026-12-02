@@ -14,7 +14,7 @@
     gtag('config', 'G-LRSJ1EYEPD');
   </script>
 	<script type="application/json" id="fixed-card-data">
-{"update_label": "jun 2026", "stat_strong": "2 de 10", "stat_label": "instrumentos activos"}
+{"update_label": "dic 2026", "stat_strong": "2 de 10", "stat_label": "instrumentos activos"}
 </script>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -54,6 +54,7 @@
       overflow-x: hidden;
     }
 
+    [data-voyager-km] { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
     /* ── NAV ── */
     .site-nav {
       position: sticky; top: 0; z-index: 100;
@@ -792,7 +793,7 @@
 
       <div class="hero-live-badge">
         <div class="hero-live-dot"></div>
-        Señal activa · Espacio interestelar · ~25.900 M km
+        Señal activa · Espacio interestelar · <span data-voyager-km title="Estimación en tiempo real a partir del último dato de NASA (ver VOYAGER_CONFIG)">~25.900 M</span> km
       </div>
 
       <p class="hero-kicker">Exploración espacial · Sondas interestelares · Seguimiento activo</p>
@@ -802,19 +803,19 @@
       </h1>
       <p class="hero-subtitle">
         La última señal.<br>
-        49 años. 25 mil millones de kilómetros.<br>
+        49 años. Más de 25.900 millones de kilómetros.<br>
         Y sigue hablando.
       </p>
 
       <p class="hero-byline">La Redacción · Mundo Maravilloso</p>
 
       <p class="hero-lead">
-        Fue diseñada para durar cuatro años. Hoy, casi cincuenta después, transmite desde el espacio interestelar a 160 bits por segundo — la velocidad de un módem de 1982 — con una señal que tarda más de 23 horas en llegar. Esta es la historia completa de la nave más lejana que la humanidad ha construido.
+        Fue diseñada para durar cuatro años. Hoy, casi cincuenta después, transmite desde el espacio interestelar a 160 bits por segundo — la velocidad de un módem de 1982 — con una señal que tarda 24 horas en llegar. El 18 de noviembre de 2026 se convirtió en el primer objeto humano en alcanzar un día-luz de distancia. Esta es la historia completa de la nave más lejana que la humanidad ha construido.
       </p>
     </div>
 
     <div class="stat-panel">
-      <p class="stat-panel-label">// Estado actual · Voyager 1 · Jun 2026</p>
+      <p class="stat-panel-label">// Estado actual · Voyager 1 · Dic 2026</p>
       <div class="stat-row">
         <span class="stat-key">Estado</span>
         <span class="stat-val green">Operativa</span>
@@ -824,12 +825,12 @@
         <span class="stat-val cyan">5 sep 1977</span>
       </div>
       <div class="stat-row">
-        <span class="stat-key">Distancia a la Tierra</span>
-        <span class="stat-val">~25.900 M km</span>
+        <span class="stat-key">Distancia a la Tierra (est.)</span>
+        <span class="stat-val"><span data-voyager-km title="Estimación en tiempo real a partir del último dato de NASA (ver VOYAGER_CONFIG)">~25.900 M</span> km</span>
       </div>
       <div class="stat-row">
         <span class="stat-key">Tiempo de señal (1 vía)</span>
-        <span class="stat-val">&gt; 23 horas</span>
+        <span class="stat-val">~24 horas</span>
       </div>
       <div class="stat-row">
         <span class="stat-key">Velocidad</span>
@@ -844,7 +845,7 @@
         <span class="stat-val red">2 de 10</span>
       </div>
       <div class="stat-row">
-        <span class="stat-key">Próximo hito</span>
+        <span class="stat-key">Hito logrado</span>
         <span class="stat-val violet">18 nov 2026 · 1 día-luz</span>
       </div>
       <div class="stat-row">
@@ -859,26 +860,28 @@
 <div class="status-bar">
   <div class="status-track">
     <div class="status-item"><span class="status-label">Lanzamiento</span><span class="status-value">5 Sep 1977</span></div>
-    <div class="status-item"><span class="status-label">Distancia a la Tierra</span><span class="status-value">~25.900 M km</span></div>
-    <div class="status-item"><span class="status-label">Tiempo de señal · 1 vía</span><span class="status-value gold">&gt;23 horas</span></div>
+    <div class="status-item"><span class="status-label">Distancia a la Tierra (est.)</span><span class="status-value"><span data-voyager-km title="Estimación en tiempo real a partir del último dato de NASA (ver VOYAGER_CONFIG)">~25.900 M</span> km</span></div>
+    <div class="status-item"><span class="status-label">Tiempo de señal · 1 vía</span><span class="status-value gold">~24 horas</span></div>
     <div class="status-item"><span class="status-label">Velocidad</span><span class="status-value">17 km/s · 61.200 km/h</span></div>
     <div class="status-item"><span class="status-label">Potencia disponible</span><span class="status-value red">~250 W · −4 W/año</span></div>
     <div class="status-item"><span class="status-label">Instrumentos activos</span><span class="status-value red">2 de 10</span></div>
     <div class="status-item"><span class="status-label">LECP apagado</span><span class="status-value red">17 Abr 2026</span></div>
-    <div class="status-item"><span class="status-label">Próximo hito</span><span class="status-value gold">18 Nov 2026 · 1 día-luz</span></div>
-    <div class="status-item"><span class="status-label">Big Bang · Voyager 2</span><span class="status-value green">Prueba en curso · May–Jun 2026</span></div>
+    <div class="status-item"><span class="status-label">Hito logrado</span><span class="status-value gold">18 Nov 2026 · 1 día-luz</span></div>
+    <div class="status-item"><span class="status-label">Próximo hito</span><span class="status-value gold">4 Feb 2027 · 1 día-luz del Sol</span></div>
+    <div class="status-item"><span class="status-label">Big Bang · Voyager 1</span><span class="status-value green">Completado · Sep 2026</span></div>
     <div class="status-item"><span class="status-label">Apagado proyectado</span><span class="status-value">~2030–2035</span></div>
     <div class="status-item"><span class="status-label">Ubicación</span><span class="status-value">Espacio interestelar</span></div>
     <!-- duplicado para loop -->
     <div class="status-item"><span class="status-label">Lanzamiento</span><span class="status-value">5 Sep 1977</span></div>
-    <div class="status-item"><span class="status-label">Distancia a la Tierra</span><span class="status-value">~25.900 M km</span></div>
-    <div class="status-item"><span class="status-label">Tiempo de señal · 1 vía</span><span class="status-value gold">&gt;23 horas</span></div>
+    <div class="status-item"><span class="status-label">Distancia a la Tierra (est.)</span><span class="status-value"><span data-voyager-km title="Estimación en tiempo real a partir del último dato de NASA (ver VOYAGER_CONFIG)">~25.900 M</span> km</span></div>
+    <div class="status-item"><span class="status-label">Tiempo de señal · 1 vía</span><span class="status-value gold">~24 horas</span></div>
     <div class="status-item"><span class="status-label">Velocidad</span><span class="status-value">17 km/s · 61.200 km/h</span></div>
     <div class="status-item"><span class="status-label">Potencia disponible</span><span class="status-value red">~250 W · −4 W/año</span></div>
     <div class="status-item"><span class="status-label">Instrumentos activos</span><span class="status-value red">2 de 10</span></div>
     <div class="status-item"><span class="status-label">LECP apagado</span><span class="status-value red">17 Abr 2026</span></div>
-    <div class="status-item"><span class="status-label">Próximo hito</span><span class="status-value gold">18 Nov 2026 · 1 día-luz</span></div>
-    <div class="status-item"><span class="status-label">Big Bang · Voyager 2</span><span class="status-value green">Prueba en curso · May–Jun 2026</span></div>
+    <div class="status-item"><span class="status-label">Hito logrado</span><span class="status-value gold">18 Nov 2026 · 1 día-luz</span></div>
+    <div class="status-item"><span class="status-label">Próximo hito</span><span class="status-value gold">4 Feb 2027 · 1 día-luz del Sol</span></div>
+    <div class="status-item"><span class="status-label">Big Bang · Voyager 1</span><span class="status-value green">Completado · Sep 2026</span></div>
     <div class="status-item"><span class="status-label">Apagado proyectado</span><span class="status-value">~2030–2035</span></div>
     <div class="status-item"><span class="status-label">Ubicación</span><span class="status-value">Espacio interestelar</span></div>
   </div>
@@ -891,7 +894,7 @@
   <div class="intro">
     <div class="intro-text">
       <p>
-        El 5 de septiembre de 1977, un cohete Titan IIIE despegó desde Cabo Cañaveral con una carga útil que ningún ingeniero esperaba que todavía funcionara en el siglo XXI. Cuarenta y nueve años después, la Voyager 1 viaja a 17 kilómetros por segundo hacia las afueras de la galaxia, transmitiendo datos a 160 bits por segundo desde una distancia que la luz tarda más de 23 horas en recorrer.
+        El 5 de septiembre de 1977, un cohete Titan IIIE despegó desde Cabo Cañaveral con una carga útil que ningún ingeniero esperaba que todavía funcionara en el siglo XXI. Cuarenta y nueve años después, la Voyager 1 viaja a 17 kilómetros por segundo hacia las afueras de la galaxia, transmitiendo datos a 160 bits por segundo desde una distancia que la luz tarda más de 24 horas en recorrer.
       </p>
       <p>
         Nadie la diseñó para durar tanto. Fue construida para sobrevivir cuatro años y los sobrevuelos de Júpiter y Saturno. Lo que nadie calculó fue que seguiría operando durante casi medio siglo, cruzando la heliopausa, adentrándose en el espacio interestelar, y mandando señales que los ingenieros del Jet Propulsion Laboratory siguen recibiendo — y respondiendo — con una demora de dos días completos por mensaje.
@@ -1246,34 +1249,82 @@
       </div>
     </div>
 
-    <div class="timeline-entry active-now">
+    <div class="timeline-entry">
       <div class="timeline-date">
-        May–Jun 2026
-        <span class="tl-agency">En curso · JPL</span>
+        Jul–Ago 2026
+        <span class="tl-agency">NASA JPL</span>
       </div>
       <div class="timeline-content green-bar">
-        <span class="tl-tag green">En curso</span>
-        <p class="tl-title">Prueba del "Big Bang" en Voyager 2</p>
-        <p class="tl-body">El equipo del JPL ensaya en Voyager 2 una maniobra llamada "Big Bang": reemplazar de golpe toda una capa de componentes eléctricos para recuperar margen de potencia. Si funciona, se aplicará a Voyager 1 en julio de 2026. Podría incluso permitir reactivar el LECP.</p>
+        <span class="tl-tag green">Éxito</span>
+        <p class="tl-title">El "Big Bang" funciona en Voyager 2</p>
+        <p class="tl-body">El equipo del JPL prueba primero en la Voyager 2, que tiene algo más de margen de potencia y está más cerca de la Tierra, el cambio simultáneo de tres dispositivos por alternativas de menor consumo. La NASA informa del éxito el 4 de agosto.</p>
         <div class="tl-data">
-          <span class="tl-pill">Prueba <span>Voyager 2 · May–Jun</span></span>
-          <span class="tl-pill">Si OK → Voyager 1 <span>Jul 2026</span></span>
+          <span class="tl-pill">Prueba <span>Voyager 2</span></span>
+          <span class="tl-pill">Resultado <span>Potencia liberada</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-entry milestone">
+      <div class="timeline-date">
+        Sep 2026
+        <span class="tl-agency">NASA JPL</span>
+      </div>
+      <div class="timeline-content green-bar">
+        <span class="tl-tag green">Éxito</span>
+        <p class="tl-title">El "Big Bang" se completa en Voyager 1</p>
+        <p class="tl-body">A comienzos de septiembre, los ingenieros apagan tres dispositivos de la Voyager 1 y los sustituyen por tres alternativas de menor consumo. Los seis ayudan a mantener la nave a temperatura operativa, por lo que el cambio tenía que ser simultáneo. Sin esta maniobra, el equipo habría tenido que apagar otro instrumento desde el verano de 2027.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Dispositivos <span>3 reemplazados</span></span>
+          <span class="tl-pill">Margen ganado <span>más allá del verano de 2027</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-entry crisis">
+      <div class="timeline-date">
+        18–20 Oct 2026
+        <span class="tl-agency">NASA JPL</span>
+      </div>
+      <div class="timeline-content red-bar">
+        <span class="tl-tag red">Alerta</span>
+        <p class="tl-title">Pérdida de contacto de unas 48 horas</p>
+        <p class="tl-body">La Red del Espacio Profundo no detecta la señal de la sonda en dos intentos programados, los días 18 y 19. La señal reaparece el 20 y el contacto se mantiene desde entonces. Los ingenieros saben que un grupo de propulsores se desconectó y entraron los de respaldo, un cambio automático de la protección contra fallos. La causa sigue en investigación.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Sin señal <span>~48 horas</span></span>
+          <span class="tl-pill">Causa <span>en investigación</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-entry milestone">
+      <div class="timeline-date">
+        18 Nov 2026
+        <span class="tl-agency">Hito logrado</span>
+      </div>
+      <div class="timeline-content violet-bar">
+        <span class="tl-tag violet">Hito logrado</span>
+        <p class="tl-title">1 día-luz de la Tierra — primer objeto humano</p>
+        <p class="tl-body">A las 5:16 a.m. EST (10:16 UTC), la Voyager 1 alcanza los 25.902 millones de kilómetros de la Tierra: la distancia que la luz recorre en 24 horas. Es el primer objeto hecho por humanos en lograrlo. Desde ahora, cada comando tarda un día en llegar y otro día en volver la respuesta, un ciclo de unas 48 horas. La sonda no nota ningún cambio a bordo.</p>
+        <div class="tl-data">
+          <span class="tl-pill">Distancia <span>25.902 M km</span></span>
+          <span class="tl-pill">Señal <span>1 día por dirección</span></span>
         </div>
       </div>
     </div>
 
     <div class="timeline-entry">
       <div class="timeline-date">
-        18 Nov 2026
+        4 Feb 2027
         <span class="tl-agency">Próximo hito</span>
       </div>
       <div class="timeline-content violet-bar">
         <span class="tl-tag violet">Próximo hito</span>
-        <p class="tl-title">1 día-luz de la Tierra — primer objeto humano</p>
-        <p class="tl-body">A las 2:16 a.m. PST, Voyager 1 estará a exactamente 25.900 millones de kilómetros de la Tierra: la distancia que la luz recorre en 24 horas. Será el primer objeto hecho por humanos en alcanzar ese umbral. A partir de ese momento, cada comando enviado tardará más de un día en llegar, y la respuesta un día más en volver.</p>
+        <p class="tl-title">1 día-luz del Sol</p>
+        <p class="tl-body">Según el calendario de hitos publicado tras el cruce de noviembre, la Voyager 1 estará a un día-luz del Sol el 4 de febrero de 2027. La Voyager 2 alcanzará un día-luz de la Tierra el 1 de noviembre de 2035.</p>
         <div class="tl-data">
-          <span class="tl-pill">Distancia <span>25.900 M km</span></span>
-          <span class="tl-pill">Señal <span>1 día por dirección</span></span>
+          <span class="tl-pill">Voyager 1 <span>1 día-luz del Sol · feb 2027</span></span>
+          <span class="tl-pill">Voyager 2 <span>1 día-luz · nov 2035</span></span>
         </div>
       </div>
     </div>
@@ -1305,7 +1356,10 @@
 
   <div class="body-text">
     <p>
-      A junio de 2026, de los 10 instrumentos con los que partió la Voyager 1, sólo dos siguen en funcionamiento. Ambos envían datos únicos desde una región del espacio que ninguna otra sonda ha alcanzado — ni alcanzará durante décadas.
+      A diciembre de 2026, de los 10 instrumentos con los que partió la Voyager 1, sólo dos siguen en funcionamiento. Ambos envían datos únicos desde una región del espacio que ninguna otra sonda ha alcanzado — ni alcanzará durante décadas.
+    </p>
+    <p>
+      El "Big Bang" de septiembre dio aire a esos dos instrumentos: el magnetómetro y el subsistema de ondas de plasma podrán seguir funcionando más allá del verano de 2027, fecha en que habría tocado apagar otro. El equipo no ha anunciado por ahora que el LECP vaya a reactivarse.
     </p>
     <p>
       El reto no es sólo energético, es de temperatura. Apagar calefactores para ahorrar vatios significa exponer componentes críticos a los −270 °C del espacio interestelar. El motor del LECP fue diseñado para 250.000 pasos y acumuló más de 8,5 millones a lo largo de 49 años, incluso después de que su calefactor se apagara y la temperatura cayera a −62 °C.
@@ -1386,9 +1440,9 @@
   <div class="preguntas-bloque">
     <p class="preguntas-label">// Preguntas que siguen abiertas</p>
     <ul>
-      <li>¿Funcionará el "Big Bang" en Voyager 1? ¿Puede recuperarse el LECP?</li>
+      <li>¿Qué causó la pérdida de contacto de octubre y puede repetirse?</li>
+      <li>¿Podrá reactivarse el LECP ahora que el "Big Bang" liberó potencia?</li>
       <li>¿Cuánto resistirán el magnetómetro y el PWS antes del siguiente apagado?</li>
-      <li>¿Cruzará Voyager 1 el día-luz todavía con señal activa el 18 de noviembre de 2026?</li>
       <li>¿Qué medirán los últimos instrumentos antes del silencio definitivo?</li>
       <li>¿Existe alguna civilización, en algún punto de la galaxia, con la capacidad de encontrar ese disco y entenderlo?</li>
     </ul>
@@ -1406,7 +1460,7 @@
         <a href="../" class="footer-logo">Mundo Maravilloso</a>
         <p class="footer-tagline">Ciencia · Misterio · Fenómenos · Futuro</p>
         <p class="footer-desc">Una publicación independiente sobre los grandes misterios que la ciencia todavía no ha resuelto.</p>
-        <span class="footer-edition-badge">Seguimiento activo · Junio 2026</span>
+        <span class="footer-edition-badge">Seguimiento activo · Diciembre 2026</span>
       </div>
       <div class="footer-nav-grid">
         <div class="footer-nav-col">
@@ -1446,6 +1500,29 @@
 
 <!-- ══════════ SCRIPTS ══════════ -->
 <script>
+// Contador de distancia en vivo (estimación)
+// ACTUALIZAR cuando NASA publique un dato nuevo: cambia estas tres líneas.
+var VOYAGER_CONFIG = {
+  anchorTime: '2026-11-18T10:16:07Z',  // momento del dato de NASA (1 día-luz)
+  anchorKm:   25902068356,             // distancia a la Tierra en ese momento (km)
+  kmPerSec:   61155 / 3600             // velocidad: 61.155 km/h (dato JPL, oct 2026)
+};
+(function(){
+  var nodes = document.querySelectorAll('[data-voyager-km]');
+  if(!nodes.length) return;
+  var t0 = Date.parse(VOYAGER_CONFIG.anchorTime);
+  var fmt = new Intl.NumberFormat('es-ES', { useGrouping: true, maximumFractionDigits: 0 });
+  function tick(){
+    var secs = (Date.now() - t0) / 1000;
+    var km = Math.round(VOYAGER_CONFIG.anchorKm + secs * VOYAGER_CONFIG.kmPerSec);
+    // es-ES no agrupa números de 4 dígitos, pero aquí tenemos 11 así que siempre agrupa con puntos
+    var txt = fmt.format(km);
+    for(var i=0;i<nodes.length;i++) nodes[i].textContent = txt;
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+
 // Starfield animado
 (function(){
   var canvas = document.getElementById('starfield');
