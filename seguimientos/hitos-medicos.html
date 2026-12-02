@@ -18,7 +18,7 @@
     gtag('config', 'G-LRSJ1EYEPD');
   </script>
 <script type="application/json" id="fixed-card-data">
-{"update_label": "jun 2026", "stat_strong": "2024–2026", "stat_label": "· fuentes FDA/EMA"}
+{"update_label": "dic 2026", "stat_strong": "2024–2026", "stat_label": "· fuentes FDA/EMA"}
 </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -147,6 +147,7 @@
     .filter-btn.neurologicas.active{ border-color: var(--gold-light); color: var(--gold-light); background: rgba(232,201,122,0.06); }
     .filter-btn.geneticas.active  { border-color: var(--paper);  color: var(--paper);  background: rgba(245,240,232,0.05); }
     .filter-btn.regenerativa.active{ border-color: var(--cyan-dim); color: var(--cyan-dim); background: rgba(42,157,149,0.06); }
+    .filter-btn.inmunologia.active{ border-color: #b794f4; color: #b794f4; background: rgba(183,148,244,0.06); }
     .filter-btn.vacunas.active    { border-color: var(--muted);  color: var(--paper-warm); background: rgba(107,107,122,0.08); }
 
     /* ── SEARCH ── */
@@ -190,6 +191,7 @@
     .gloss-section-tag.neurologicas{ color: var(--gold-light);border-color: rgba(232,201,122,0.35); }
     .gloss-section-tag.geneticas   { color: var(--paper);     border-color: rgba(245,240,232,0.2); }
     .gloss-section-tag.regenerativa{ color: var(--cyan-dim);  border-color: rgba(42,157,149,0.4); }
+    .gloss-section-tag.inmunologia { color: #b794f4;          border-color: rgba(183,148,244,0.4); }
     .gloss-section-tag.vacunas     { color: var(--muted);     border-color: rgba(107,107,122,0.35); }
 
     .gloss-section-count {
@@ -366,7 +368,7 @@
     <h1 class="gloss-title">Hitos Médicos</h1>
     <p class="gloss-dek">Un registro vivo de curas, tratamientos y avances documentados en la ciencia médica contemporánea. Sin anuncios de prensa. Solo hitos con evidencia.</p>
     <p class="gloss-meta">La Redacción · Mundo Maravilloso</p>
-    <p class="gloss-meta">Actualizado: junio 2026 · Fuentes: FDA, EMA, ensayos clínicos publicados</p>
+    <p class="gloss-meta">Actualizado: diciembre 2026 · Fuentes: FDA, EMA, ensayos clínicos publicados</p>
   </div>
 
   <!-- BLOQUE EDITORIAL: TEORÍA OMS -->
@@ -393,6 +395,7 @@
       <button class="filter-btn metabolicas" data-cat="metabolicas">Metabólicas</button>
       <button class="filter-btn neurologicas"data-cat="neurologicas">Neurológicas</button>
       <button class="filter-btn geneticas"   data-cat="geneticas">Genéticas / Raras</button>
+      <button class="filter-btn inmunologia" data-cat="inmunologia">Autoinmunes</button>
       <button class="filter-btn regenerativa"data-cat="regenerativa">Medicina Regenerativa</button>
       <button class="filter-btn vacunas"     data-cat="vacunas">Vacunas</button>
     </div>
@@ -407,7 +410,7 @@
   <div class="gloss-body">
 
     <div class="source-note">
-      <strong>Sobre este registro:</strong> Solo se incluyen terapias con aprobación regulatoria formal (FDA/EMA) o con datos de Fase II/III publicados en revistas revisadas por pares. El estado de cada entrada refleja la situación a junio de 2026. Este es un documento vivo: se actualiza con cada hito documentado.<br>
+      <strong>Sobre este registro:</strong> Se incluyen terapias con aprobación regulatoria formal (FDA/EMA), con datos de Fase II/III publicados en revistas revisadas por pares o —señalado en cada caso— con datos tempranos de Fase I/II presentados en congresos o publicados. El estado de cada entrada refleja la situación a diciembre de 2026. Este es un documento vivo: se actualiza con cada hito documentado.<br>
       Fuentes: FDA Drug Approvals, EMA Committee Opinions, ClinicalTrials.gov, NEJM, Lancet, Nature Medicine.
     </div>
 
@@ -417,7 +420,7 @@
     <section class="gloss-section" data-section="oncologia">
       <div class="gloss-section-header">
         <span class="gloss-section-tag oncologia">Oncología</span>
-        <span class="gloss-section-count">6 entradas</span>
+        <span class="gloss-section-count">9 entradas</span>
       </div>
       <div class="gloss-grid">
 
@@ -426,7 +429,7 @@
           <p class="gloss-entry-sigla">sofi-cel (WU-CART-007)</p>
           <p class="gloss-entry-nombre">CAR-T Alogénico · Leucemia y Linfoma T Refractarios</p>
           <p class="gloss-entry-desc">El primer CAR-T "off-the-shelf" (sin necesidad de células del propio paciente) editado con CRISPR para linfomas y leucemias T refractarios. En Fase I/II con 11 pacientes, logró una <strong>tasa de respuesta global del 90.9% y remisión completa en el 72.7%</strong> de los casos. La FDA otorgó Breakthrough Therapy Designation en enero de 2026. Acceso inmediato a cualquier paciente, sin las semanas de espera que requieren los CAR-T autólogos.</p>
-          <p class="gloss-entry-note">Estado: Fase I/II · Institución: Washington University · FDA Breakthrough: ene 2026 · Ensayo: NCT05728398</p>
+          <p class="gloss-entry-note">Estado: ensayo pivotal global en curso (NCT06514794) · Datos de Fase I/II: Blood · Origen: Washington University · Desarrollador: Allotera Therapeutics (antes Wugen) · FDA: Breakthrough, RMAT, Fast Track y Orphan Drug · Breakthrough: ene 2026</p>
         </div>
 
         <div class="gloss-entry" data-cat="oncologia" data-terms="mosunetuzumab epcoritamab glofitamab linfoma B biespecifico anticuerpo CD20 CD3">
@@ -437,12 +440,12 @@
           <p class="gloss-entry-note">Aprobados: mosunetuzumab (EMA 2022), glofitamab (FDA 2023), epcoritamab (FDA 2023) · Objetivo: CD3-CD20 · Tipo: anticuerpo biespecífico</p>
         </div>
 
-        <div class="gloss-entry" data-cat="oncologia" data-terms="intismeran vacuna mrna melanoma pembrolizumab keytruda neoantigeno recaida">
-          <span class="estado-badge fase3">Fase III · Datos publicados 2023</span>
-          <p class="gloss-entry-sigla">Intismeran + Pembrolizumab</p>
-          <p class="gloss-entry-nombre">Vacuna Neoantigénica mRNA · Melanoma Resecado</p>
-          <p class="gloss-entry-desc">La primera vacuna personalizada contra el cáncer en mostrar resultados clínicos sólidos. Combina una vacuna de ARN mensajero diseñada con los neoantigenos del tumor individual del paciente, con el inmunoterapéutico pembrolizumab. El ensayo KEYNOTE-942 demostró una <strong>reducción del 49% en el riesgo de recaída o muerte</strong> frente a pembrolizumab solo en melanoma de alto riesgo. Cada vacuna se fabrica a medida para cada paciente.</p>
-          <p class="gloss-entry-note">Ensayo: KEYNOTE-942 · Datos: NEJM 2023 · Desarrolladores: Moderna / MSD · Estado: revisión FDA acelerada en curso</p>
+                <div class="gloss-entry" data-cat="oncologia" data-terms="intismeran V940 mrna-4157 vacuna mrna melanoma pembrolizumab keytruda neoantigeno recaida INTerpath moderna merck personalizada">
+          <span class="estado-badge fase3">Fase III positiva · Ago 2026 · ESMO oct 2026</span>
+          <p class="gloss-entry-sigla">Intismeran autogene + Pembrolizumab</p>
+          <p class="gloss-entry-nombre">Vacuna Neoantigénica mRNA Individualizada · Melanoma Resecado</p>
+          <p class="gloss-entry-desc">La primera terapia de ARN mensajero personalizada contra el cáncer con un ensayo de Fase III positivo. Cada dosis se fabrica a medida a partir de las mutaciones del tumor de cada paciente y se combina con pembrolizumab. En INTerpath-001 (1,137 pacientes con melanoma estadio IIB–IV resecado) el tratamiento cumplió sus objetivos de supervivencia libre de recaída y libre de metástasis a distancia, con una <strong>reducción del 42% del riesgo de recaída o muerte</strong> frente a pembrolizumab solo (seguimiento mediano de 24.6 meses). Confirma la señal de la Fase IIb KEYNOTE-942, cuyo seguimiento a 5 años (ASCO 2026) mostró una reducción del 49%. La vacuna se pudo fabricar en más del 99% de los pacientes asignados. Matiz: el efecto de la Fase III fue algo menor que el de la Fase II, y los datos de supervivencia global siguen en seguimiento.</p>
+          <p class="gloss-entry-note">Ensayo: INTerpath-001 (NCT05933577) · Presentado en ESMO 2026, aceptado en NEJM · Desarrolladores: Moderna / Merck (MSD) · Estado: sin aprobación aún; las compañías dialogan con los reguladores · Programa: 9 ensayos Fase II/III en melanoma, pulmón, vejiga y riñón</p>
         </div>
 
         <div class="gloss-entry" data-cat="oncologia" data-terms="encorafenib cetuximab colorrectal BRAF V600E colon cancer metastasico">
@@ -461,12 +464,37 @@
           <p class="gloss-entry-note">Aprobados: sotorasib (FDA 2021), adagrasib (FDA 2022) · Ensayos: CodeBreaK 200, KRYSTAL-1 · Objetivo: KRAS G12C</p>
         </div>
 
-        <div class="gloss-entry" data-cat="oncologia" data-terms="tecelra afami-cel synovial sarcoma sarcoma sinovial tumor raro t cell">
-          <span class="estado-badge aprobado">Aprobado FDA · Ago 2024</span>
+                <div class="gloss-entry" data-cat="oncologia" data-terms="tecelra afami-cel afamitresgene synovial sarcoma sarcoma sinovial tumor raro t cell TCR MAGE-A4 us worldmeds adaptimmune">
+          <span class="estado-badge aprobado">Aprobación completa FDA · Jun 2026</span>
           <p class="gloss-entry-sigla">Tecelra (afami-cel)</p>
-          <p class="gloss-entry-nombre">Terapia de Células T · Sarcoma Sinovial Refractario</p>
-          <p class="gloss-entry-desc">Primera terapia de células T con receptor de antígeno (TCR) aprobada por la FDA para un tumor sólido. El sarcoma sinovial es un cáncer raro de tejidos blandos con muy pocas opciones en enfermedad avanzada. Tecelra usa células T del paciente reprogramadas para reconocer la proteína MAGE-A4, presente en este tumor. En el ensayo pivotal logró una <strong>tasa de respuesta del 43%</strong> en pacientes sin opciones disponibles, incluyendo remisiones duraderas.</p>
-          <p class="gloss-entry-note">Aprobación FDA: agosto 2024 · Tipo: TCR-T · Objetivo: MAGE-A4 · Desarrollador: Adaptimmune · Ensayo: SPEARHEAD-1</p>
+          <p class="gloss-entry-nombre">Terapia de Células T (TCR-T) · Sarcoma Sinovial Avanzado</p>
+          <p class="gloss-entry-desc">Primera terapia de células T con receptor modificado (TCR-T) aprobada por la FDA para un tumor sólido. En junio de 2026 la agencia convirtió su aprobación acelerada de 2024 en aprobación completa y amplió la indicación a pacientes desde los 12 años (antes solo adultos). Reprograma las células T del propio paciente para reconocer la proteína MAGE-A4, por lo que solo sirve a quienes tienen ciertos tipos de HLA y un tumor que la exprese. En SPEARHEAD-1 (137 pacientes) logró una <strong>tasa de respuesta del 43.8%</strong>, con respuesta completa en 3.6%; en cerca de un tercio de quienes respondieron, la respuesta duró al menos dos años, aunque la duración mediana fue de unos cinco meses. Lleva advertencia de recuadro por síndrome de liberación de citocinas.</p>
+          <p class="gloss-entry-note">Aprobación acelerada: ago 2024 (Adaptimmune) · Aprobación completa: jun 2026 (US WorldMeds) · Tipo: TCR-T autólogo · Objetivo: MAGE-A4 · Ensayo: SPEARHEAD-1</p>
+        </div>
+
+
+        <div class="gloss-entry" data-cat="oncologia" data-terms="amtagvi lifileucel TIL linfocitos infiltrantes tumor melanoma celulas propias terapia celular iovance cuello uterino cervical">
+          <span class="estado-badge aprobado">Aprobado FDA · Feb 2024 (acelerada)</span>
+          <p class="gloss-entry-sigla">Amtagvi (lifileucel)</p>
+          <p class="gloss-entry-nombre">Terapia TIL · Linfocitos Infiltrantes de Tumor · Melanoma Avanzado</p>
+          <p class="gloss-entry-desc">Los TIL son células inmunes del propio paciente que ya estaban dentro de su tumor. Se extraen mediante cirugía, se multiplican por miles de millones en el laboratorio y se reinfunden tras quimioterapia linfodepletora, seguidas de dosis de interleucina-2. Fue la primera terapia celular aprobada para cualquier tumor sólido, indicada en melanoma irresecable o metastásico que ya progresó tras inmunoterapia anti-PD-1. En el ensayo pivotal logró una <strong>tasa de respuesta del 31.5%</strong>, con respuestas que seguían vigentes a los 12 meses en alrededor de 4 de cada 10 pacientes que respondieron. La investigación se extiende a pulmón y cabeza y cuello, y la FDA concedió designación Breakthrough a la terapia TIL en cáncer de cuello uterino.</p>
+          <p class="gloss-entry-note">Aprobación FDA acelerada: feb 2024 · Desarrollador: Iovance Biotherapeutics · Tipo: TIL autólogo, sin edición genética · Aprobación sujeta a confirmación del beneficio clínico</p>
+        </div>
+
+        <div class="gloss-entry" data-cat="oncologia" data-terms="car-t in vivo KLN-1010 BCMA mieloma multiple ESO-T01 sin linfodepleccion kelonia celulas t">
+          <span class="estado-badge fase2">Fase I · Primeros datos 2025–2026</span>
+          <p class="gloss-entry-sigla">CAR-T in vivo (KLN-1010)</p>
+          <p class="gloss-entry-nombre">Células CAR-T Generadas Dentro del Cuerpo · Mieloma Múltiple Refractario</p>
+          <p class="gloss-entry-desc">Un CAR-T convencional exige extraer células, enviarlas a manufactura, esperar semanas y aplicar quimioterapia previa. El enfoque in vivo lo evita: una infusión intravenosa lleva el material genético que programa a las células T <em>dentro</em> del propio paciente. En el primer ensayo en humanos de KLN-1010 (anti-BCMA, Kelonia), con los primeros cuatro pacientes presentados en ASH 2025, <strong>todos lograron respuesta sin enfermedad residual medible en el primer mes</strong>, sin linfodepleción previa. La actualización de ASCO 2026 mantuvo la señal, con 13.5 días de mediana entre el consentimiento y la infusión. Otro estudio de Fase I con un vector distinto (ESO-T01) se publicó en Nature Medicine en marzo de 2026. Es una prueba de concepto: una revisión sistemática de octubre de 2026 reunió solo 7 ensayos y 41 pacientes en total.</p>
+          <p class="gloss-entry-note">Ensayo: inMMyCAR (NCT07075185) · Primera dosis en EE.UU.: mayo 2026 (Winship / Emory) · Desarrollador: Kelonia · Plataforma: vector lentiviral dirigido a células T · Seguimiento corto, muestras pequeñas</p>
+        </div>
+
+        <div class="gloss-entry" data-cat="oncologia" data-terms="car-t cd19 liso-cel breyanzi axi-cel yescarta brexu-cel tecartus linfoma zona marginal manto sistema nervioso central REMS">
+          <span class="estado-badge aprobado">Aprobado FDA · Dic 2025 – Abr 2026</span>
+          <p class="gloss-entry-sigla">CAR-T CD19: nuevas indicaciones</p>
+          <p class="gloss-entry-nombre">Liso-cel · Axi-cel · Brexu-cel · Linfomas de Células B y del Manto</p>
+          <p class="gloss-entry-desc">Las CAR-T aprobadas para cánceres de la sangre siguen ampliando su alcance. En diciembre de 2025, liso-cel (Breyanzi) se convirtió en la primera CAR-T aprobada para el linfoma de zona marginal (<strong>respuesta global del 95.5%</strong> en tercera línea) y en la primera con indicación en cinco tipos de cáncer sanguíneo. En febrero de 2026 la etiqueta de axi-cel (Yescarta) incorporó el linfoma primario del sistema nervioso central refractario o recaído. En abril de 2026, brexu-cel (Tecartus) pasó de aprobación acelerada a completa en linfoma del manto. A esto se suma que la FDA eliminó en junio de 2025 el programa REMS de varias CAR-T, lo que facilita su administración.</p>
+          <p class="gloss-entry-note">Aprobaciones FDA: Breyanzi (4 dic 2025) · Yescarta (actualización de etiqueta, feb 2026) · Tecartus (2 abr 2026, aprobación completa) · Tipo: CAR-T autólogo anti-CD19</p>
         </div>
 
       </div>
@@ -478,7 +506,7 @@
     <section class="gloss-section" data-section="metabolicas">
       <div class="gloss-section-header">
         <span class="gloss-section-tag metabolicas">Metabólicas</span>
-        <span class="gloss-section-count">3 entradas</span>
+        <span class="gloss-section-count">4 entradas</span>
       </div>
       <div class="gloss-grid">
 
@@ -506,6 +534,15 @@
           <p class="gloss-entry-note">Ensayo cardiovascular: SELECT (2023) · Aprobaciones: Ozempic (FDA 2017), Wegovy (FDA 2021) · Desarrollador: Novo Nordisk</p>
         </div>
 
+
+        <div class="gloss-entry" data-cat="metabolicas" data-terms="orforglipron foundayo wegovy pastilla oral semaglutida GLP-1 obesidad pildora lilly novo nordisk peso">
+          <span class="estado-badge aprobado">Aprobado FDA · Dic 2025 – Abr 2026</span>
+          <p class="gloss-entry-sigla">Wegovy oral · Foundayo (orforglipron)</p>
+          <p class="gloss-entry-nombre">Agonistas GLP-1 en Pastilla · Obesidad</p>
+          <p class="gloss-entry-desc">Hasta 2025 los fármacos más eficaces contra la obesidad eran inyectables. En diciembre de 2025 la FDA aprobó la versión oral de semaglutida (Wegovy en pastilla), con pérdidas cercanas al 17% del peso en 64 semanas con la dosis de 25 mg; se toma en ayunas y con 30 minutos de espera antes de comer. El 1 de abril de 2026 aprobó Foundayo (orforglipron, Eli Lilly), un GLP-1 de molécula pequeña que se toma sin restricciones de comida o bebida: con la dosis más alta (36 mg) los participantes perdieron <strong>11.2% del peso corporal</strong> en más de 16 meses, frente al 2.1% con placebo. La FDA tardó 50 días en revisarlo, la aprobación más rápida de una clase nueva de fármaco desde 2002 según la agencia. Ambas pastillas bajan menos peso que las inyecciones (Zepbound, ~21% de promedio), pero amplían el acceso: el precio de bolsillo parte de $149 al mes.</p>
+          <p class="gloss-entry-note">Aprobaciones: Wegovy oral (FDA dic 2025) · Foundayo (FDA 1 abr 2026, programa de revisión prioritaria nacional) · Desarrolladores: Novo Nordisk / Eli Lilly · Limitaciones: costo y cobertura de seguros · No hay ensayo comparativo directo entre ambas</p>
+        </div>
+
       </div>
     </section>
 
@@ -515,7 +552,7 @@
     <section class="gloss-section" data-section="neurologicas">
       <div class="gloss-section-header">
         <span class="gloss-section-tag neurologicas">Neurológicas</span>
-        <span class="gloss-section-count">3 entradas</span>
+        <span class="gloss-section-count">4 entradas</span>
       </div>
       <div class="gloss-grid">
 
@@ -543,6 +580,15 @@
           <p class="gloss-entry-note">Ensayo: PADOVA (Fase IIb) · Resultado: p=0.0657, HR=0.84 en progresores rápidos · Desarrollador: Roche / AC Immune · Fase III: en planificación</p>
         </div>
 
+
+        <div class="gloss-entry" data-cat="neurologicas" data-terms="huntington AMT-130 ifezuntirgene inilparvovec uniqure terapia genica huntingtina neurodegeneracion cUHDRS">
+          <span class="estado-badge fase3">BLA en revisión prioritaria · Decisión FDA: 1 may 2027</span>
+          <p class="gloss-entry-sigla">AMT-130 (ifezuntirgene inilparvovec)</p>
+          <p class="gloss-entry-nombre">Terapia Génica · Enfermedad de Huntington</p>
+          <p class="gloss-entry-desc">Hoy no existe ningún tratamiento que frene el avance del Huntington. AMT-130 es una terapia génica de una sola aplicación, administrada mediante neurocirugía guiada por resonancia, que usa un virus AAV5 para llevar un microARN que silencia el gen de la huntingtina. En septiembre de 2025 uniQure reportó que la dosis alta <strong>redujo la progresión de la enfermedad en un 75% a los 36 meses</strong> (escala cUHDRS) en un estudio de 29 pacientes. El camino regulatorio ha sido irregular: en marzo de 2026 la FDA dijo que los datos eran insuficientes; en junio cambió de postura y admitió una solicitud de aprobación acelerada; en noviembre la aceptó con revisión prioritaria y prevé un comité asesor. Importante: la comparación fue contra datos externos, no contra un grupo placebo, y un ensayo confirmatorio de unos 200 participantes debería comenzar a reclutar a fines de 2026.</p>
+          <p class="gloss-entry-note">Solicitud (BLA) presentada: sep 2026 · Aceptada: 2 nov 2026 · Fecha objetivo FDA: 1 may 2027 · Designaciones: RMAT, Breakthrough, Fast Track · Desarrollador: uniQure · Aún no aprobada</p>
+        </div>
+
       </div>
     </section>
 
@@ -552,7 +598,7 @@
     <section class="gloss-section" data-section="geneticas">
       <div class="gloss-section-header">
         <span class="gloss-section-tag geneticas">Genéticas / Enfermedades Raras</span>
-        <span class="gloss-section-count">5 entradas</span>
+        <span class="gloss-section-count">6 entradas</span>
       </div>
       <div class="gloss-grid">
 
@@ -589,11 +635,41 @@
         </div>
 
         <div class="gloss-entry" data-cat="geneticas" data-terms="ryoncil omidubicel GVHD enfermedad injerto huésped pediátrica corticoides esteroide">
-          <span class="estado-badge aprobado">Aprobado FDA · May 2023</span>
+          <span class="estado-badge aprobado">Aprobado FDA · Dic 2024</span>
           <p class="gloss-entry-sigla">Ryoncil (remestemcel-L)</p>
           <p class="gloss-entry-nombre">Terapia Celular Mesenquimal · Enfermedad Injerto Contra Huésped Pediátrica</p>
-          <p class="gloss-entry-desc">La enfermedad injerto contra huésped (GVHD) aguda resistente a esteroides tiene una mortalidad del 80% en niños. Ryoncil fue el primer tratamiento celular aprobado para esta indicación en pacientes pediátricos. Usa células madre mesenquimales derivadas de médula ósea de donante para suprimir la respuesta inmune descontrolada. En el ensayo pivotal, mostró una <strong>tasa de respuesta global del 70%</strong>, con más de la mitad de los respondedores vivos a los 12 meses. Primer fármaco aprobado por la FDA para GVHD pediátrico refractario.</p>
-          <p class="gloss-entry-note">Aprobación FDA: mayo 2023 · Indicación: GVHD aguda cortico-refractaria, pediátrica · Tipo: células madre mesenquimales alogénicas · Desarrollador: Mesoblast</p>
+          <p class="gloss-entry-desc">La enfermedad injerto contra huésped (GVHD) aguda resistente a esteroides tiene una mortalidad del 80% en niños. Ryoncil fue el primer tratamiento celular aprobado para esta indicación en pacientes pediátricos. Usa células madre mesenquimales derivadas de médula ósea de donante para suprimir la respuesta inmune descontrolada. En el ensayo pivotal, mostró una <strong>tasa de respuesta global del 70%</strong>, y una supervivencia a seis meses cercana al 69%. Es además la primera terapia con células mesenquimales (estromales) aprobada por la FDA, y llegó tras dos cartas de respuesta completa (2020 y 2023) que pedían más datos.</p>
+          <p class="gloss-entry-note">Aprobación FDA: 18 dic 2024 · Indicación: GVHD aguda cortico-refractaria, pacientes desde 2 meses de edad · Tipo: células madre mesenquimales alogénicas · Desarrollador: Mesoblast</p>
+        </div>
+
+
+        <div class="gloss-entry" data-cat="geneticas" data-terms="baby KJ CPS1 base editing edicion de bases crispr personalizada plausible mecanismo ciclo de la urea CHOP Penn Berkeley n-of-1 individualizada">
+          <span class="estado-badge breakthrough">Primer caso · 2025 · Guía FDA · Feb 2026</span>
+          <p class="gloss-entry-sigla">Edición Genética Personalizada</p>
+          <p class="gloss-entry-nombre">Base Editing a Medida (bebé KJ) · Vía FDA de «Mecanismo Plausible»</p>
+          <p class="gloss-entry-desc">En 2025, equipos de CHOP, Penn y Berkeley diseñaron, fabricaron y administraron una terapia de edición de bases hecha para un solo paciente: KJ Muldoon, un bebé con deficiencia grave de CPS1, un trastorno del ciclo de la urea. El tratamiento le permitió tolerar más proteína con menos medicación para controlar el amoníaco. En febrero de 2026 la FDA publicó el borrador de guía del marco de «mecanismo plausible», que permitiría autorizar tratamientos individualizados para enfermedades genéticas raras de causa biológica conocida, evaluando la plataforma y no cada edición por separado. El equipo prepara un ensayo «paraguas» para los siete genes del ciclo de la urea. <strong>Es un borrador de guía, no una aprobación</strong>, y la agencia insiste en que el estándar de evidencia seguirá siendo alto.</p>
+          <p class="gloss-entry-note">Equipo: CHOP, Penn Medicine, Innovative Genomics Institute (UC Berkeley) · Tecnología: base editing in vivo con nanopartículas lipídicas · Publicación: NEJM 2025 · FDA: borrador de guía, 23 feb 2026</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN: AUTOINMUNES
+    ══════════════════════════════════════════ -->
+    <section class="gloss-section" data-section="inmunologia">
+      <div class="gloss-section-header">
+        <span class="gloss-section-tag inmunologia">Autoinmunes</span>
+        <span class="gloss-section-count">1 entrada</span>
+      </div>
+      <div class="gloss-grid">
+
+        <div class="gloss-entry" data-cat="inmunologia" data-terms="lupus CAR-T obe-cel obecabtagene autolus CARLYSLE LUMINA nefritis autoinmune CD19 linfocitos B">
+          <span class="estado-badge fase2">Fase I · EULAR Jun 2026</span>
+          <p class="gloss-entry-sigla">Obe-cel en Lupus</p>
+          <p class="gloss-entry-nombre">CAR-T Anti-CD19 · Lupus Eritematoso Sistémico Refractario</p>
+          <p class="gloss-entry-desc">Las CAR-T nacieron para cánceres de la sangre, pero también eliminan los linfocitos B que fabrican los autoanticuerpos del lupus. En el ensayo de Fase I CARLYSLE (UCL/UCLH, con obecabtagene autoleucel de Autolus), presentado en EULAR en junio de 2026, nueve adultos con lupus grave y muy activo —la mayoría con afectación renal— habían sido tratados hasta noviembre de 2025. En el grupo de dosis más baja, <strong>5 de 6 pacientes alcanzaron remisión</strong> según criterios estándar. Es una muestra diminuta; la Fase II LUMINA, con reclutamiento en el Reino Unido, busca confirmarlo. Varias compañías prueban además versiones in vivo y alogénicas (preparadas en serie) para enfermedades autoinmunes.</p>
+          <p class="gloss-entry-note">Ensayos: CARLYSLE (Fase I) · LUMINA (Fase II, NCT07053800) · Institución: UCL / UCLH · Desarrollador: Autolus Therapeutics · Datos preliminares, pocos pacientes</p>
         </div>
 
       </div>
@@ -688,7 +764,7 @@
         <a href="../" class="footer-logo">Mundo Maravilloso</a>
         <p class="footer-tagline">Ciencia · Misterio · Fenómenos · Futuro</p>
         <p class="footer-desc">Una publicación independiente sobre los grandes misterios que la ciencia todavía no ha resuelto.</p>
-        <span class="footer-edition-badge">Actualización continua · Julio 2026</span>
+        <span class="footer-edition-badge">Actualización continua · Diciembre 2026</span>
       </div>
       <div class="footer-nav-grid">
         <div class="footer-nav-col">
