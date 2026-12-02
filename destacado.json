@@ -1,11 +1,19 @@
 [
-    {
-    "titulo": "PURSUE Release 06: lo más destacado (war.gov/UFO)",
-    "descripcion": "El 18 de septiembre de 2026 el Departamento de Guerra sumó 72 archivos a war.gov/UFO. Ordenamos los seis hallazgos que más importan de la sexta tanda: el archivo del programa AAWSAP, el audio de Ruppelt de 1952 y la primera fuente policial del registro.",
+ {
+    "titulo": "PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO)",
+    "descripcion": "La Release 08 de war.gov/UFO (20 nov 2026) trae un radar a Mach 2,5 con su propia salvedad, un plan de bóveda que la DIA no apoyó y una CIA de 1952 que cambia de idea en dos meses. Repasamos quién discute con quién en los 43 archivos.",
     "categoria": "documentos",
-    "fecha": "23 sep 2026",
-    "imagen": "articulos/hero/6rel.jpg",
-    "url": "articulos/pursue-release-06-lo-mas-destacado.html"
+    "fecha": "27 nov 2026",
+    "imagen": "articulos/hero/8rel.jpg",
+    "url": "pursue-release-08-la-tanda-de-los-desacuerdos.html"
+  },
+    {
+    "titulo": "PURSUE Release 07: la tanda de los relatos (war.gov/UFO)",
+    "descripcion": "La Release 07 de war.gov/UFO (23 oct 2026) no trae una sola prueba física: trae testigos, un contratista y una declaración jurada. Repasamos qué se puede comprobar de cada documento y qué es palabra de alguien.",
+    "categoria": "documentos",
+    "fecha": "03 nov 2026",
+    "imagen": "articulos/hero/7rel.jpg",
+    "url": "pursue-release-07-la-tanda-de-los-relatos.html"
   },
  {
     "titulo": "¿Está temblando más la Tierra? Lo que dice la ciencia sobre los sismos de 2026 y el mito del \"Big One\" global",
@@ -14,13 +22,5 @@
     "fecha": "19 ago 2026",
     "imagen": "articulos/hero/bigone.jpg",
     "url": "articulos/terremotos-2026-el-mito-del-big-one.html"
-  },
- {
-    "titulo": "Análisis: 5th Release (war.gov/UFO)",
-    "descripcion": "DESTACADO: El 7 de agosto de 2026 el Departamento de Guerra publicó 41 archivos nuevos en war.gov/UFO. Repasamos —con las imágenes oficiales del FBI— los casos que más está comentando la gente: el triángulo de Bagram, el enjambre del Golfo de Omán y la esfera de Brasil de 1963.",
-    "categoria": "Documentos",
-    "fecha": "8 ago 2026",
-    "imagen": "https://www.war.gov/portals/1/Interactive/2026/UFO/080726/Slideshow/FBI-UAP-D025_Digital-Rendering_Airborne-Triangle_2002.jpg",
-    "url": "articulos/pursue-release-05-mas-extrano.html"
   }
 ]
