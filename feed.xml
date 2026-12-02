@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:54:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:36:59 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO)</title>
+      <link>https://mundomag.fyi/articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html</guid>
+      <description>La Release 08 de war.gov/UFO (20 nov 2026) trae un radar a Mach 2,5 con su propia salvedad, un plan de bóveda que la DIA no apoyó y una CIA de 1952 que cambia de idea en dos meses. Repasamos quién discute con quién en…</description>
+      <category>documentos</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>PURSUE Release 07: la tanda de los relatos (war.gov/UFO)</title>
       <link>https://mundomag.fyi/articulos/pursue-release-07-la-tanda-de-los-relatos.html</link>
@@ -236,14 +244,6 @@
       <link>https://mundomag.fyi/articulos/hollywood-et-p1.html</link>
       <guid isPermaLink="true">https://mundomag.fyi/articulos/hollywood-et-p1.html</guid>
       <description>Hollywood construyó el guión del primer contacto antes que ningún gobierno. De Méliès a Spielberg: cómo el cine programó lo que el mundo espera ver.</description>
-      <category>cultura</category>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El mito del Primer Contacto — Parte 2</title>
-      <link>https://mundomag.fyi/articulos/hollywood-et-p2.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/hollywood-et-p2.html</guid>
-      <description>Documentales y series sobre UAPs que moldearon el debate público: desde los pioneros de los 90 hasta Netflix. Guía de dónde ver cada producción.</description>
       <category>cultura</category>
       <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
