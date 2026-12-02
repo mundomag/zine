@@ -1,15 +1,56 @@
-[	 
- {
+[
+  {
+    "fecha": "02 dic",
+    "tipo": "aviso",
+    "texto": "Yale, 4 y 5 de diciembre: el simposio «Thinking about the Impossible» debate cómo se evalúan las afirmaciones extraordinarias, con panel de la Society for UAP Studies"
+  },
+  {
+    "fecha": "02 dic",
+    "tipo": "noticia",
+    "texto": "Geminidas 2026: pico la noche del 13 al 14 de diciembre, hasta 150 meteoros por hora en condiciones ideales — con Luna creciente que apenas estorba"
+  },
+  {
+    "fecha": "20 nov",
+    "tipo": "aviso",
+    "destacado": true,
+    "texto": "Octavo Release — 40 documentos y 3 videos nuevos en war.gov/UFO: el archivo ya suma 521 archivos en ocho tandas, con rastro documental sobre Skinwalker Ranch // ver sección de desclasificaciones"
+  },
+  {
+    "fecha": "20 nov",
+    "tipo": "noticia",
+    "texto": "El Departamento de Guerra confirma que ya trabaja en el noveno release de archivos UAP — liberación continua, sin fecha anunciada"
+  },
+  {
+    "fecha": "18 nov",
+    "tipo": "noticia",
+    "destacado": true,
+    "texto": "Voyager 1 alcanzó el 18 de noviembre un día-luz de la Tierra (~16.094 millones de millas): una señal tarda 24 horas en llegar y 48 en completar un ida y vuelta. Próximo hito: 4 de febrero de 2027, un día-luz del Sol"
+  },
+  {
+    "fecha": "23 oct",
+    "tipo": "noticia",
+    "texto": "7º release PURSUE: 10 archivos, entre ellos reportes de agentes federales sobre un triángulo negro mate y silencioso cerca de una instalación segura, y un informe de 2010 sobre Skinwalker Ranch"
+  },
+  {
+    "fecha": "18 sep",
+    "tipo": "noticia",
+    "texto": "6º release PURSUE: filmaciones de Tremonton (Utah, 1952), videos de celular de un oficial de Colorado y documentos de la DIA sobre el programa AAWSAP de 2008"
+  },
+  {
+    "fecha": "14 sep",
+    "tipo": "noticia",
+    "texto": "Gobierno de EE. UU. anuncia una exención legal para que empleados actuales y antiguos bajo acuerdos de confidencialidad compartan información UAP con PURSUE"
+  },
+  {
     "fecha": "7 ago",
     "tipo": "aviso",
-    "texto": "Análisis: 5th Release (war.gov/UFO)"	
- },
- {
+    "texto": "Análisis: 5th Release (war.gov/UFO)"
+  },
+  {
     "fecha": "7 ago",
     "tipo": "aviso",
-	  "destacado": true,
+    "destacado": true,
     "texto": "Quinto Release —  El 7 de agosto de 2026 el Departamento de Guerra publicó 41 archivos nuevos en war.gov/UFO. // ver sección de desclasificaciones"
-	
   },
   {
     "fecha": "11 jul",
@@ -24,14 +65,13 @@
   {
     "fecha": "11 jul",
     "tipo": "noticia",
-	"texto": "4º release PURSUE: 19 videos infrarrojos 'no resueltos', el más comentado sobre el Atlántico en 2020 — el archivo supera ya los 300 expedientes desde mayo"
+    "texto": "4º release PURSUE: 19 videos infrarrojos 'no resueltos', el más comentado sobre el Atlántico en 2020 — el archivo supera ya los 300 expedientes desde mayo"
   },
   {
     "fecha": "07 jul",
     "tipo": "aviso",
     "texto": "La otra cara del apagón: la degradación secreta, el jailbreak y el regreso de Fable 5"
   },
-  
   {
     "fecha": "03 jul",
     "tipo": "aviso",
@@ -53,18 +93,17 @@
     "tipo": "noticia",
     "texto": "Anthropic restauró el acceso a Claude Fable 5 y Mythos 5 el 1 de julio, tras el levantamiento de los controles de exportación que forzaron su apagón"
   },
-	{
+  {
     "fecha": "01 jul",
     "tipo": "aviso",
     "texto": "Disponible nueva sección fija: Voyager 1 - Fue diseñada para durar cuatro años. Hoy, casi cincuenta después, transmite desde el espacio interestelar a 160 bits por segundo "
   },
-
   {
     "fecha": "01 jul",
     "tipo": "aviso",
     "texto": "El Observador: un oficial australiano acusó a la CIA de encubrimiento en 1971 — y el documento lleva décadas disponible para quien quiera leerlo"
   },
-	{
+  {
     "fecha": "01 jul",
     "tipo": "aviso",
     "texto": "Doc. Australia 1971: la CIA impulsó en 1953 una campaña de desacreditación sobre OVNIs que duró no dos años, sino dos décadas"
