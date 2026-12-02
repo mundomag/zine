@@ -5,7 +5,7 @@
     "categoria": "documentos",
     "fecha": "27 nov 2026",
     "imagen": "articulos/hero/8rel.jpg",
-    "url": "pursue-release-08-la-tanda-de-los-desacuerdos.html"
+    "url": "articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html"
   },
     {
     "titulo": "PURSUE Release 07: la tanda de los relatos (war.gov/UFO)",
@@ -13,14 +13,14 @@
     "categoria": "documentos",
     "fecha": "03 nov 2026",
     "imagen": "articulos/hero/7rel.jpg",
-    "url": "pursue-release-07-la-tanda-de-los-relatos.html"
+    "url": "articulos/pursue-release-07-la-tanda-de-los-relatos.html"
   },
  {
-    "titulo": "¿Está temblando más la Tierra? Lo que dice la ciencia sobre los sismos de 2026 y el mito del \"Big One\" global",
-    "descripcion": "Diez sismos de magnitud 7+ en lo que va de 2026, un clúster que disparó las alarmas en redes. Repasamos el catálogo completo del USGS, el origen real del término \"Big One\" y por qué la ciencia dice que el clima sísmico…",
-    "categoria": "geociencia",
-    "fecha": "19 ago 2026",
-    "imagen": "articulos/hero/bigone.jpg",
-    "url": "articulos/terremotos-2026-el-mito-del-big-one.html"
+    "titulo": "¿Es un delito guardar semillas? Patentes, Monsanto y Bayer.",
+    "descripcion": "Dos sentencias, una fusión de 63.000 millones y tratados comerciales: qué es verdad y qué es mito sobre Monsanto, Bayer y la prohibición de guardar para resembrar.",
+    "categoria": "sistema-alimentario",
+    "fecha": "02 dic 2026",
+    "imagen": "articulos/hero/sem1.jpg",
+    "url": "articulos/semillas-patentadas-monsanto-bayer.html"
   }
 ]
