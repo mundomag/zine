@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:29:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:21:19 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>J. J. Benítez y Gog: no es una profecía, sino una advertencia</title>
+      <link>https://mundomag.fyi/articulos/jj-benitez-gog-advertencia-desinformacion.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/jj-benitez-gog-advertencia-desinformacion.html</guid>
+      <description>Un recorrido por el libro Gog (2018), las declaraciones de J. J. Benítez sobre agosto de 2027, el mecanismo de la verdad disfrazada de mentira y el debate entre creadores, entrevistadores y analistas.</description>
+      <category>medios-y-desinformacion</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>¿Es un delito guardar semillas? Patentes, Monsanto y Bayer.</title>
       <link>https://mundomag.fyi/articulos/semillas-patentadas-monsanto-bayer.html</link>
@@ -238,14 +246,6 @@
       <description>Columna de opinión. UMBRA, Grusch y 120 años de cine alienígena vistos juntos no cuentan una historia de secretos. Cuentan una historia de negocio.</description>
       <category>columna</category>
       <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>David Grusch: El hombre que cambió todo</title>
-      <link>https://mundomag.fyi/articulos/grusch-el-hombre-que-cambio-todo.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/grusch-el-hombre-que-cambio-todo.html</guid>
-      <description>David Grusch pasó de oficial de inteligencia en las sombras al Capitolio. Sus declaraciones sobre craft no humanos son el punto de no retorno en el debate UAP.</description>
-      <category>documentos</category>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
