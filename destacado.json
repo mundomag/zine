@@ -9,19 +9,21 @@
   
   },
     {
-    "titulo": "PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO)",
-    "descripcion": "La Release 08 de war.gov/UFO (20 nov 2026) trae un radar a Mach 2,5 con su propia salvedad, un plan de bóveda que la DIA no apoyó y una CIA de 1952 que cambia de idea en dos meses. Repasamos quién discute con quién en los 43 archivos.",
-    "categoria": "documentos",
-    "fecha": "27 nov 2026",
-    "imagen": "articulos/hero/8rel.jpg",
-    "url": "articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html" 
-       },
- {    
+
    "titulo": "¿Es un delito guardar semillas? Patentes, Monsanto y Bayer.",
     "descripcion": "Dos sentencias, una fusión de 63.000 millones y tratados comerciales: qué es verdad y qué es mito sobre Monsanto, Bayer y la prohibición de guardar para resembrar.",
     "categoria": "sistema-alimentario",
     "fecha": "02 dic 2026",
     "imagen": "articulos/hero/sem1.jpg",
     "url": "articulos/semillas-patentadas-monsanto-bayer.html"
-  }
+
+       },
+ {    
+   "titulo": "PURSUE Release 08: la tanda de los desacuerdos (war.gov/UFO)",
+    "descripcion": "La Release 08 de war.gov/UFO (20 nov 2026) trae un radar a Mach 2,5 con su propia salvedad, un plan de bóveda que la DIA no apoyó y una CIA de 1952 que cambia de idea en dos meses. Repasamos quién discute con quién en los 43 archivos.",
+    "categoria": "documentos",
+    "fecha": "27 nov 2026",
+    "imagen": "articulos/hero/8rel.jpg",
+    "url": "articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html" 
+ }
 ]
