@@ -11,6 +11,7 @@
     nombre: 'San Salvador',                 // lugar por defecto (si el visitante no da permiso de ubicación)
     lat: 13.6929, lon: -89.2182,
     pedirGPS: true,                         // false = no pide permiso, usa siempre el lugar por defecto
+    url: 'https://mundomag.fyi/artifacts/runner.html',   // app completa (destino del botón)
     fuenteMax: 18                           // tamaño máximo de letra base (px) de la tarjeta
   };
 
@@ -35,7 +36,7 @@
 
   /* ── CSS ── */
   var css =
-    '.rw{position:relative;overflow:hidden;box-sizing:border-box;margin:0 0 1.25rem;padding:6px;max-width:420px;background:#05080f;border:1px solid var(--border,rgba(201,168,76,.2));--w:340px;--h:480px}' +
+    '.rw{position:relative;overflow:hidden;box-sizing:border-box;margin:0;padding:6px;max-width:420px;background:#05080f;border:1px solid var(--border,rgba(201,168,76,.2));--w:340px;--h:480px}' +
     '.rw-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;background:#05080f}' +
     '.rw-bg>*{position:absolute;pointer-events:none}' +
     '.rw-glow{inset:0;background:radial-gradient(75% 42% at var(--gx,50%) 70%,rgba(var(--gc,255,140,70),var(--ga,0)),transparent 72%)}' +
@@ -87,6 +88,9 @@
     '.rw-ccs{font-size:.62em;line-height:1.25;opacity:.75;white-space:normal;overflow-wrap:anywhere;margin-top:.25em}' +
     '.rw-t-meteor{--c:#9cc9ff}.rw-t-estacion{--c:#e3bd95}.rw-t-eclipse{--c:#ff9d6b}.rw-t-conj{--c:#c9a6ff}.rw-t-planeta{--c:#f2b84b}' +
     '.rw-cet.meas .rw-cc{height:auto}' +
+    '.rw-cta{display:flex;align-items:center;justify-content:center;gap:.5rem;box-sizing:border-box;max-width:420px;margin:-1px 0 1.25rem;padding:.6rem 1rem;background:var(--gold,#c9a84c);border:1px solid var(--gold,#c9a84c);color:var(--ink,#0d0d0f);text-decoration:none;font:700 .6rem/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;transition:background .2s,border-color .2s}' +
+    '.rw-cta::after{content:"→";transition:transform .2s}' +
+    '.rw-cta:hover{background:var(--gold-light,#e8c97a);border-color:var(--gold-light,#e8c97a)}.rw-cta:hover::after{transform:translateX(4px)}' +
     '@media (prefers-reduced-motion:reduce){.rw-cld,.rw-stars2{animation:none}}';
   var st = document.createElement('style');
   st.textContent = css;
@@ -111,7 +115,8 @@
         '<div class="rw-dc"><div class="rw-dic"></div><div class="rw-dtp rw-d">--</div><div class="rw-dr"></div><div class="rw-dds"></div></div>' +
         '<div class="rw-ce"><div class="rw-ceh"><span class="rw-ceht"></span><span class="rw-cecn"></span></div><div class="rw-cev"><div class="rw-cet"></div></div></div>' +
       '</div>' +
-    '</section>';
+    '</section>' +
+    '<a class="rw-cta" href="' + CFG.url + '">Abrir RUNNER completo</a>';
 
   var $ = function (s) { return mount.querySelector(s); };
   var root = $('.rw'), card = $('.rw-card'), bg = $('.rw-bg');
