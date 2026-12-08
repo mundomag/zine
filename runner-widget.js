@@ -5,7 +5,7 @@
  * Todo es autónomo: inyecta su CSS y usa solo Open-Meteo (sin clave) y BigDataCloud (nombre del lugar). */
 (function () {
   'use strict';
-
+ 
   /* ── Ajustes ── */
   var CFG = {
     nombre: 'San Salvador',                 // lugar por defecto (si el visitante no da permiso de ubicación)
@@ -116,7 +116,7 @@
         '<div class="rw-ce"><div class="rw-ceh"><span class="rw-ceht"></span><span class="rw-cecn"></span></div><div class="rw-cev"><div class="rw-cet"></div></div></div>' +
       '</div>' +
     '</section>' +
-    '<a class="rw-cta" href="' + CFG.url + '">Abrir RUNNER completo</a>';
+    '<a class="rw-cta" href="' + CFG.url + '">Abrir la App completa</a>';
 
   var $ = function (s) { return mount.querySelector(s); };
   var root = $('.rw'), card = $('.rw-card'), bg = $('.rw-bg');
