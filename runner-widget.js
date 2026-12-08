@@ -12,7 +12,7 @@
     lat: 13.6929, lon: -89.2182,
     pedirGPS: true,                         // false = no pide permiso, usa siempre el lugar por defecto
     url: 'https://mundomag.fyi/artifacts/runner.html',   // app completa (destino del botón)
-    fuenteMax: 18                           // tamaño máximo de letra base (px) de la tarjeta
+    fuenteMax: 15                           // tamaño máximo de letra base (px) de la tarjeta
   };
 
   var mount = document.getElementById('runnerWidget');
@@ -91,6 +91,23 @@
     '.rw-cta{display:flex;align-items:center;justify-content:center;gap:.5rem;box-sizing:border-box;max-width:420px;margin:-1px 0 1.25rem;padding:.6rem 1rem;background:var(--gold,#c9a84c);border:1px solid var(--gold,#c9a84c);color:var(--ink,#0d0d0f);text-decoration:none;font:700 .6rem/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;transition:background .2s,border-color .2s}' +
     '.rw-cta::after{content:"→";transition:transform .2s}' +
     '.rw-cta:hover{background:var(--gold-light,#e8c97a);border-color:var(--gold-light,#e8c97a)}.rw-cta:hover::after{transform:translateX(4px)}' +
+
+    /* ── Versión compacta ── */
+    '.rw{padding:4px}' +
+    '.rw-card{padding:.5em .75em .45em;line-height:1.15}' +
+    '.rw-stm{font-size:2.1em}' +
+    '.rw-sdt{font-size:.85em}' +
+    '.rw-dc{margin-top:.1em}' +
+    '.rw-dic .rw-wi{width:1.8em;height:1.8em}' +
+    '.rw-dtp{font-size:1.5em}' +
+    '.rw-dds{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}' +
+    '.rw-ce{margin-top:.25em;padding-top:.25em}' +
+    '.rw-ceh{margin-bottom:.3em}' +
+    '.rw-cc{padding:.2em .4em .2em .3em;margin-bottom:.2em}' +
+    '.rw-cl b{font-size:1.25em}' +
+    '.rw-ccn,.rw-ccs{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+    '.rw-cta{padding:.5rem 1rem;margin-bottom:1rem}' +
+
     '@media (prefers-reduced-motion:reduce){.rw-cld,.rw-stars2{animation:none}}';
   var st = document.createElement('style');
   st.textContent = css;
@@ -116,7 +133,7 @@
         '<div class="rw-ce"><div class="rw-ceh"><span class="rw-ceht"></span><span class="rw-cecn"></span></div><div class="rw-cev"><div class="rw-cet"></div></div></div>' +
       '</div>' +
     '</section>' +
-    '<a class="rw-cta" href="' + CFG.url + '">Abrir la App completa</a>';
+    '<a class="rw-cta" href="' + CFG.url + '">Mira la app completa</a>';
 
   var $ = function (s) { return mount.querySelector(s); };
   var root = $('.rw'), card = $('.rw-card'), bg = $('.rw-bg');
@@ -464,7 +481,7 @@
   /* ── Tamaño: la letra se ajusta al ancho de la tarjeta, como en el móvil ── */
   function fit() {
     var w = card.offsetWidth; if (!w) return;
-    var f = Math.max(9, Math.min(CFG.fuenteMax, w / 18));
+    var f = Math.max(9, Math.min(CFG.fuenteMax, w / 22));
     card.style.fontSize = f + 'px';
     for (var i = 0; i < 16 && elStm.scrollWidth > elStm.clientWidth + 1 && f > 9; i++) { f -= .75; card.style.fontSize = f + 'px'; }
     root.style.setProperty('--w', root.offsetWidth + 'px'); root.style.setProperty('--h', root.offsetHeight + 'px');
