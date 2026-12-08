@@ -2777,7 +2777,7 @@ async function poll(){try{
   (j.ac||[]).forEach(a=>{if(a.lat==null||a.lon==null||a.alt_baro==='ground'||a.alt_baro==null)return;
     const id=a.hex,cs=(a.flight||'').trim();seen.add(id);
     const o=AC.get(id)||{trail:[]};
-    Object.assign(o,{id,cs,t:a.t||'',lat:a.lat,lon:a.lon,alt:a.alt_baro*.3048,gs:(a.gs||0)*.5144,trk:(a.track||0)*rad,vr:(a.baro_rate||0),ts:now-(a.seen||0)*1000,fresh:now});
+    Object.assign(o,{id,cs,t:a.t||'',lat:a.lat,lon:a.lon,alt:a.alt_baro*.3048,gs:(a.gs||0)*.5144,trk:(a.track||0)*rad,vr:(a.baro_rate!=null?a.baro_rate:(a.geom_rate||0)),ts:now-(a.seen||0)*1000,fresh:now});
     AC.set(id,o);if(/^[A-Z]{3}\d/.test(cs))wantRoute(cs);});
   AC.forEach((o,k)=>{if(!seen.has(k)&&now-o.fresh>40000)AC.delete(k);});
   ok=true;}catch(e){ok=false;S.err=(e&&e.message)||String(e);probe();}}
@@ -2789,7 +2789,8 @@ function role(o){const r=RT.get(o.cs);
   if(r&&(r.d||r.o))return'over';
   const d=hav(o.lat,o.lon,AIRPORT.lat,AIRPORT.lon);
   if(o.alt<6500&&d<180e3){const toward=Math.cos(brg(o.lat,o.lon,AIRPORT.lat,AIRPORT.lon)-o.trk)>.3;
-    if(o.vr<-300&&toward)return'in';if(o.vr>300&&!toward)return'out';}
+    if(o.vr<-300&&toward)return'in';if(o.vr>300&&!toward)return'out';
+    if(d<60e3&&o.alt<4000){if(o.vr<-300)return'in';if(o.vr>300)return'out';}}   // circuito de aproximación / despegue cerca del aeropuerto
   return'over';}
 // ── posición actual (dead-reckoning entre sondeos) → pantalla ──
 function where(o,t){const dt=Math.min((t-o.ts)/1000,60),d=o.gs*dt/R,la=o.lat*rad,lo=o.lon*rad,
@@ -2857,16 +2858,16 @@ function draw(){g.clearRect(0,0,innerWidth,innerHeight);
 window.__airReload=async()=>{AC.clear();ok=null;S.at=0;await poll();};
 /* ── móvil: en vez de dibujar sobre el cielo, los vuelos llegando/saliendo van al carrusel de la tarjeta ── */
 function mobTick(){try{
-  K=window.__S||K;const t=Date.now(),E=x=>String(x).replace(/[<>&]/g,''),list=[];let ni=0,no=0;
-  AC.forEach(o=>{const ro=role(o);if(ro==='in')ni++;else if(ro==='out')no++;else return;
+  K=window.__S||K;const t=Date.now(),E=x=>String(x).replace(/[<>&]/g,''),list=[];let ni=0,no=0,nv=0;
+  AC.forEach(o=>{const ro=role(o);if(ro==='in')ni++;else if(ro==='out')no++;else{nv++;return;}
     const w=where(o,t);list.push({o,ro,w,d:hav(w.lat,w.lon,AIRPORT.lat,AIRPORT.lon)});});
   list.sort((a,b)=>a.d-b.d);const L=list.slice(0,8);
   const AR={in:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg>',out:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M6 10l6-6 6 6"/></svg>'};
   const PI='<svg class="ai" viewBox="-10 -10 20 20" fill="currentColor"><path d="M0-10C1-10 1.6-8 1.6-6L1.6-2L9 2.5L9 4L1.6 2L1.6 6.5L4 8.2L4 9.5L0 8.6L-4 9.5L-4 8.2L-1.6 6.5L-1.6 2L-9 4L-9 2.5L-1.6-2L-1.6-6C-1.6-8-1-10 0-10Z"/></svg>';
   const cards=L.map(it=>{const o=it.o,ro=it.ro,inf=info(o,ro,t),eta=(ro==='in'&&o.gs>40)?Math.max(1,Math.round(it.d/o.gs/60)):null,ft=Math.round(it.w.alt*3.28084/100)*100;
     return'<div class="cc t-'+ro+'"><div class="cl"><b>'+AR[ro]+'</b><i>'+(ro==='in'?'llega':'sale')+'</i><em>'+ft+' ft</em></div><div class="cr"><div class="cth">'+PI+'<span class="ccn">'+E(inf[0])+'</span></div><div class="ccs">'+E(inf[1]+(eta?' · aterriza en ~'+eta+' min':''))+'</div></div></div>';});
-  MobCar.set('acc',{sig:ok+'|'+L.map(it=>it.o.id+it.ro).join()+'|'+Math.floor(t/15000),title:'Vuelos · '+ni+' llegando · '+no+' saliendo',cards,
-    empty:ok===null?'Conectando con ADS-B…':ok===false?'Sin conexión ADS-B':'Sin vuelos llegando ni saliendo'});
+  MobCar.set('acc',{sig:ok+'|'+nv+'|'+L.map(it=>it.o.id+it.ro).join()+'|'+Math.floor(t/15000),title:'Vuelos · '+ni+' llegando · '+no+' saliendo',cards,
+    empty:ok===null?'Conectando con ADS-B…':ok===false?'Sin conexión ADS-B':'Sin vuelos llegando ni saliendo'+(nv?' · '+nv+' de paso':'')});
 }catch(e){console.warn('vuelos',e);}}
 if(MOBILE){mobTick();setInterval(mobTick,1000);}else frame();
 })();
