@@ -2718,7 +2718,9 @@ const PV=[{n:'adsb.fi',u:(a,o,r)=>'https://opendata.adsb.fi/api/v2/lat/'+a+'/lon
  {n:'airplanes.live',u:(a,o,r)=>'https://api.airplanes.live/v2/point/'+a+'/'+o+'/'+r},
  {n:'adsb.lol',u:(a,o,r)=>'https://api.adsb.lol/v2/point/'+a+'/'+o+'/'+r}];
 PV.slice().forEach(q=>PV.push({n:q.n+'+proxy',u:(a,o,r)=>PROXY+encodeURIComponent(q.u(a,o,r))}));
-const LOCAL=/^https?:$/.test(location.protocol);if(LOCAL)PV.unshift({n:'servidor local',u:(a,o,r)=>'/adsb/'+a+'/'+o+'/'+r});   // lo atiende servir.py
+const API_BASE='https://vuelo-api.vercel.app';   // ← pega aquí la URL de tu Worker de Cloudflare, sin barra final (ej: 'https://vuelos.tuusuario.workers.dev'). Sirve para GitHub.
+const LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);if(LOCAL)PV.unshift({n:'servidor local',u:(a,o,r)=>'/adsb/'+a+'/'+o+'/'+r});   // lo atiende servir.py
+if(API_BASE)PV.unshift({n:'proxy propio',u:(a,o,r)=>API_BASE+'/adsb/'+a+'/'+o+'/'+r});
 let pi=0;
 addEventListener('securitypolicyviolation',e=>{S.csp=(e.blockedURI||'?').slice(0,40)+' ['+e.violatedDirective+']';});
 let prb=0;async function probe(){if(prb++%3)return;S.pr='…';try{await jget('https://api.open-meteo.com/v1/forecast?latitude=13.7&longitude=-89.2&current=temperature_2m');S.pr='ok';}catch(e){S.pr='falla';}}
@@ -2727,7 +2729,7 @@ async function getAC(la,lo){const errs=[];for(let k=0;k<PV.length;k++){const i=(
   try{const j=await jget(p.u(la,lo,RADIUS_NM));j.ac=j.ac||j.aircraft;if(!Array.isArray(j.ac))throw new Error('respuesta rara');pi=i;S.prov=p.n;return j;}
   catch(e){errs.push(p.n+' '+(e.name==='AbortError'?'timeout':e.message));}}
   throw new Error('todas fallaron ('+errs.length+'): '+errs.slice(0,2).join(' | ')+'…');}
-const rfetch=async u=>{if(LOCAL&&u.startsWith(ROUTE)){try{const r=await fetch('/ruta/'+u.slice(ROUTE.length));if(r.ok)return r;}catch(e){}}try{return await fetch(u);}catch(e){return await fetch(PROXY+encodeURIComponent(u));}};
+const rfetch=async u=>{if(API_BASE&&u.startsWith(ROUTE)){try{const r=await fetch(API_BASE+'/ruta/'+u.slice(ROUTE.length));if(r.ok)return r;}catch(e){}}if(LOCAL&&u.startsWith(ROUTE)){try{const r=await fetch('/ruta/'+u.slice(ROUTE.length));if(r.ok)return r;}catch(e){}}try{return await fetch(u);}catch(e){return await fetch(PROXY+encodeURIComponent(u));}};
 const AL={AVA:'Avianca',TAI:'Avianca',LRC:'Avianca',GUG:'Avianca',CMP:'Copa',AAL:'American',UAL:'United',DAL:'Delta',JBU:'JetBlue',NKS:'Spirit',SWA:'Southwest',VOI:'Volaris',AMX:'Aeroméxico',VIV:'Viva Aerobus',ACA:'Air Canada',IBE:'Iberia',AIJ:'Avianca',SKU:'Sky',TSC:'Air Transat',WJA:'WestJet',FDX:'FedEx',UPS:'UPS',DHL:'DHL'};
 const cvs=document.createElement('canvas');cvs.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1';
 document.body.appendChild(cvs);const g=cvs.getContext('2d');if(MOBILE)cvs.style.display='none';
