@@ -850,16 +850,7 @@
       align-items: start;
     }
     .col-left   { grid-area: left; min-width: 0; }
-    /* Con el widget RUNNER la columna es más alta que la pantalla:
-       scroll interno propio mientras está fija, para llegar a todas las tarjetas. */
-    .col-right  {
-      grid-area: right; min-width: 0;
-      position: sticky; top: 46px;
-      max-height: calc(100vh - 56px);
-      overflow-y: auto;
-      scrollbar-width: thin;
-      scrollbar-color: rgba(201,168,76,0.35) transparent;
-    }
+    .col-right  { grid-area: right; min-width: 0; }
 
     .col-left .section {
       max-width: none;
@@ -993,7 +984,7 @@
         grid-template-areas: "left" "right";
         gap: 2.5rem;
       }
-      .col-right { position: static; margin-top: 1rem; max-height: none; overflow: visible; }
+      .col-right { margin-top: 1rem; }
     }
     @media (max-width: 900px) {
       .home-layout {
