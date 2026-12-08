@@ -281,6 +281,9 @@ html.mob #col{font-size:clamp(9px,min(1.9vh,4.2vw),30px);touch-action:auto;curso
 html.mob #col #dm{cursor:default}
 html.mob .car{display:block;font-size:calc(1em - 2pt);margin-top:.3em;padding-top:.25em;border-top:1px solid rgba(255,255,255,.25)}
 html.mob #col.mini .car,html.mob #col.sleep .car{display:none!important}
+/* móvil: el calendario celeste no se encoge; si un texto no cabe en una línea, baja a otra (altura automática) */
+html.mob #cet .ccn,html.mob #cet .ccs{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
+html.mob #cet .cth{align-items:flex-start}
 .carh{display:flex;justify-content:space-between;font-size:.62em;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-bottom:.45em}
 .carv{height:var(--ch,4em);overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent)}
 .cart{will-change:transform}
@@ -707,7 +710,7 @@ function cePos(){$('cet').style.transform=ceS&&ceI?'translateY(-'+(ceI*ceS)+'px)
 function ceOver(t){for(const e of t.querySelectorAll('.ccn,.ccs'))if(e.scrollWidth>e.clientWidth+1)return true;return false;}
 function ceFit(){const ce=$('ce'),t=$('cet'),cs=t.children;if(!cs.length||!ce.offsetParent)return;
   // parte de 2 pt menos que la ficha y baja el tamaño hasta que todo quepa en una sola línea
-  const hi=Math.max(6,(parseFloat(getComputedStyle($('col')).fontSize)||16)-2.667),lo=hi*.2;ce.style.fontSize=hi+'px';
+  const hi=Math.max(6,(parseFloat(getComputedStyle($('col')).fontSize)||16)-2.667),lo=hi*(MOBILE?.75:.2);ce.style.fontSize=hi+'px';
   if(ceOver(t)){let a=lo,b=hi;for(let k=0;k<10;k++){const m=(a+b)/2;ce.style.fontSize=m+'px';if(ceOver(t))b=m;else a=m;}ce.style.fontSize=a+'px';}
   t.classList.add('meas');let h=0;for(const c of cs)h=Math.max(h,c.offsetHeight);t.classList.remove('meas');if(!h)return;
   ce.style.setProperty('--ch',h+'px');ceS=h+(parseFloat(getComputedStyle(cs[0]).marginBottom)||0);t.style.transition='none';cePos();}
