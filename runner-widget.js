@@ -11,7 +11,7 @@
     nombre: 'San Salvador',                 // lugar por defecto (si el visitante no da permiso de ubicación)
     lat: 13.6929, lon: -89.2182,
     pedirGPS: true,                         // false = no pide permiso, usa siempre el lugar por defecto
-    fuenteMax: 22                           // tamaño máximo de letra base (px) de la tarjeta
+    fuenteMax: 18                           // tamaño máximo de letra base (px) de la tarjeta
   };
 
   var mount = document.getElementById('runnerWidget');
@@ -35,7 +35,7 @@
 
   /* ── CSS ── */
   var css =
-    '.rw{position:relative;overflow:hidden;box-sizing:border-box;margin:0 0 2rem;padding:8px;max-width:420px;background:#05080f;border:1px solid var(--border,rgba(201,168,76,.2));--w:340px;--h:480px}' +
+    '.rw{position:relative;overflow:hidden;box-sizing:border-box;margin:0 0 1.25rem;padding:6px;max-width:420px;background:#05080f;border:1px solid var(--border,rgba(201,168,76,.2));--w:340px;--h:480px}' +
     '.rw-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;background:#05080f}' +
     '.rw-bg>*{position:absolute;pointer-events:none}' +
     '.rw-glow{inset:0;background:radial-gradient(75% 42% at var(--gx,50%) 70%,rgba(var(--gc,255,140,70),var(--ga,0)),transparent 72%)}' +
@@ -52,25 +52,25 @@
     '@keyframes rw-drift{from{transform:translateX(calc(var(--w)*-.7))}to{transform:translateX(calc(var(--w)*1.05))}}' +
     '@keyframes rw-pulse{0%,100%{opacity:1}50%{opacity:.3}}' +
 
-    '.rw-card{position:relative;z-index:1;box-sizing:border-box;padding:1em 1.1em .9em;font-size:20px;color:#fff;' +
+    '.rw-card{position:relative;z-index:1;box-sizing:border-box;padding:.75em .95em .65em;font-size:17px;color:#fff;' +
       'font-family:"Unica One","Helvetica Neue",Arial,system-ui,sans-serif;font-synthesis:none;font-weight:300;line-height:1.25;' +
       'text-shadow:0 1px 8px rgba(0,0,0,.55);background:rgba(8,12,20,.42);border:1px solid rgba(255,255,255,.16);border-radius:4px;' +
       'user-select:none;-webkit-user-select:none}' +
     '.rw-d{font-family:"Audiowide","Unica One",system-ui,sans-serif}' +
     '.rw-wi{width:1em;height:1em;display:block;color:#fff}' +
     '.rw-dh{font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
-    '.rw-stm{font-size:3em;letter-spacing:-.02em;line-height:.95;white-space:nowrap;cursor:pointer;touch-action:manipulation}' +
+    '.rw-stm{font-size:2.7em;letter-spacing:-.02em;line-height:.95;white-space:nowrap;cursor:pointer;touch-action:manipulation}' +
     '.rw-stm small{font-size:.36em;opacity:.7;margin-left:.3em;letter-spacing:0}' +
-    '.rw-sdt{font-size:.95em;margin-top:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+    '.rw-sdt{font-size:.92em;margin-top:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
     '.rw-sdt::first-letter{text-transform:uppercase}' +
-    '.rw-dc{display:grid;grid-template-columns:auto auto 1fr;grid-template-areas:"ic tp ds" "ic tp r";align-items:center;column-gap:.5em;margin-top:.25em}' +
+    '.rw-dc{display:grid;grid-template-columns:auto auto 1fr;grid-template-areas:"ic tp ds" "ic tp r";align-items:center;column-gap:.5em;margin-top:.15em}' +
     '.rw-dic{grid-area:ic}.rw-dtp{grid-area:tp}.rw-dr{grid-area:r}.rw-dds{grid-area:ds}' +
-    '.rw-dic .rw-wi{width:2.4em;height:2.4em;stroke-width:1.7}' +
-    '.rw-dtp{font-size:1.9em;font-weight:200;line-height:1}' +
+    '.rw-dic .rw-wi{width:2.1em;height:2.1em;stroke-width:1.7}' +
+    '.rw-dtp{font-size:1.7em;font-weight:200;line-height:1}' +
     '.rw-dr{font-size:.8em;opacity:.85;white-space:nowrap}.rw-dr i{font-style:normal;opacity:.7}' +
     '.rw-dds{font-size:.85em;letter-spacing:.05em;white-space:normal;line-height:1.05}' +
 
-    '.rw-ce{font-size:calc(1em - 2pt);margin-top:.5em;padding-top:.4em;border-top:1px solid rgba(255,255,255,.25)}' +
+    '.rw-ce{font-size:calc(1em - 2pt);margin-top:.35em;padding-top:.3em;border-top:1px solid rgba(255,255,255,.25)}' +
     '.rw-ceh{display:flex;justify-content:space-between;font-size:.62em;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-bottom:.45em}' +
     '.rw-cev{height:var(--ch,5em);overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(180deg,transparent,#000 6%,#000 94%,transparent)}' +
     '.rw-cet{will-change:transform}' +
@@ -459,7 +459,7 @@
   /* ── Tamaño: la letra se ajusta al ancho de la tarjeta, como en el móvil ── */
   function fit() {
     var w = card.offsetWidth; if (!w) return;
-    var f = Math.max(9, Math.min(CFG.fuenteMax, w / 16));
+    var f = Math.max(9, Math.min(CFG.fuenteMax, w / 18));
     card.style.fontSize = f + 'px';
     for (var i = 0; i < 16 && elStm.scrollWidth > elStm.clientWidth + 1 && f > 9; i++) { f -= .75; card.style.fontSize = f + 'px'; }
     root.style.setProperty('--w', root.offsetWidth + 'px'); root.style.setProperty('--h', root.offsetHeight + 'px');
