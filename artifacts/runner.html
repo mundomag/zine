@@ -13,6 +13,14 @@ const MOBILE=(()=>{try{const q=new URLSearchParams(location.search).get('movil')
 if(MOBILE)document.documentElement.classList.add('mob');
 </script>
 <meta name="description" content="RUNNER · Revista Mundo Maravilloso. Monitor del cielo en vivo: clima, radar, sismos, ciclones y vuelos, todo desde tu ubicación.">
+<link rel="manifest" href="/artifacts/runner.webmanifest">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="/artifacts/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/artifacts/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RUNNER">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&display=swap">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2713,7 +2721,6 @@ else{ // ===== MÓVIL: sin shader. Corre la lógica (reloj, clima, tarjeta) + ci
 /* ===== Tráfico aéreo en vivo (ADS-B vía adsb.lol, ruta/aerolínea vía adsbdb) ===== */
 (()=>{
 const AIRPORT={lat:13.4409,lon:-89.0557,iata:'SAL'};   // Aeropuerto Int. Monseñor Romero (Comalapa)
-const APT=new Map([['SAL',{lat:AIRPORT.lat,lon:AIRPORT.lon}]]);   // aeropuertos conocidos: SAL de inicio; los demás se aprenden de las rutas (adsbdb trae sus coordenadas)
 const RADIUS_NM=150, POLL_MS=8000; let SHOW_OVER=false;   // tocar el indicador alterna ver vuelos de paso
 const S={err:'',total:0,at:0,rok:0,rfail:0,tries:0};      // SHOW_OVER=true muestra también vuelos que solo pasan por encima
 const ROUTE='https://api.adsbdb.com/v0/callsign/',PROXY='https://corsproxy.io/?url=';   // PROXY: último recurso si el navegador bloquea (CORS)
@@ -2768,34 +2775,29 @@ const Q=[];let qb=false;
 function wantRoute(cs){if(RT.has(cs))return;RT.set(cs,null);Q.push(cs);pump();}
 async function pump(){if(qb)return;qb=true;while(Q.length){const cs=Q.shift();
   try{const r=await rfetch(ROUTE+cs);if(r.ok){const j=await r.json(),f=j.response&&j.response.flightroute;
-    if(f){RT.set(cs,{o:f.origin,d:f.destination,al:f.airline&&f.airline.name});S.rok++;[f.origin,f.destination].forEach(x=>{if(x&&x.iata_code&&x.latitude!=null&&x.longitude!=null)APT.set(x.iata_code,{lat:+x.latitude,lon:+x.longitude});});}else{RT.set(cs,{none:1});S.rfail++;}}else{RT.set(cs,{none:1});S.rfail++;}}catch(e){RT.set(cs,{none:1});S.rfail++;}
+    if(f){RT.set(cs,{o:f.origin,d:f.destination,al:f.airline&&f.airline.name});S.rok++;}else{RT.set(cs,{none:1});S.rfail++;}}else{RT.set(cs,{none:1});S.rfail++;}}catch(e){RT.set(cs,{none:1});S.rfail++;}
   await new Promise(r=>setTimeout(r,350));}qb=false;}
 // ── sondeo ADS-B ──
 async function poll(){try{
-  const L=(K?K.loc:{lat:13.6769,lon:-89.2797}),qa=(Math.round(L.lat*4)/4).toFixed(2),qo=(Math.round(L.lon*4)/4).toFixed(2);S.c=qa+', '+qo;   // centro = ubicación de quien mira, ajustada a cuadrícula de 0.25°
-  S.tries++;const j=await getAC(qa,qo);S.total=(j.ac||[]).length;S.at=Date.now();S.err='';
+  const L=(K?K.loc:{lat:13.6769,lon:-89.2797});
+  S.tries++;const j=await getAC(L.lat.toFixed(3),L.lon.toFixed(3));S.total=(j.ac||[]).length;S.at=Date.now();S.err='';
   const now=Date.now(),seen=new Set();
   (j.ac||[]).forEach(a=>{if(a.lat==null||a.lon==null||a.alt_baro==='ground'||a.alt_baro==null)return;
     const id=a.hex,cs=(a.flight||'').trim();seen.add(id);
     const o=AC.get(id)||{trail:[]};
-    Object.assign(o,{id,cs,t:a.t||'',lat:a.lat,lon:a.lon,alt:a.alt_baro*.3048,gs:(a.gs||0)*.5144,trk:(a.track||0)*rad,vr:(a.baro_rate!=null?a.baro_rate:(a.geom_rate||0)),ts:now-(a.seen||0)*1000,fresh:now});
+    Object.assign(o,{id,cs,t:a.t||'',lat:a.lat,lon:a.lon,alt:a.alt_baro*.3048,gs:(a.gs||0)*.5144,trk:(a.track||0)*rad,vr:(a.baro_rate||0),ts:now-(a.seen||0)*1000,fresh:now});
     AC.set(id,o);if(/^[A-Z]{3}\d/.test(cs))wantRoute(cs);});
   AC.forEach((o,k)=>{if(!seen.has(k)&&now-o.fresh>40000)AC.delete(k);});
   ok=true;}catch(e){ok=false;S.err=(e&&e.message)||String(e);probe();}}
 poll();setInterval(poll,POLL_MS);
 // ── clasificación: llegando / saliendo / de paso ──
-function apD(a,o){return a&&a.latitude!=null?hav(o.lat,o.lon,+a.latitude,+a.longitude):1e9;}
-function nearAp(o){let b=null,bd=1e9;APT.forEach(a=>{const d=hav(o.lat,o.lon,a.lat,a.lon);if(d<bd){bd=d;b=a;}});return b?{a:b,d:bd}:null;}
-function tgt(o,ro,w){const r=RT.get(o.cs)||{},a=ro==='in'?r.d:ro==='out'?r.o:null;if(a&&a.latitude!=null)return{lat:+a.latitude,lon:+a.longitude};const n=nearAp(w||o);return n&&n.d<180e3?n.a:null;}
 function role(o){const r=RT.get(o.cs);
-  if(r&&(r.d||r.o)){   // con ruta: llegando si su destino está cerca, saliendo si su origen está cerca
-    if(apD(r.d,o)<250e3&&(o.alt<9000||o.vr<-500))return'in';
-    if(apD(r.o,o)<250e3&&(o.alt<9000||o.vr>500))return'out';
-    return'over';}
-  const n=nearAp(o);   // sin ruta: por comportamiento cerca de un aeropuerto ya conocido
-  if(n&&n.d<180e3&&o.alt<6500){const toward=Math.cos(brg(o.lat,o.lon,n.a.lat,n.a.lon)-o.trk)>.3;
-    if(o.vr<-300&&toward)return'in';if(o.vr>300&&!toward)return'out';
-    if(n.d<60e3&&o.alt<4000){if(o.vr<-300)return'in';if(o.vr>300)return'out';}}
+  if(r&&r.d&&r.d.iata_code===AIRPORT.iata)return'in';
+  if(r&&r.o&&r.o.iata_code===AIRPORT.iata)return'out';
+  if(r&&(r.d||r.o))return'over';
+  const d=hav(o.lat,o.lon,AIRPORT.lat,AIRPORT.lon);
+  if(o.alt<6500&&d<180e3){const toward=Math.cos(brg(o.lat,o.lon,AIRPORT.lat,AIRPORT.lon)-o.trk)>.3;
+    if(o.vr<-300&&toward)return'in';if(o.vr>300&&!toward)return'out';}
   return'over';}
 // ── posición actual (dead-reckoning entre sondeos) → pantalla ──
 function where(o,t){const dt=Math.min((t-o.ts)/1000,60),d=o.gs*dt/R,la=o.lat*rad,lo=o.lon*rad,
@@ -2816,10 +2818,10 @@ let mx=-1e3,my=-1e3;addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;}
 function frame(){requestAnimationFrame(frame);try{draw();}catch(e){setSt('#ff6b6b','ERROR: '+String(e&&e.message).replace(/[<>&]/g,''));}}
 function info(o,ro,t){const r=RT.get(o.cs)||{},code=o.cs||o.id.toUpperCase(),pre=code.slice(0,3),air=r.al||AL[pre]||pre,
   org=r.o?(r.o.municipality||r.o.name)+' ('+(r.o.iata_code||r.o.icao_code)+')':null,
-  dst=r.d?(r.d.municipality||r.d.name)+' ('+(r.d.iata_code||r.d.icao_code)+')':null,w=where(o,t),T=tgt(o,ro,w),dk=T?hav(w.lat,w.lon,T.lat,T.lon)/1000:null;
+  dst=r.d?(r.d.municipality||r.d.name)+' ('+(r.d.iata_code||r.d.icao_code)+')':null,w=where(o,t),dk=hav(w.lat,w.lon,AIRPORT.lat,AIRPORT.lon)/1000;
   const l2=ro==='in'?(org?'desde '+org:'llegando'):ro==='out'?(dst?'hacia '+dst:'saliendo'):(org&&dst?org+' → '+dst:'de paso');
   let l3=ro==='in'?'↓ ':ro==='out'?'↑ ':'';
-  if(ro==='in'&&o.gs>40&&dk!=null)l3+='aterriza en ~'+Math.max(1,Math.round(dk*1000/o.gs/60))+' min';else l3+=Math.round(w.alt*3.28084/100)*100+' ft';
+  if(ro==='in'&&o.gs>40)l3+='aterriza en ~'+Math.max(1,Math.round(dk*1000/o.gs/60))+' min';else l3+=Math.round(w.alt*3.28084/100)*100+' ft';
   return[code+' · '+air,l2,l3];}
 // etiqueta: siempre se acomoda hacia adentro de la pantalla (cambia de lado y se ajusta a los bordes)
 function label(s,k,c,L,fs,FF,boxed,a){const M=8,pad=boxed?6:0;
@@ -2856,26 +2858,97 @@ function draw(){g.clearRect(0,0,innerWidth,innerHeight);
   if(ok===null)l1='CONECTANDO CON ADS-B…';
   else if(bad)l1='ERROR ADS-B: '+esc(S.err)+(/fetch|network/i.test(S.err)?' (¿red o CORS?)':'');
   else l1='ADS-B OK · '+S.prov+' · hace '+age+' s';
-  if(ok!==null&&!bad)l2='\ncentro '+S.c+' · '+S.total+' en radio · '+ni+' llegando · '+no+' saliendo · '+nv+' de paso\n'+list.length+' visibles · rutas '+S.rok+'✓ '+S.rfail+'✗';
+  if(ok!==null&&!bad)l2='\n'+S.total+' en radio · '+ni+' llegando · '+no+' saliendo · '+nv+' de paso\n'+list.length+' visibles · rutas '+S.rok+'✓ '+S.rfail+'✗';
   else if(bad)l2='\nintento '+S.tries+' · prueba Open-Meteo: '+(S.pr||'?')+(navigator.onLine?'':' · SIN INTERNET')+(S.csp?'\nBLOQUEO DE SEGURIDAD (CSP): '+esc(S.csp):'');
   setSt(col,l1+l2);
 }
 window.__airReload=async()=>{AC.clear();ok=null;S.at=0;await poll();};
 /* ── móvil: en vez de dibujar sobre el cielo, los vuelos llegando/saliendo van al carrusel de la tarjeta ── */
 function mobTick(){try{
-  K=window.__S||K;const t=Date.now(),E=x=>String(x).replace(/[<>&]/g,''),list=[];let ni=0,no=0,nv=0;
-  AC.forEach(o=>{const ro=role(o);if(ro==='in')ni++;else if(ro==='out')no++;else{nv++;return;}
-    const w=where(o,t),T=tgt(o,ro,w);list.push({o,ro,w,d:T?hav(w.lat,w.lon,T.lat,T.lon):1e9});});
+  K=window.__S||K;const t=Date.now(),E=x=>String(x).replace(/[<>&]/g,''),list=[];let ni=0,no=0;
+  AC.forEach(o=>{const ro=role(o);if(ro==='in')ni++;else if(ro==='out')no++;else return;
+    const w=where(o,t);list.push({o,ro,w,d:hav(w.lat,w.lon,AIRPORT.lat,AIRPORT.lon)});});
   list.sort((a,b)=>a.d-b.d);const L=list.slice(0,8);
   const AR={in:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg>',out:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M6 10l6-6 6 6"/></svg>'};
   const PI='<svg class="ai" viewBox="-10 -10 20 20" fill="currentColor"><path d="M0-10C1-10 1.6-8 1.6-6L1.6-2L9 2.5L9 4L1.6 2L1.6 6.5L4 8.2L4 9.5L0 8.6L-4 9.5L-4 8.2L-1.6 6.5L-1.6 2L-9 4L-9 2.5L-1.6-2L-1.6-6C-1.6-8-1-10 0-10Z"/></svg>';
-  const cards=L.map(it=>{const o=it.o,ro=it.ro,inf=info(o,ro,t),eta=(ro==='in'&&o.gs>40&&it.d<1e9)?Math.max(1,Math.round(it.d/o.gs/60)):null,ft=Math.round(it.w.alt*3.28084/100)*100;
+  const cards=L.map(it=>{const o=it.o,ro=it.ro,inf=info(o,ro,t),eta=(ro==='in'&&o.gs>40)?Math.max(1,Math.round(it.d/o.gs/60)):null,ft=Math.round(it.w.alt*3.28084/100)*100;
     return'<div class="cc t-'+ro+'"><div class="cl"><b>'+AR[ro]+'</b><i>'+(ro==='in'?'llega':'sale')+'</i><em>'+ft+' ft</em></div><div class="cr"><div class="cth">'+PI+'<span class="ccn">'+E(inf[0])+'</span></div><div class="ccs">'+E(inf[1]+(eta?' · aterriza en ~'+eta+' min':''))+'</div></div></div>';});
-  MobCar.set('acc',{sig:ok+'|'+nv+'|'+L.map(it=>it.o.id+it.ro).join()+'|'+Math.floor(t/15000),title:'Vuelos · '+ni+' llegando · '+no+' saliendo',cards,
-    empty:ok===null?'Conectando con ADS-B…':ok===false?'Sin conexión ADS-B':'Sin vuelos llegando ni saliendo'+(nv?' · '+nv+' de paso':'')});
+  MobCar.set('acc',{sig:ok+'|'+L.map(it=>it.o.id+it.ro).join()+'|'+Math.floor(t/15000),title:'Vuelos · '+ni+' llegando · '+no+' saliendo',cards,
+    empty:ok===null?'Conectando con ADS-B…':ok===false?'Sin conexión ADS-B':'Sin vuelos llegando ni saliendo'});
 }catch(e){console.warn('vuelos',e);}}
 if(MOBILE){mobTick();setInterval(mobTick,1000);}else frame();
 })();
+</script>
+<style>
+#instBtn{position:fixed;z-index:6;right:calc(12px + env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 12px);display:none;align-items:center;gap:6px;padding:7px 12px 7px 10px;color:#fff;font:12px/1 var(--font);letter-spacing:.06em;background:rgba(42,109,244,.92);border:1px solid rgba(255,255,255,.35);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer;-webkit-tap-highlight-color:transparent;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#instBtn.show{display:flex}
+#instBtn svg{width:14px;height:14px;display:block}
+#instBtn:active{transform:scale(.97)}
+#instSheet{position:fixed;z-index:50;inset:0;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.55)}
+#instSheet.open{display:flex}
+#instBox{box-sizing:border-box;width:100%;max-width:480px;margin:0 auto;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));color:#eaf4ff;font:14px/1.5 var(--font);background:rgba(8,12,20,.96);border:1px solid rgba(140,200,255,.25);border-bottom:0;border-radius:14px 14px 0 0}
+#instBox h3{margin:0 0 6px;font:600 16px/1.3 var(--font);color:#fff}
+#instBox ol{margin:8px 0 14px;padding-left:20px;color:#cfe9ff}
+#instBox li{margin:6px 0}
+#instBox li svg{width:15px;height:15px;vertical-align:-3px;color:#8fd0ff}
+#instBox .row{display:flex;gap:8px}
+#instBox button{flex:1;padding:10px 8px;color:#eaf4ff;font:13px var(--font);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:8px;cursor:pointer}
+#instBox button.primary{background:#2a6df4;border-color:#2a6df4;color:#fff;font-weight:600}
+</style>
+<script>
+/* Botón "Instalar app": solo en la versión móvil y solo mientras la app NO esté instalada. */
+(function(){
+  if(!document.documentElement.classList.contains('mob'))return;
+  var KEY='runnerInstalled',deferred=null;
+  var ICON_DL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M5 21h14"/></svg>';
+  var ICON_SH='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
+  function lsGet(){try{return localStorage.getItem(KEY)==='1';}catch(e){return false;}}
+  function lsSet(){try{localStorage.setItem(KEY,'1');}catch(e){}}
+  function standalone(){
+    try{if(window.matchMedia('(display-mode: standalone)').matches||window.matchMedia('(display-mode: fullscreen)').matches||window.matchMedia('(display-mode: minimal-ui)').matches)return true;}catch(e){}
+    return navigator.standalone===true;
+  }
+  var ua=navigator.userAgent||'';
+  var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+
+  var btn=document.createElement('button');
+  btn.id='instBtn';btn.type='button';btn.innerHTML=ICON_DL+'<span>Instalar app</span>';
+  document.body.appendChild(btn);
+
+  var sheet=document.createElement('div');
+  sheet.id='instSheet';
+  sheet.innerHTML='<div id="instBox" role="dialog" aria-modal="true" aria-labelledby="instT"><h3 id="instT">Instalar RUNNER</h3>'
+    +'<ol><li>Toca el botón Compartir '+ICON_SH+' de Safari.</li><li>Elige «Añadir a pantalla de inicio».</li><li>Toca «Añadir».</li></ol>'
+    +'<div class="row"><button type="button" id="instDone">Ya la instalé</button><button type="button" class="primary" id="instOk">Entendido</button></div></div>';
+  document.body.appendChild(sheet);
+
+  function refresh(){
+    var installed=standalone()||lsGet();
+    var can=isIOS||!!deferred;
+    btn.classList.toggle('show',!installed&&can);
+  }
+  function closeSheet(){sheet.classList.remove('open');}
+
+  btn.addEventListener('click',function(){
+    if(deferred){
+      var p=deferred;deferred=null;
+      p.prompt();
+      p.userChoice.then(function(r){if(r&&r.outcome==='accepted'){lsSet();}refresh();}).catch(refresh);
+      refresh();
+    }else if(isIOS){sheet.classList.add('open');}
+  });
+  sheet.addEventListener('click',function(e){if(e.target===sheet)closeSheet();});
+  document.getElementById('instOk').addEventListener('click',closeSheet);
+  document.getElementById('instDone').addEventListener('click',function(){lsSet();closeSheet();refresh();});
+
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;refresh();});
+  window.addEventListener('appinstalled',function(){deferred=null;lsSet();refresh();});
+  try{window.matchMedia('(display-mode: standalone)').addEventListener('change',refresh);}catch(e){}
+  refresh();
+})();
+</script>
+<script>
+if('serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register('/artifacts/runner-sw.js',{scope:'/artifacts/'}).catch(e=>console.warn('SW',e));});}
 </script>
 </body>
 </html>
