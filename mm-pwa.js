@@ -73,7 +73,7 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'mm-inst-btn';
-    btn.innerHTML = ICON_DL + '<span>Instalar app</span>';
+    btn.innerHTML = ICON_DL + '<span>Instalar como app</span>';
     var host = document.querySelector('.site-nav-inner');
     if (host) { host.insertBefore(btn, host.firstChild); }
     else { btn.classList.add('mm-inst-float'); document.body.appendChild(btn); }
