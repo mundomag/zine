@@ -84,12 +84,15 @@ canvas{display:block;width:100%;height:100%;cursor:default;transform:translateZ(
 /* ===== Marca RUNNER · Revista Mundo Maravilloso + botón Home ===== */
 #brand{position:fixed;z-index:4;left:calc(14px + env(safe-area-inset-left,0px));top:calc(env(safe-area-inset-top,0px) + 12px);line-height:1;user-select:none;-webkit-user-select:none}
 #brand a{display:block;text-decoration:none;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.65)}
-#brandName{font:800 24px/1 "Outfit","Audiowide","Unica One",system-ui,sans-serif;letter-spacing:.22em}
-#brandTag{margin-top:3px;font:600 7px/1.4 "Outfit",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;opacity:.65}
+/* logo: Audiowide (subconjunto incrustado, solo letras) en amarillo #ffc709 */
+@font-face{font-family:"AudiowideLogo";src:url(data:font/woff2;base64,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) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+#brand a{color:#ffc709}
+#brandName{font:400 24px/1 "AudiowideLogo","Audiowide",system-ui,sans-serif;letter-spacing:.16em;color:#ffc709}
+#brandTag{margin-top:4px;font:400 6px/1.4 "AudiowideLogo","Audiowide",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffc709;opacity:.85}
 #homeBtn{position:fixed;z-index:4;right:204px;top:calc(env(safe-area-inset-top,0px) + 12px);width:26px;height:26px;padding:0;display:grid;place-items:center;color:#fff;background:rgba(8,12,20,.35);border:1px solid rgba(255,255,255,.18);border-radius:50%;cursor:pointer;opacity:.35;transition:opacity .3s,background .3s;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);text-decoration:none}
 #homeBtn:hover,#homeBtn:focus-visible{opacity:.95;background:rgba(8,12,20,.65)}
 #homeBtn svg{width:14px;height:14px;display:block}
-@media (max-width:420px){#homeBtn{right:196px}#brandName{font-size:20px}#brandTag{font-size:6.5px;letter-spacing:.18em}}
+@media (max-width:420px){#homeBtn{right:196px}#brandName{font-size:20px}#brandTag{font-size:5.2px;letter-spacing:.12em}}
 #wfoot{margin:18px 0 6px;padding-top:12px;border-top:1px solid #333;font-size:11px;line-height:1.6;color:#8d8a83;text-align:center}
 #wfoot a{color:#8fd0ff;text-decoration:none}
 #wfoot a:hover{text-decoration:underline}
@@ -310,6 +313,44 @@ html.mob #cet .cth{align-items:flex-start}
 html.mob #col{box-sizing:border-box;width:calc(100vw - 28px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));max-width:none;will-change:auto;
   background:rgba(8,12,20,.42);-webkit-backdrop-filter:none;backdrop-filter:none}   /* sin desenfoque: más liviano con el cielo animado detrás */
 html.mob #hrs:hover{-webkit-backdrop-filter:none;backdrop-filter:none}
+
+/* ===== móvil/tablet en HORIZONTAL: la ficha no se estira; 3 columnas con el reloj como protagonista =====
+   A (izq, la más ancha): ubicación + reloj gigante + fecha + clima actual
+   B (centro): aviso/ticker + pronóstico + calendario celeste
+   C (der): sismos + vuelos
+   En vertical y en escritorio las columnas son display:contents, o sea, todo queda igual que antes. */
+#colA,#colB,#colC{display:contents}
+@media (orientation:landscape){
+  html.mob #col{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.1fr) minmax(0,.85fr);column-gap:1em;align-items:stretch;
+    width:min(calc(100vw - 28px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)),1280px);
+    left:calc(50% + (env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px))/2);transform:translateX(-50%);
+    font-size:clamp(9px,min(3.4vh,1.9vw),30px);padding:.8em 1.1em .75em}
+  html.mob #colA,html.mob #colB,html.mob #colC{display:flex;flex-direction:column;justify-content:center;min-width:0}
+  html.mob #colB,html.mob #colC{border-left:1px solid rgba(255,255,255,.16);padding-left:1em}
+  /* columna A: el reloj manda */
+  html.mob #dh{font-size:1em;letter-spacing:.1em}
+  html.mob #stm{font-size:4.2em;line-height:.9;margin-top:.12em;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  html.mob #stm small{font-size:.32em}
+  html.mob #sdt{font-size:1.05em;margin-top:.25em}
+  html.mob #dc{margin-top:.55em}
+  html.mob #dic .wi{width:2.9em;height:2.9em}
+  html.mob #dtp{font-size:2.5em}
+  html.mob #dr{font-size:.85em}
+  html.mob #dds{font-size:.9em}
+  /* columnas B y C: arrancan pegadas arriba, sin bordes sobrantes */
+  html.mob #colB #dm{margin-top:0}
+  html.mob #colB #df{margin-top:.55em}
+  html.mob #colB #df b{font-size:.64em;letter-spacing:.03em}
+  html.mob #colB #df span{font-size:.72em}
+  html.mob #colC .car:first-child{margin-top:0;padding-top:0;border-top:0}
+  /* franja de horas: mismo ancho y centrada con la ficha */
+  html.mob #btm{left:calc(50% + (env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px))/2);right:auto;transform:translateX(-50%);
+    width:min(calc(100vw - 28px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)),1280px);font-size:clamp(9px,min(2.6vh,1.2vw),18px)}
+}
+@supports (width:1cqw){@media (orientation:landscape){
+  html.mob #col{container-type:inline-size}
+  html.mob #stm{font-size:min(5em,8.8cqw)}   /* nunca más ancho que su columna */
+}}
 /* ===== móvil: cielo liviano (CSS + SVG): despejado, nublado, amanecer, atardecer y noche ===== */
 #sky{display:none}
 html.mob #sky{display:block;position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#05080f}
@@ -365,6 +406,7 @@ html.mob #sky{display:block;position:fixed;inset:0;z-index:0;overflow:hidden;poi
   <div id="perfHint">A 70% y 30 fps la GPU trabaja ~1/4 que a 100% y 60 fps, y el cielo se ve casi igual. Si la pestaña se oculta, se pausa sola.</div>
 </div>
 <section id="col">
+  <div id="colA">
   <div id="dh" title="Cambiar ubicación"></div>
   <div id="locBadge" title="Ubicación que usan todos los módulos"></div>
   <div id="stm" title="Cambiar 12 / 24 h"></div>
@@ -372,11 +414,16 @@ html.mob #sky{display:block;position:fixed;inset:0;z-index:0;overflow:hidden;poi
   <div id="mini"><span id="mdt"></span><span id="mmn"></span></div>
   <div id="sl"><span id="sdl"></span><span id="sml"></span></div>
   <div id="dc"><div id="dic"></div><div id="dtp"></div><div id="dr"></div><div id="dds"></div></div>
+  </div>
+  <div id="colB">
   <div id="dm"><div id="dmt"></div></div>
   <div id="df"></div>
   <div id="ce"><div id="ceh"><span id="ceht"></span><span id="cecn"></span></div><div id="cev"><div id="cet"></div></div></div>
+  </div>
+  <div id="colC">
   <div class="car" id="qkc"><div class="carh"><span class="carht">Sismos</span><span class="carc"></span></div><div class="carv"><div class="cart"></div></div></div>
   <div class="car" id="acc"><div class="carh"><span class="carht">Vuelos</span><span class="carc"></span></div><div class="carv"><div class="cart"></div></div></div>
+  </div>
 </section>
 <div id="btm" hidden>
   <div id="snd" hidden>Sonido inactivo · toca la pantalla para activar</div>
@@ -2705,7 +2752,7 @@ else{ // ===== MÓVIL: sin shader. Corre la lógica (reloj, clima, tarjeta) + ci
     cEls.forEach((e,j)=>e.classList.toggle('on',cov*100>=CL[j][4]));}
   // tarjeta: crece (ancho y alto) hasta ocupar el espacio entre el logo y el clima por hora
   let fitBusy=false;
-  function mobFit(){if(fitBusy)return;fitBusy=true;try{const col=$('col'),top=$('brand').getBoundingClientRect().bottom+8,hi=Math.min(30,col.offsetWidth/16),lo=7;
+  function mobFit(){if(fitBusy)return;fitBusy=true;try{const col=$('col'),top=$('brand').getBoundingClientRect().bottom+8,hi=Math.min(30,col.offsetWidth/(innerWidth>innerHeight?50:16)),lo=7;
     const room=()=>col.getBoundingClientRect().bottom-top,ap=f=>{col.style.fontSize=f+'px';try{ceFit();}catch(e){}MobCar.fitAll();};
     ap(hi);if(col.offsetHeight>room()){let x=lo,y=hi;for(let k=0;k<7;k++){const m=(x+y)/2;ap(m);if(col.offsetHeight>room())y=m;else x=m;}ap(x);}}catch(e){console.warn(e);}fitBusy=false;}
   let fT=0;const sched=()=>{clearTimeout(fT);fT=setTimeout(mobFit,150);};
@@ -2912,7 +2959,7 @@ if(MOBILE){mobTick();setInterval(mobTick,1000);}else frame();
   var isIOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
 
   var btn=document.createElement('button');
-  btn.id='instBtn';btn.type='button';btn.innerHTML=ICON_DL+'<span>Instalar como app</span>';
+  btn.id='instBtn';btn.type='button';btn.innerHTML=ICON_DL+'<span>Instalar app</span>';
   document.body.appendChild(btn);
 
   var sheet=document.createElement('div');
