@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:50:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:38:23 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PURSUE Release 09: el verano de 1952 (war.gov/UFO)</title>
+      <link>https://mundomag.fyi/articulos/pursue-release-09-la-tanda-del-verano-de-1952.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/pursue-release-09-la-tanda-del-verano-de-1952.html</guid>
+      <description>La Release 09 (11 dic 2026) suma 81 archivos: 58 sobre la oleada de 1952 en Washington, el audio del general Samford, informes de la Marina y un relato de segunda mano sobre un cuerpo alienígena.</description>
+      <category>documentos</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>J. J. Benítez y Gog: no es una profecía, sino una advertencia</title>
       <link>https://mundomag.fyi/articulos/jj-benitez-gog-advertencia-desinformacion.html</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://mundomag.fyi/articulos/fable5-mythos5-bloqueo-eeuu.html</guid>
       <description>Anthropic lanzó Fable 5 y Mythos 5. 72 horas después, una directiva de exportaciones los apagó para todo el planeta.</description>
       <category>actualidad</category>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El Observador: El robo más grande de la historia</title>
-      <link>https://mundomag.fyi/articulos/observador-ed2.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/observador-ed2.html</guid>
-      <description>Columna de opinión. UMBRA, Grusch y 120 años de cine alienígena vistos juntos no cuentan una historia de secretos. Cuentan una historia de negocio.</description>
-      <category>columna</category>
       <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

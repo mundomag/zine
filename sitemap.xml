@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://mundomag.fyi/articulos/jj-benitez-gog-advertencia-desinformacion.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -195,6 +195,12 @@
   <url>
     <loc>https://mundomag.fyi/articulos/pursue-release-08-la-tanda-de-los-desacuerdos.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mundomag.fyi/articulos/pursue-release-09-la-tanda-del-verano-de-1952.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
