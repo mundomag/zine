@@ -1,8 +1,72 @@
 [
   {
+    "fecha": "17 dic",
+    "tipo": "aviso",
+    "destacado": true,
+    "texto": "Análisis: 9th Release (war.gov/UFO) — la tanda del verano de 1952 sobre Washington, Samford en audio y los primeros reportes de la 【entity-FAA¦canonical_name=FAA】 // ver sección de desclasificaciones"
+  },
+  {
+    "fecha": "17 dic",
+    "tipo": "aviso",
+    "texto": "Cielo de fin de año: solsticio el 21 de diciembre, Úrsidas la noche del 21 al 22 y superluna fría el 23–24, la mayor del año"
+  },
+  {
+    "fecha": "16 dic",
+    "tipo": "noticia",
+    "destacado": true,
+    "texto": "La Cámara rechazó la ley de defensa FY2027 por tercera vez en una semana: el texto ya no traía la UAP Disclosure Act que la propia Cámara había aprobado en julio. Al día de hoy no es ley"
+  },
+  {
+    "fecha": "15 dic",
+    "tipo": "noticia",
+    "texto": "Hitos Médicos: la 【entity-FDA¦canonical_name=FDA】 aprobó ianalumab, primer tratamiento dirigido para el Sjögren grave. Trata la enfermedad, no la cura; en Europa sigue en revisión"
+  },
+  {
+    "fecha": "14 dic",
+    "tipo": "noticia",
+    "texto": "Hitos Médicos: 【entity-FDA¦canonical_name=FDA】 y EMA aceptaron revisar una pastilla semanal contra el VIH (islatravir/lenacapavir) para adultos con carga viral suprimida. Revisión no es aprobación: decisión en 2027"
+  },
+  {
+    "fecha": "11 dic",
+    "tipo": "aviso",
+    "destacado": true,
+    "texto": "Noveno Release — 81 archivos nuevos en war.gov/UFO (78 documentos y 3 audios): el archivo ya suma 602. El núcleo es Washington, julio de 1952, con la conferencia del general Samford en audio // ver sección de desclasificaciones"
+  },
+  {
+    "fecha": "11 dic",
+    "tipo": "noticia",
+    "texto": "3I/ATLAS: nuevo modelo con datos de Hubble sugiere que su polvo sale de una zona estrecha e inclinada cerca de un polo, no en todas direcciones. Sigue siendo un cometa, sin señal de tecnología"
+  },
+  {
+    "fecha": "10 dic",
+    "tipo": "noticia",
+    "destacado": true,
+    "texto": "Voyager 1 volvió a hablar: reanudó el envío de datos de ingeniería el 8 de diciembre, tras 24 días enviando solo la señal portadora. Los datos científicos aún no regresan"
+  },
+  {
+    "fecha": "10 dic",
+    "tipo": "noticia",
+    "texto": "【entity-Anna Paulina Luna¦canonical_name=Anna Paulina Luna】, reelegida por margen estrecho, dijo esperar que cierren su grupo de trabajo de desclasificación cuando los demócratas tomen la Cámara en enero, y que el tema pase a otra subcomisión"
+  },
+  {
+    "fecha": "08 dic",
+    "tipo": "noticia",
+    "texto": "Anthropic prohibió usar Claude para desarrollar métodos que rompan la criptografía de uso extendido: la restricción alcanza a Fable 5.2, Mythos 5.2 y Opus 5.5, sin excepción para investigadores verificados"
+  },
+  {
+    "fecha": "05 dic",
+    "tipo": "noticia",
+    "texto": "Anthropic lanzó Fable 5.2 y Mythos 5.2, con baja de precio en Fable. Las funciones sensibles de Mythos siguen restringidas"
+  },
+  {
+    "fecha": "04 dic",
+    "tipo": "noticia",
+    "texto": "Venció el plazo que cinco congresistas dieron a la DIA para entregar seis informes UAP pedidos por número de serie. No consta respuesta sustantiva"
+  },
+  {
     "fecha": "02 dic",
     "tipo": "aviso",
-    "texto": "Yale, 4 y 5 de diciembre: el simposio «Thinking about the Impossible» debate cómo se evalúan las afirmaciones extraordinarias, con panel de la Society for UAP Studies"
+    "texto": "【entity-Yale¦canonical_name=Yale】, 4 y 5 de diciembre: el simposio «Thinking about the Impossible» debate cómo se evalúan las afirmaciones extraordinarias, con panel de la Society for UAP Studies"
   },
   {
     "fecha": "02 dic",
@@ -21,122 +85,24 @@
     "texto": "El Departamento de Guerra confirma que ya trabaja en el noveno release de archivos UAP — liberación continua, sin fecha anunciada"
   },
   {
+    "fecha": "20 nov",
+    "tipo": "noticia",
+    "texto": "Cinco congresistas, entre ellos Luna y Burlison, pidieron a la DIA seis informes UAP por número de serie, con plazo al 4 de diciembre"
+  },
+  {
     "fecha": "18 nov",
     "tipo": "noticia",
     "destacado": true,
     "texto": "Voyager 1 alcanzó el 18 de noviembre un día-luz de la Tierra (~16.094 millones de millas): una señal tarda 24 horas en llegar y 48 en completar un ida y vuelta. Próximo hito: 4 de febrero de 2027, un día-luz del Sol"
   },
   {
-    "fecha": "23 oct",
+    "fecha": "14 nov",
     "tipo": "noticia",
-    "texto": "7º release PURSUE: 10 archivos, entre ellos reportes de agentes federales sobre un triángulo negro mate y silencioso cerca de una instalación segura, y un informe de 2010 sobre Skinwalker Ranch"
+    "texto": "Cuatro días antes del hito, Voyager 1 dejó de enviar datos científicos y de ingeniería. La señal portadora nunca desapareció"
   },
   {
-    "fecha": "18 sep",
+    "fecha": "08 nov",
     "tipo": "noticia",
-    "texto": "6º release PURSUE: filmaciones de Tremonton (Utah, 1952), videos de celular de un oficial de Colorado y documentos de la DIA sobre el programa AAWSAP de 2008"
-  },
-  {
-    "fecha": "14 sep",
-    "tipo": "noticia",
-    "texto": "Gobierno de EE. UU. anuncia una exención legal para que empleados actuales y antiguos bajo acuerdos de confidencialidad compartan información UAP con PURSUE"
-  },
-  {
-    "fecha": "7 ago",
-    "tipo": "aviso",
-    "texto": "Análisis: 5th Release (war.gov/UFO)"
-  },
-  {
-    "fecha": "7 ago",
-    "tipo": "aviso",
-    "destacado": true,
-    "texto": "Quinto Release —  El 7 de agosto de 2026 el Departamento de Guerra publicó 41 archivos nuevos en war.gov/UFO. // ver sección de desclasificaciones"
-  },
-  {
-    "fecha": "11 jul",
-    "tipo": "aviso",
-    "texto": "DOW-UAP-PR116: el video del Atlántico que todos esperaban — expediente completo, análisis y nota editorial"
-  },
-  {
-    "fecha": "11 jul",
-    "tipo": "aviso",
-    "texto": "Cuarto Release de war.gov/UFO — ver sección de desclasificaciones"
-  },
-  {
-    "fecha": "11 jul",
-    "tipo": "noticia",
-    "texto": "4º release PURSUE: 19 videos infrarrojos 'no resueltos', el más comentado sobre el Atlántico en 2020 — el archivo supera ya los 300 expedientes desde mayo"
-  },
-  {
-    "fecha": "07 jul",
-    "tipo": "aviso",
-    "texto": "La otra cara del apagón: la degradación secreta, el jailbreak y el regreso de Fable 5"
-  },
-  {
-    "fecha": "03 jul",
-    "tipo": "aviso",
-    "texto": "El Imperio que se Fisura: Roswell, JFK, Bob Lazar, Grusch y 12 científicos muertos o desaparecidos — ochenta años de secreto acumulado"
-  },
-  {
-    "fecha": "03 jul",
-    "tipo": "aviso",
-    "texto": "Las orbes que persiguieron a los cazas: dentro del expediente PURSUE que más divide al Pentágono, con fuentes primarias"
-  },
-  {
-    "fecha": "03 jul",
-    "tipo": "aviso",
-    "destacado": true,
-    "texto": "Antártida en dos partes: visitas de alto nivel sin explicación en 2016, el detector IceCube, un contratista de Raytheon y las civilizaciones que nadie confirma ni descarta"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "noticia",
-    "texto": "Anthropic restauró el acceso a Claude Fable 5 y Mythos 5 el 1 de julio, tras el levantamiento de los controles de exportación que forzaron su apagón"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Disponible nueva sección fija: Voyager 1 - Fue diseñada para durar cuatro años. Hoy, casi cincuenta después, transmite desde el espacio interestelar a 160 bits por segundo "
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "El Observador: un oficial australiano acusó a la CIA de encubrimiento en 1971 — y el documento lleva décadas disponible para quien quiera leerlo"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Doc. Australia 1971: la CIA impulsó en 1953 una campaña de desacreditación sobre OVNIs que duró no dos años, sino dos décadas"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Doc. Australia 1971: el Pentágono financió 46 proyectos de investigación en antigravedad entre 1955 y 1966 — con Teller, Oppenheimer y Dyson en la lista"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Torio nuclear: China alcanzó criticidad con su reactor TMSR-LF1 en 2023; India logró el mismo hito en Kalpakkam en abril de 2026"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Tunguska 1908: nuevas simulaciones sitúan la explosión entre 10 y 15 megatones a ~11.5 km de altitud — sin cráter, sin fragmentos"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Disponible nueva sección fija: Hitos Médicos — registro vivo de curas y tratamientos verificados con fuentes FDA/EMA, 2024-2026"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "texto": "Bestiario Criptozoológico: 22 criptidos documentados — 7 con evidencia física parcial, investigación abierta"
-  },
-  {
-    "fecha": "01 jul",
-    "tipo": "aviso",
-    "destacado": true,
-    "texto": "Homenaje a la mitología salvadoreña: Siguanaba, Cipitío, Cadejo, Carreta Bruja y más — patrimonio oral vivo de El Salvador"
+    "texto": "Trump en 60 Minutes: dijo no ser muy creyente, contó que pilotos le describieron un objeto redondo pasando junto a sus F-22 a tres veces su velocidad, y que no ha visto pruebas de un programa secreto. Relato de segunda mano, sin caso identificado"
   }
 ]
