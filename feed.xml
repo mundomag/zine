@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:36:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:54:49 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comprar más días: la carrera por rejuvenecer células y alargar la vida</title>
+      <link>https://mundomag.fyi/articulos/Comprar-Mas-Dias-Longevidad-Rejuvenecimiento-Celular.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/Comprar-Mas-Dias-Longevidad-Rejuvenecimiento-Celular.html</guid>
+      <description>Reprogramación parcial, rapamicina, Altos Labs, Retro Biosciences y el primer ensayo humano de rejuvenecimiento celular.</description>
+      <category>ciencia-y-futuro</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>PURSUE Release 09: el verano de 1952 (war.gov/UFO)</title>
       <link>https://mundomag.fyi/articulos/pursue-release-09-la-tanda-del-verano-de-1952.html</link>
@@ -238,14 +246,6 @@
       <description>Una explosión aérea devastó 2,000 km² de bosque siberiano. Nuevos datos geoquímicos reescriben el mayor impacto cósmico.</description>
       <category>ciencia</category>
       <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>90 minutos: la caída de Fable 5 y Mythos 5</title>
-      <link>https://mundomag.fyi/articulos/fable5-mythos5-bloqueo-eeuu.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/fable5-mythos5-bloqueo-eeuu.html</guid>
-      <description>Anthropic lanzó Fable 5 y Mythos 5. 72 horas después, una directiva de exportaciones los apagó para todo el planeta.</description>
-      <category>actualidad</category>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
