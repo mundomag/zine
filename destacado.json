@@ -1,5 +1,15 @@
 [
  {
+
+   "titulo": "Comprar más días: la carrera por rejuvenecer células y alargar la vida",
+    "descripcion": "Reprogramación parcial, rapamicina, Altos Labs, Retro Biosciences y el primer ensayo humano de rejuvenecimiento celular.",
+    "categoria": "ciencia",
+    "fecha": "17 dic 2026",
+    "imagen": "articulos/hero/comprar-mas-dias.jpg",
+    "url": "articulos/Comprar-Mas-Dias-Longevidad-Rejuvenecimiento-Celular.html"
+
+       },
+ {
    "titulo": "PURSUE Release 09: el verano de 1952 (war.gov/UFO)",
     "descripcion": " La Release 09 (11 dic 2026) suma 81 archivos: 58 sobre la oleada de 1952 en Washington, el audio del general Samford, informes de la Marina y un relato de segunda mano sobre un cuerpo alienígena.",
     "categoria": "documentos",
@@ -17,15 +27,5 @@
     "imagen": "articulos/hero/gog.jpg",
     "url": "articulos/jj-benitez-gog-advertencia-desinformacion.html"
   
-  },
-    {
-
-   "titulo": "¿Es un delito guardar semillas? Patentes, Monsanto y Bayer.",
-    "descripcion": "Dos sentencias, una fusión de 63.000 millones y tratados comerciales: qué es verdad y qué es mito sobre Monsanto, Bayer y la prohibición de guardar para resembrar.",
-    "categoria": "sistema-alimentario",
-    "fecha": "02 dic 2026",
-    "imagen": "articulos/hero/sem1.jpg",
-    "url": "articulos/semillas-patentadas-monsanto-bayer.html"
-
-       }
+  }
 ]
