@@ -1,5 +1,5 @@
 [
-  {
+   {
     "fecha": "17 dic",
     "tipo": "aviso",
     "destacado": true,
@@ -9,6 +9,16 @@
     "fecha": "17 dic",
     "tipo": "aviso",
     "texto": "Cielo de fin de año: solsticio el 21 de diciembre, Úrsidas la noche del 21 al 22 y superluna fría el 23–24, la mayor del año"
+  },
+  {
+    "fecha": "17 dic",
+    "tipo": "noticia",
+    "texto": "Hitos Médicos: la FDA aprobó Glemway (semaglutida + cagrilintida), primera inyección semanal que combina un GLP-1 con un análogo de amilina para bajar de peso. Lleva advertencia de tumores tiroideos en animales"
+  },
+  {
+    "fecha": "17 dic",
+    "tipo": "noticia",
+    "texto": "Anthropic publicó Claude Conjectures: varios cientos de candidatos a descubrimiento en biología generados por agentes, con hasta 100 millones de dólares en becas para que científicos los pongan a prueba. Candidatos, no hallazgos"
   },
   {
     "fecha": "16 dic",
@@ -78,31 +88,5 @@
     "tipo": "aviso",
     "destacado": true,
     "texto": "Octavo Release — 40 documentos y 3 videos nuevos en war.gov/UFO: el archivo ya suma 521 archivos en ocho tandas, con rastro documental sobre Skinwalker Ranch // ver sección de desclasificaciones"
-  },
-  {
-    "fecha": "20 nov",
-    "tipo": "noticia",
-    "texto": "El Departamento de Guerra confirma que ya trabaja en el noveno release de archivos UAP — liberación continua, sin fecha anunciada"
-  },
-  {
-    "fecha": "20 nov",
-    "tipo": "noticia",
-    "texto": "Cinco congresistas, entre ellos Luna y Burlison, pidieron a la DIA seis informes UAP por número de serie, con plazo al 4 de diciembre"
-  },
-  {
-    "fecha": "18 nov",
-    "tipo": "noticia",
-    "destacado": true,
-    "texto": "Voyager 1 alcanzó el 18 de noviembre un día-luz de la Tierra (~16.094 millones de millas): una señal tarda 24 horas en llegar y 48 en completar un ida y vuelta. Próximo hito: 4 de febrero de 2027, un día-luz del Sol"
-  },
-  {
-    "fecha": "14 nov",
-    "tipo": "noticia",
-    "texto": "Cuatro días antes del hito, Voyager 1 dejó de enviar datos científicos y de ingeniería. La señal portadora nunca desapareció"
-  },
-  {
-    "fecha": "08 nov",
-    "tipo": "noticia",
-    "texto": "Trump en 60 Minutes: dijo no ser muy creyente, contó que pilotos le describieron un objeto redondo pasando junto a sus F-22 a tres veces su velocidad, y que no ha visto pruebas de un programa secreto. Relato de segunda mano, sin caso identificado"
   }
 ]
