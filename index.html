@@ -313,7 +313,7 @@
       text-transform: uppercase;
     }
 
-    /* ── VIEW TOGGLE (grilla / lista) + ORDEN ── */
+    /* ── BOTÓN "TODOS LOS ARTÍCULOS" + VIEW TOGGLE (grilla / lista) ── */
     .section-controls {
       margin-left: auto;
       display: flex;
@@ -321,31 +321,19 @@
       gap: 1.1rem;
       align-self: center;
     }
-    .sort-control {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .sort-label {
+    .todos-articulos-btn {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.55rem;
-      letter-spacing: 0.15em;
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .sort-select {
-      background: var(--ink);
+      color: var(--gold);
       border: 1px solid var(--border);
-      color: var(--paper);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.6rem;
-      letter-spacing: 0.05em;
-      padding: 0.4rem 0.5rem;
-      border-radius: 3px;
-      cursor: pointer;
+      padding: 0.55rem 1.1rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.2s, border-color 0.2s, background 0.2s;
     }
-    .sort-select:hover { border-color: var(--gold); }
+    .todos-articulos-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
     .view-toggle {
       display: flex;
       gap: 0.35rem;
@@ -387,8 +375,9 @@
 
     .ed-cover-wrap {
       position: relative;
-      aspect-ratio: 4/3;
+      aspect-ratio: 16/10;
       overflow: hidden;
+      background: var(--ink-soft);
     }
     .ed-cover-img {
       width: 100%; height: 100%;
@@ -496,6 +485,7 @@
       display: block;
       padding: 0.65rem 0.25rem;
     }
+    .editions-grid.list-view .ed-cover-wrap { display: none; }
     .editions-grid.list-view .ed-info { padding: 0; }
     .editions-grid.list-view .ed-meta { max-width: 70ch; margin-bottom: 0.2rem; }
     .editions-grid.list-view .ed-title { margin-bottom: 0.2rem; }
@@ -749,76 +739,6 @@
       transform: translateY(16px);
     }
 
-    /* ── FILTROS DE CATEGORÍA (Artículos) ── */
-    .cat-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin: 0 0 1.75rem;
-    }
-    .cat-filter-btn {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.62rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      background: transparent;
-      border: 1px solid var(--border);
-      padding: 0.55rem 1.1rem;
-      cursor: pointer;
-      transition: color 0.2s, border-color 0.2s, background 0.2s;
-    }
-    .cat-filter-btn:hover { color: var(--paper); border-color: var(--gold); }
-    .cat-filter-btn.active { color: var(--ink); background: var(--gold); border-color: var(--gold); }
-    .edition-card.hidden { display: none; }
-
-    /* ── BÚSQUEDA (junto a los filtros de categoría) ── */
-    .search-box {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      border: 1px solid var(--border);
-      background: var(--ink);
-      padding: 0.5rem 0.75rem;
-      border-radius: 3px;
-      margin-left: auto;
-      flex: 0 1 220px;
-      min-width: 140px;
-      transition: border-color 0.2s;
-    }
-    .search-box:focus-within { border-color: var(--gold); }
-    .search-box svg { flex-shrink: 0; color: var(--muted); }
-    .search-box:focus-within svg { color: var(--gold); }
-    .search-input {
-      background: transparent;
-      border: none;
-      outline: none;
-      color: var(--paper);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.65rem;
-      letter-spacing: 0.03em;
-      width: 100%;
-    }
-    .search-input::placeholder { color: var(--muted); }
-    @media (max-width: 700px) {
-      .search-box { flex-basis: 100%; margin-left: 0; order: 10; }
-    }
-
-    /* Colores por categoría: botones de filtro */
-    .cat-filter-btn[data-filter="ciencia"]:hover    { border-color: var(--cat-ciencia); color: var(--cat-ciencia); }
-    .cat-filter-btn[data-filter="documentos"]:hover { border-color: var(--cat-documentos); color: var(--cat-documentos); }
-    .cat-filter-btn[data-filter="mitologia"]:hover  { border-color: var(--cat-mitologia); color: var(--cat-mitologia); }
-    .cat-filter-btn[data-filter="cultura"]:hover     { border-color: var(--cat-cultura); color: var(--cat-cultura); }
-    .cat-filter-btn[data-filter="actualidad"]:hover { border-color: var(--cat-actualidad); color: var(--cat-actualidad); }
-    .cat-filter-btn[data-filter="columna"]:hover    { border-color: var(--cat-columna); color: var(--cat-columna); }
-
-    .cat-filter-btn[data-filter="ciencia"].active    { background: var(--cat-ciencia); border-color: var(--cat-ciencia); }
-    .cat-filter-btn[data-filter="documentos"].active { background: var(--cat-documentos); border-color: var(--cat-documentos); }
-    .cat-filter-btn[data-filter="mitologia"].active  { background: var(--cat-mitologia); border-color: var(--cat-mitologia); }
-    .cat-filter-btn[data-filter="cultura"].active     { background: var(--cat-cultura); border-color: var(--cat-cultura); }
-    .cat-filter-btn[data-filter="actualidad"].active { background: var(--cat-actualidad); border-color: var(--cat-actualidad); }
-    .cat-filter-btn[data-filter="columna"].active    { background: var(--cat-columna); border-color: var(--cat-columna); }
-
     /* Colores por categoría: tarjetas de artículo (etiqueta + acento) */
     .edition-card { border-left: 3px solid transparent; }
     .edition-card[data-cat^="ciencia"]    { border-left-color: var(--cat-ciencia); }
@@ -835,9 +755,13 @@
     .edition-card[data-cat^="actualidad"] .ed-num-label { color: var(--cat-actualidad); }
     .edition-card[data-cat^="columna"] .ed-num-label    { color: var(--cat-columna); }
 
+    /* Categoria nueva (sin regla propia arriba): color via --cat-color */
+    .edition-card { border-left-color: var(--cat-color, transparent); }
+    .edition-card .ed-num-label { color: var(--cat-color, var(--gold)); }
+
     /* ══════════════════════════════════════════
        HOME · LAYOUT DE DOS COLUMNAS
-       Izquierda: destacados + artículos/filtros + suscripción
+       Izquierda: destacados + últimos artículos + suscripción
        Derecha: widget RUNNER + secciones fijas
        ══════════════════════════════════════════ */
     .home-layout {
@@ -1069,7 +993,7 @@
 
   <div class="home-layout">
 
-    <!-- IZQUIERDA: DESTACADOS + ARTÍCULOS/FILTROS + SUSCRIPCIÓN -->
+    <!-- IZQUIERDA: DESTACADOS + ÚLTIMOS ARTÍCULOS + SUSCRIPCIÓN -->
     <aside class="col-left">
 
       <!-- DESTACADOS -->
@@ -1086,19 +1010,12 @@
         </div>
       </div>
 
-      <!-- ARTÍCULOS -->
-  <section class="section" id="articulos">
+      <!-- ÚLTIMOS ARTÍCULOS: los 8 más recientes de articulos-data.json -->
+  <section class="section" id="articulos" aria-label="Últimos artículos">
     <div class="section-header">
-      <h2 class="section-title">Artículos</h2>
       <span class="section-count" id="articulosCount">30 publicados · nuevos cada semana</span>
       <div class="section-controls">
-        <div class="sort-control">
-          <label for="sortSelect" class="sort-label">Ordenar</label>
-          <select id="sortSelect" class="sort-select">
-            <option value="desc">Recientes primero</option>
-            <option value="asc">Antiguos primero</option>
-          </select>
-        </div>
+        <a class="todos-articulos-btn" href="articulos.html">Todos los artículos publicados</a>
         <div class="view-toggle" id="viewToggle" role="group" aria-label="Cambiar vista de artículos">
           <button class="view-toggle-btn active" data-view="grid" aria-label="Vista de grilla" title="Grilla">
             <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4">
@@ -1112,23 +1029,6 @@
             </svg>
           </button>
         </div>
-      </div>
-    </div>
-
-    <div class="cat-filters" id="catFilters">
-      <button class="cat-filter-btn" data-filter="todos">Todos</button>
-      <button class="cat-filter-btn active" data-filter="recientes">Últimos Artículos</button>
-      <button class="cat-filter-btn" data-filter="ciencia">Ciencia</button>
-      <button class="cat-filter-btn" data-filter="documentos">Documentos</button>
-      <button class="cat-filter-btn" data-filter="mitologia">Mitología &amp; Cripto</button>
-      <button class="cat-filter-btn" data-filter="cultura">Cultura &amp; Cine</button>
-      <button class="cat-filter-btn" data-filter="actualidad">Actualidad</button>
-      <button class="cat-filter-btn" data-filter="columna">El Observador</button>
-      <div class="search-box">
-        <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5">
-          <circle cx="6.8" cy="6.8" r="5.3"/><line x1="10.7" y1="10.7" x2="14.5" y2="14.5"/>
-        </svg>
-        <input type="text" id="articulosSearch" class="search-input" placeholder="Buscar artículos…" autocomplete="off">
       </div>
     </div>
 
@@ -1420,66 +1320,6 @@
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
 
-  <!-- FILTROS DE CATEGORÍA + BÚSQUEDA: Artículos -->
-  <script>
-  // Convertida de IIFE a función: se llama desde el "GENERADOR DE TARJETAS"
-  // después de inyectar las cards de articulos-data.json. Si corriera de
-  // una vez al cargar la página, "cards" sería una lista vacía porque el
-  // fetch todavía no habría resuelto.
-  function initFiltrosYBusqueda(){
-    var buttons = document.querySelectorAll('.cat-filter-btn');
-    var cards = document.querySelectorAll('#articulosGrid .edition-card');
-    var countEl = document.getElementById('articulosCount');
-    var searchInput = document.getElementById('articulosSearch');
-
-    var currentCat = 'recientes';
-    var currentQuery = '';
-
-    function cardText(card){
-      if (card.__searchText) return card.__searchText;
-      var title = card.querySelector('.ed-title');
-      var blurb = card.querySelector('.ed-blurb');
-      var text = ((title ? title.textContent : '') + ' ' + (blurb ? blurb.textContent : '')).toLowerCase();
-      card.__searchText = text;
-      return text;
-    }
-
-    function applyFilters(){
-      var visible = 0;
-      cards.forEach(function(card){
-        var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
-        var matchCat = (currentCat === 'todos') || cats.indexOf(currentCat) !== -1;
-        var matchQuery = !currentQuery || cardText(card).indexOf(currentQuery) !== -1;
-        var match = matchCat && matchQuery;
-        card.classList.toggle('hidden', !match);
-        if(match) visible++;
-      });
-      countEl.textContent = visible + (visible === 1 ? ' artículo publicado' : ' publicados') + ' · nuevos cada semana';
-    }
-
-    buttons.forEach(function(btn){
-      btn.addEventListener('click', function(){
-        buttons.forEach(function(b){ b.classList.remove('active'); });
-        btn.classList.add('active');
-        currentCat = btn.getAttribute('data-filter');
-        applyFilters();
-      });
-    });
-
-    if (searchInput) {
-      searchInput.addEventListener('input', function(){
-        currentQuery = searchInput.value.trim().toLowerCase();
-        applyFilters();
-      });
-    }
-
-    // Aplicar el filtro inicial (el botón marcado como "active" en el HTML)
-    var initialBtn = document.querySelector('.cat-filter-btn.active') || buttons[0];
-    if (initialBtn) currentCat = initialBtn.getAttribute('data-filter');
-    applyFilters();
-  }
-  </script>
-
   <!-- VIEW TOGGLE: grilla / lista -->
   <script>
   (function(){
@@ -1502,36 +1342,6 @@
     try { saved = localStorage.getItem('mm-vista-articulos'); } catch(e) {}
     if (saved === 'list') setView('list');
   })();
-  </script>
-
-  <!-- ORDENAR POR FECHA -->
-  <script>
-  // Misma razón que initFiltrosYBusqueda: convertida de IIFE a función,
-  // la llama el "GENERADOR DE TARJETAS" después de renderizar las cards.
-  function initOrdenGrid(){
-    var select = document.getElementById('sortSelect');
-    var grid = document.getElementById('articulosGrid');
-    if (!select || !grid) return;
-
-    function applySort(order){
-      var cards = Array.prototype.slice.call(grid.querySelectorAll('.edition-card'));
-      cards.sort(function(a, b){
-        var da = a.getAttribute('data-date') || '';
-        var db = b.getAttribute('data-date') || '';
-        if (da === db) return 0;
-        return order === 'asc' ? (da > db ? 1 : -1) : (da < db ? 1 : -1);
-      });
-      cards.forEach(function(card){ grid.appendChild(card); });
-      try { localStorage.setItem('mm-orden-articulos', order); } catch(e) {}
-    }
-
-    select.addEventListener('change', function(){ applySort(select.value); });
-
-    var saved = null;
-    try { saved = localStorage.getItem('mm-orden-articulos'); } catch(e) {}
-    if (saved === 'asc') { select.value = 'asc'; }
-    applySort(select.value);
-  }
   </script>
 
   <!-- ARTÍCULOS DESTACADOS: destacado.json (carrusel) -->
@@ -1679,15 +1489,19 @@
   </script>
 
   <!-- GENERADOR DE TARJETAS: articulos-data.json -->
-  <!-- Fuente única: lo que genere generar_articulos_data.py aparece aquí   -->
-  <!-- solo, sin tocar este HTML. Corre PRIMERO que initFiltrosYBusqueda() -->
-  <!-- e initOrdenGrid() porque esas dos funciones necesitan cards reales  -->
-  <!-- ya insertadas en el DOM para tener algo que filtrar/ordenar.        -->
+  <!-- En el index van solo los 8 artículos más recientes, fijos. El      -->
+  <!-- archivo completo, con filtro y buscador, vive en articulos.html.  -->
+  <!-- La estadística de la izquierda cuenta TODOS los publicados, no     -->
+  <!-- solo los 8 que se muestran. La portada sale del campo "imagen"     -->
+  <!-- que escribe generar_articulos_data.py; si viene vacío, la tarjeta  -->
+  <!-- queda solo con texto.                                              -->
   <script>
   (function(){
     var grid = document.getElementById('articulosGrid');
     if (!grid) return;
+    var countEl = document.getElementById('articulosCount');
 
+    var MAX_ARTICULOS = 8;
     var MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
     var CAT_LABELS = {
       ciencia:     'Ciencia',
@@ -1697,14 +1511,49 @@
       actualidad:  'Actualidad',
       columna:     'El Observador'
     };
-    // Cuántos de los más recientes se marcan con la etiqueta "recientes"
-    // (el filtro "Últimos Artículos" que está activo por defecto en esta página).
-    var MAX_RECIENTES = 9;
+    var CAT_COLORS = {
+      ciencia:     '#4ecdc4',
+      documentos:  '#c9a84c',
+      mitologia:   '#b98fe0',
+      cultura:     '#e08fb0',
+      actualidad:  '#e0954e',
+      columna:     '#7aa8d9'
+    };
+    // Para categorías que todavía no tienen color propio en el CSS.
+    var PALETA = ['#e07a5f','#81b29a','#f2cc8f','#a8dadc','#e5989b',
+                  '#b5838d','#90be6d','#f9c74f','#43aa8b','#577590'];
 
     function esc(str){
       var d = document.createElement('div');
       d.textContent = str == null ? '' : str;
       return d.innerHTML;
+    }
+    function escAttr(str){ return esc(str).replace(/"/g, '&quot;'); }
+
+    // "Mitología & Cripto" -> "mitologia-cripto"; "historia oculta" -> "historia-oculta"
+    function slugify(str){
+      var s = String(str || 'general').trim().toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      return s || 'general';
+    }
+
+    function labelCategoria(raw, slug){
+      if (CAT_LABELS[slug]) return CAT_LABELS[slug];
+      var texto = String(raw || '').trim();
+      // Nombre ya escrito ("Historia Oculta", "UAP"): se respeta tal cual.
+      if (texto && (/\s/.test(texto) || (texto.indexOf('-') === -1 && texto !== texto.toLowerCase()))) return texto;
+      // Slug ("historia-oculta", "mitología-moderna"): se presenta legible.
+      return (texto || slug).split('-').map(function(w){
+        return w.charAt(0).toUpperCase() + w.slice(1);
+      }).join(' ');
+    }
+
+    function colorCategoria(slug){
+      if (CAT_COLORS[slug]) return CAT_COLORS[slug];
+      var hash = 0;
+      for (var i = 0; i < slug.length; i++) hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
+      return PALETA[hash % PALETA.length];
     }
 
     function formatFecha(iso){
@@ -1716,15 +1565,33 @@
       return d + ' ' + MESES[m - 1] + ' ' + y;
     }
 
+    function resolverUrl(src, base){
+      try { return new URL(src, base).href; } catch(e){ return src; }
+    }
+
     function cardHTML(item, index){
-      var catSlug = (item.categoria || 'general').trim().toLowerCase();
-      var label = CAT_LABELS[catSlug] || (item.categoria || 'General');
-      var dataCat = catSlug + (index < MAX_RECIENTES ? ' recientes' : '');
+      var catSlug = slugify(item.categoria);
+      var label = labelCategoria(item.categoria, catSlug);
       var blurb = item.resumen ? '<div class="ed-blurb">' + esc(item.resumen) + '</div>' : '';
       var delay = (0.02 + (index % 6) * 0.03).toFixed(2) + 's';
+      var hrefArticulo = 'articulos/' + item.slug + '.html';
+
+      var cover = '';
+      if (item.imagen) {
+        // "../img/..." se entiende relativo al artículo; el resto, a esta página.
+        var base = item.imagen.indexOf('../') === 0
+          ? resolverUrl(hrefArticulo, location.href)
+          : location.href;
+        // Solo son 8 tarjetas: la primera fila carga de una, el resto diferido.
+        cover = '<div class="ed-cover-wrap">' +
+                  '<img class="ed-cover-img" src="' + escAttr(resolverUrl(item.imagen, base)) + '" alt="" loading="' + (index < 3 ? 'eager' : 'lazy') + '" decoding="async">' +
+                '</div>';
+      }
+
       return (
-        '<div class="edition-card fade-in" style="animation-delay:' + delay + '" data-cat="' + esc(dataCat) + '" data-date="' + esc(item.fecha || '') + '">' +
-          '<a href="articulos/' + esc(item.slug) + '.html">' +
+        '<div class="edition-card fade-in" style="animation-delay:' + delay + ';--cat-color:' + colorCategoria(catSlug) + '" data-cat="' + escAttr(catSlug) + '" data-date="' + escAttr(item.fecha || '') + '">' +
+          '<a href="' + escAttr(hrefArticulo) + '">' +
+            cover +
             '<div class="ed-info">' +
               '<div class="ed-meta">' +
                 '<span class="ed-num-label">' + esc(label) + '</span>' +
@@ -1749,33 +1616,50 @@
           return da < db ? 1 : (da > db ? -1 : 0);
         });
 
-        grid.innerHTML = items.length
-          ? items.map(cardHTML).join('')
+        if (countEl) {
+          countEl.textContent = items.length +
+            (items.length === 1 ? ' publicado' : ' publicados') +
+            ' · nuevos cada semana';
+        }
+
+        var ultimos = items.slice(0, MAX_ARTICULOS);
+        grid.innerHTML = ultimos.length
+          ? ultimos.map(cardHTML).join('')
           : '<p style="opacity:.6;padding:2rem 0;">No se encontraron artículos.</p>';
+
+        // Portada que no carga: fuera, sin dejar el hueco.
+        grid.querySelectorAll('.ed-cover-img').forEach(function(img){
+          img.addEventListener('error', function(){
+            var wrap = img.closest('.ed-cover-wrap');
+            if (wrap) wrap.remove();
+          });
+        });
 
         // El observer global de .fade-in (más arriba en el HTML) ya corrió
         // antes de que estas tarjetas existieran, así que nunca las iba a
         // detectar y quedaban con opacity:0 para siempre. Creamos un
         // observer propio para activarlas (mismo patrón que destacado.json).
+        function revelar(el){
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+          el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          fadeObserver.unobserve(el);
+        }
         var fadeObserver = new IntersectionObserver(function(entries){
           entries.forEach(function(e){
-            if (e.isIntersecting) {
-              e.target.style.opacity = '1';
-              e.target.style.transform = 'translateY(0)';
-              e.target.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-              fadeObserver.unobserve(e.target);
-            }
+            if (e.isIntersecting) revelar(e.target);
           });
         }, { threshold: 0.08 });
-        grid.querySelectorAll('.fade-in').forEach(function(el){ fadeObserver.observe(el); });
+        grid.querySelectorAll('.fade-in').forEach(function(el){
+          fadeObserver.observe(el);
+          // Las que ya están en pantalla se revelan de una, sin esperar
+          // a que el observer dispare en el próximo frame.
+          var r = el.getBoundingClientRect();
+          if (r.top < window.innerHeight && r.bottom > 0) revelar(el);
+        });
       })
       .catch(function(){
         grid.innerHTML = '<p style="opacity:.6;padding:2rem 0;">No se pudieron cargar los artículos en este momento.</p>';
-      })
-      .then(function(){
-        // Estas dos dependen de que las cards ya existan en el DOM.
-        if (typeof initFiltrosYBusqueda === 'function') initFiltrosYBusqueda();
-        if (typeof initOrdenGrid === 'function') initOrdenGrid();
       });
   })();
   </script>
