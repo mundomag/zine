@@ -374,8 +374,9 @@
 
     .ed-cover-wrap {
       position: relative;
-      aspect-ratio: 3/4;
+      aspect-ratio: 16/10;
       overflow: hidden;
+      background: var(--ink-soft);
     }
     .ed-cover-img {
       width: 100%; height: 100%;
@@ -483,6 +484,7 @@
       display: block;
       padding: 0.65rem 0.25rem;
     }
+    .editions-grid.list-view .ed-cover-wrap { display: none; }
     .editions-grid.list-view .ed-info { padding: 0; }
     .editions-grid.list-view .ed-meta { max-width: 70ch; margin-bottom: 0.2rem; }
     .editions-grid.list-view .ed-title { margin-bottom: 0.2rem; }
@@ -948,6 +950,12 @@
     .edition-card[data-cat^="actualidad"] .ed-num-label { color: var(--cat-actualidad); }
     .edition-card[data-cat^="columna"] .ed-num-label    { color: var(--cat-columna); }
 
+    /* Categoria nueva (sin regla propia arriba): color via --cat-color */
+    .cat-filter-btn:hover  { border-color: var(--cat-color, var(--gold)); color: var(--cat-color, var(--gold)); }
+    .cat-filter-btn.active { background: var(--cat-color, var(--gold)); border-color: var(--cat-color, var(--gold)); }
+    .edition-card { border-left-color: var(--cat-color, transparent); }
+    .edition-card .ed-num-label { color: var(--cat-color, var(--gold)); }
+
     .edition-card[data-cat] { display: block; }
     .edition-card.hidden { display: none; }
 
@@ -1233,7 +1241,8 @@
         if (card.__searchText) return card.__searchText;
         var title = card.querySelector('.ed-title');
         var blurb = card.querySelector('.ed-blurb');
-        var text = ((title ? title.textContent : '') + ' ' + (blurb ? blurb.textContent : '')).toLowerCase();
+        var cat = card.querySelector('.ed-num-label');
+        var text = ((title ? title.textContent : '') + ' ' + (blurb ? blurb.textContent : '') + ' ' + (cat ? cat.textContent : '')).toLowerCase();
         card.__searchText = text;
         return text;
       }
@@ -1349,6 +1358,14 @@
   <!-- solo, sin tocar este HTML. Corre PRIMERO que initFiltrosYBusqueda() -->
   <!-- e initOrdenGrid() porque esas dos funciones necesitan cards reales  -->
   <!-- ya insertadas en el DOM para tener algo que filtrar/ordenar.        -->
+  <!--                                                                     -->
+  <!-- Portada: si el JSON trae "imagen" se usa esa. Si trae "imagen": "" -->
+  <!-- el generador ya buscó y no hay, así que la tarjeta va solo con     -->
+  <!-- texto. Solo si el campo no existe (JSON viejo) se busca en el      -->
+  <!-- propio artículo (og:image, twitter:image o imagen del hero),       -->
+  <!-- cuando la tarjeta se acerca a la pantalla.                         -->
+  <!-- Categorías: los botones del filtro se generan desde el JSON, así   -->
+  <!-- que una categoría nueva aparece sola, con un color asignado.       -->
   <script>
   (function(){
     var grid = document.getElementById('articulosGrid');
@@ -1363,11 +1380,50 @@
       actualidad:  'Actualidad',
       columna:     'El Observador'
     };
+    var CAT_ORDER = ['ciencia','documentos','mitologia','cultura','actualidad','columna'];
+    var CAT_COLORS = {
+      ciencia:     '#4ecdc4',
+      documentos:  '#c9a84c',
+      mitologia:   '#b98fe0',
+      cultura:     '#e08fb0',
+      actualidad:  '#e0954e',
+      columna:     '#7aa8d9'
+    };
+    // Para categorías que todavía no tienen color propio en el CSS.
+    var PALETA = ['#e07a5f','#81b29a','#f2cc8f','#a8dadc','#e5989b',
+                  '#b5838d','#90be6d','#f9c74f','#43aa8b','#577590'];
 
     function esc(str){
       var d = document.createElement('div');
       d.textContent = str == null ? '' : str;
       return d.innerHTML;
+    }
+    function escAttr(str){ return esc(str).replace(/"/g, '&quot;'); }
+
+    // "Mitología & Cripto" -> "mitologia-cripto"; "historia oculta" -> "historia-oculta"
+    function slugify(str){
+      var s = String(str || 'general').trim().toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      return s || 'general';
+    }
+
+    function labelCategoria(raw, slug){
+      if (CAT_LABELS[slug]) return CAT_LABELS[slug];
+      var texto = String(raw || '').trim();
+      // Nombre ya escrito ("Historia Oculta", "UAP"): se respeta tal cual.
+      if (texto && (/\s/.test(texto) || (texto.indexOf('-') === -1 && texto !== texto.toLowerCase()))) return texto;
+      // Slug ("historia-oculta", "mitología-moderna"): se presenta legible.
+      return (texto || slug).split('-').map(function(w){
+        return w.charAt(0).toUpperCase() + w.slice(1);
+      }).join(' ');
+    }
+
+    function colorCategoria(slug){
+      if (CAT_COLORS[slug]) return CAT_COLORS[slug];
+      var hash = 0;
+      for (var i = 0; i < slug.length; i++) hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
+      return PALETA[hash % PALETA.length];
     }
 
     function formatFecha(iso){
@@ -1379,13 +1435,45 @@
       return d + ' ' + MESES[m - 1] + ' ' + y;
     }
 
+    function resolverUrl(src, base){
+      try { return new URL(src, base).href; } catch(e){ return src; }
+    }
+
+    // Campo de portada en el JSON. El recomendado es "imagen", con la ruta
+    // desde la raíz del sitio ("img/articulos/foo.jpg"), "/img/..." o URL completa.
+    function imagenDe(item){
+      return item.imagen || item.portada || item.imagen_destacada ||
+             item.cover || item.og_image || item.thumbnail || '';
+    }
+
     function cardHTML(item){
-      var catSlug = (item.categoria || 'general').trim().toLowerCase();
-      var label = CAT_LABELS[catSlug] || (item.categoria || 'General');
+      var catSlug = slugify(item.categoria);
+      var label = labelCategoria(item.categoria, catSlug);
       var blurb = item.resumen ? '<div class="ed-blurb">' + esc(item.resumen) + '</div>' : '';
+      var hrefArticulo = 'articulos/' + item.slug + '.html';
+
+      var srcCruda = imagenDe(item);
+      var cover;
+      if (srcCruda) {
+        // "../img/..." se entiende relativo al artículo; el resto, a esta página.
+        var base = srcCruda.indexOf('../') === 0
+          ? resolverUrl(hrefArticulo, location.href)
+          : location.href;
+        cover = '<div class="ed-cover-wrap">' +
+                  '<img class="ed-cover-img" src="' + escAttr(resolverUrl(srcCruda, base)) + '" alt="" loading="lazy" decoding="async">' +
+                '</div>';
+      } else if (Object.prototype.hasOwnProperty.call(item, 'imagen')) {
+        // El generador ya buscó portada y no encontró: solo texto, sin rebuscar.
+        cover = '';
+      } else {
+        // JSON sin campo imagen: se reserva el espacio y se busca en el artículo.
+        cover = '<div class="ed-cover-wrap ed-cover-pending"></div>';
+      }
+
       return (
-        '<div class="edition-card" data-cat="' + esc(catSlug) + '" data-date="' + esc(item.fecha || '') + '">' +
-          '<a href="articulos/' + esc(item.slug) + '.html">' +
+        '<div class="edition-card" data-cat="' + escAttr(catSlug) + '" data-date="' + escAttr(item.fecha || '') + '" style="--cat-color:' + colorCategoria(catSlug) + '">' +
+          '<a href="' + escAttr(hrefArticulo) + '">' +
+            cover +
             '<div class="ed-info">' +
               '<div class="ed-meta">' +
                 '<span class="ed-num-label">' + esc(label) + '</span>' +
@@ -1398,6 +1486,149 @@
           '</a>' +
         '</div>'
       );
+    }
+
+    // Botones del filtro desde los datos: conocidos en su orden de siempre,
+    // nuevos después, en orden alfabético. Los botones escritos en el HTML
+    // quedan solo como respaldo si el JSON no carga.
+    function generarFiltros(items){
+      var contenedor = document.getElementById('catFilters');
+      if (!contenedor) return;
+
+      var porSlug = {};
+      items.forEach(function(item){
+        var slug = slugify(item.categoria);
+        if (!porSlug[slug]) porSlug[slug] = labelCategoria(item.categoria, slug);
+      });
+
+      var conocidos = CAT_ORDER.filter(function(slug){ return porSlug[slug]; });
+      var nuevos = Object.keys(porSlug).filter(function(slug){
+        return CAT_ORDER.indexOf(slug) === -1;
+      }).sort(function(a, b){ return porSlug[a].localeCompare(porSlug[b], 'es'); });
+
+      var searchBox = contenedor.querySelector('.search-box');
+      contenedor.querySelectorAll('.cat-filter-btn').forEach(function(b){ b.remove(); });
+
+      function agregarBoton(slug, label, activo){
+        var btn = document.createElement('button');
+        btn.className = 'cat-filter-btn' + (activo ? ' active' : '');
+        btn.setAttribute('data-filter', slug);
+        btn.textContent = label;
+        if (slug !== 'todos') btn.style.setProperty('--cat-color', colorCategoria(slug));
+        if (searchBox) contenedor.insertBefore(btn, searchBox);
+        else contenedor.appendChild(btn);
+      }
+
+      agregarBoton('todos', 'Todos', true);
+      conocidos.concat(nuevos).forEach(function(slug){
+        agregarBoton(slug, porSlug[slug], false);
+      });
+    }
+
+    /* ── Portada buscada en el artículo (solo si el JSON no trae imagen) ── */
+
+    function esImagenUtil(src){
+      if (!src) return false;
+      src = String(src).trim();
+      if (!src || src.indexOf('data:') === 0) return false;
+      return !/logo|favicon|avatar|badge|icono/.test(src.toLowerCase());
+    }
+
+    function extraerPortada(doc, urlArticulo){
+      var meta = doc.querySelector(
+        'meta[property="og:image"], meta[name="twitter:image"], ' +
+        'meta[property="twitter:image"], link[rel="image_src"]');
+      var srcMeta = meta && (meta.getAttribute('content') || meta.getAttribute('href'));
+      if (esImagenUtil(srcMeta)) return resolverUrl(srcMeta.trim(), urlArticulo);
+
+      var selectoresHero = ['.hero img', '.articulo-hero img', '.article-hero img',
+                            'img.hero-img', 'img.hero', '.portada img', 'img.portada'];
+      for (var i = 0; i < selectoresHero.length; i++) {
+        var imgHero = doc.querySelector(selectoresHero[i]);
+        var srcHero = imgHero && (imgHero.getAttribute('src') || imgHero.getAttribute('data-src'));
+        if (esImagenUtil(srcHero)) return resolverUrl(srcHero.trim(), urlArticulo);
+      }
+
+      var imgs = doc.querySelectorAll('article img, main img');
+      for (var j = 0; j < imgs.length; j++) {
+        var src = imgs[j].getAttribute('src') || imgs[j].getAttribute('data-src');
+        if (!esImagenUtil(src)) continue;
+        if (/\.svg($|\?)/i.test(src)) continue;
+        var ancho = parseInt(imgs[j].getAttribute('width'), 10);
+        if (ancho && ancho < 200) continue;
+        return resolverUrl(src.trim(), urlArticulo);
+      }
+      return '';
+    }
+
+    function ponerPortada(card, src){
+      var wrap = card.querySelector('.ed-cover-wrap');
+      if (!wrap) return;
+      if (!src) { wrap.remove(); return; }
+      var img = document.createElement('img');
+      img.className = 'ed-cover-img';
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.addEventListener('error', function(){ wrap.remove(); });
+      img.src = src;
+      wrap.classList.remove('ed-cover-pending');
+      wrap.appendChild(img);
+    }
+
+    function buscarPortada(card){
+      var link = card.querySelector('a[href]');
+      if (!link) { ponerPortada(card, ''); return Promise.resolve(); }
+      return fetch(link.href)
+        .then(function(r){ return r.ok ? r.text() : ''; })
+        .then(function(htmlArticulo){
+          if (!htmlArticulo) { ponerPortada(card, ''); return; }
+          var doc = new DOMParser().parseFromString(htmlArticulo, 'text/html');
+          ponerPortada(card, extraerPortada(doc, link.href));
+        })
+        .catch(function(){ ponerPortada(card, ''); });
+    }
+
+    // Máximo 4 artículos a la vez, y solo los que se acercan a la pantalla:
+    // así no se descarga todo el archivo de golpe al abrir la página.
+    var colaPortadas = [];
+    var portadasEnCurso = 0;
+    function procesarCola(){
+      while (portadasEnCurso < 4 && colaPortadas.length) {
+        portadasEnCurso++;
+        buscarPortada(colaPortadas.shift()).then(function(){
+          portadasEnCurso--;
+          procesarCola();
+        });
+      }
+    }
+    function encolarPortada(card){ colaPortadas.push(card); procesarCola(); }
+
+    function prepararPortadas(){
+      // Imagen del JSON que no carga: fuera, sin dejar el hueco.
+      grid.querySelectorAll('.ed-cover-img').forEach(function(img){
+        img.addEventListener('error', function(){
+          var wrap = img.closest('.ed-cover-wrap');
+          if (wrap) wrap.remove();
+        });
+      });
+
+      var pendientes = Array.prototype.filter.call(
+        grid.querySelectorAll('.edition-card'),
+        function(card){ return card.querySelector('.ed-cover-pending'); });
+      if (!('IntersectionObserver' in window)) {
+        pendientes.forEach(encolarPortada);
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (entry.isIntersecting) {
+            observer.unobserve(entry.target);
+            encolarPortada(entry.target);
+          }
+        });
+      }, { rootMargin: '400px' });
+      pendientes.forEach(function(card){ observer.observe(card); });
     }
 
     fetch('articulos-data.json')
@@ -1413,6 +1644,11 @@
         grid.innerHTML = items.length
           ? items.map(cardHTML).join('')
           : '<p style="opacity:.6;padding:2rem 0;">No se encontraron artículos.</p>';
+
+        if (items.length) {
+          generarFiltros(items);
+          prepararPortadas();
+        }
       })
       .catch(function(){
         grid.innerHTML = '<p style="opacity:.6;padding:2rem 0;">No se pudieron cargar los artículos en este momento.</p>';
