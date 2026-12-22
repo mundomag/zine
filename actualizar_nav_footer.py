@@ -44,6 +44,7 @@ FOOTER_BRAND_CLOSE_RE = re.compile(
     r'(<div class="footer-brand">.*?</div>\s*)(<div class="footer-nav-grid">)',
     re.DOTALL
 )
+SOCIAL_CSS_RE = re.compile(r'<style id="footer-social-css">.*?</style>', re.DOTALL)
 FOOTER_COPY_RE = re.compile(r'(<p class="footer-copy">)[^<]*(</p>)')
 
 
@@ -55,6 +56,19 @@ def cargar_partial(nombre: str) -> str:
     return p.read_text(encoding="utf-8").strip()
 
 
+def buscar_bloque_social(html: str):
+    """Devuelve (inicio, fin) del <div class="footer-social">...</div>, o None."""
+    m = re.search(r'<div class="footer-social[" ]', html)
+    if not m:
+        return None
+    nivel = 0
+    for t in re.finditer(r'<div\b|</div>', html[m.start():]):
+        nivel += -1 if t.group() == "</div>" else 1
+        if nivel == 0:
+            return m.start(), m.start() + t.end()
+    return None
+
+
 def actualizar_articulos(nav_nuevo: str):
     if not ARTICULOS_DIR.exists():
         print("No existe /articulos — se omite.")
@@ -62,6 +76,11 @@ def actualizar_articulos(nav_nuevo: str):
 
     social_html = cargar_partial("footer-social.html")
     social_css = cargar_partial("footer-social.css")
+    rango = buscar_bloque_social(social_html)
+    if not rango:
+        print('❌ footer-social.html necesita un <div class="footer-social"> completo.')
+        sys.exit(1)
+    social_bloque = social_html[rango[0]:rango[1]]
     tocados = 0
 
     for p in sorted(ARTICULOS_DIR.glob("*.html")):
@@ -77,17 +96,21 @@ def actualizar_articulos(nav_nuevo: str):
         else:
             print(f"  ⚠️  {p.name}: no encontré <nav class=\"site-nav\"> — nav no tocado.")
 
-        # 2. FOOTER — insertar bloque social si no existe todavía
-        if "footer-social-links" not in html:
+        # 2. FOOTER — bloque social: reemplazar si existe, insertar si no
+        viejo = buscar_bloque_social(html)
+        if viejo:
+            html = html[:viejo[0]] + social_bloque + html[viejo[1]:]
+        else:
             html, n = FOOTER_BRAND_CLOSE_RE.subn(
-                lambda m: m.group(1) + social_html + "\n      " + m.group(2),
+                lambda m: m.group(1) + social_bloque + "\n      " + m.group(2),
                 html, count=1
             )
             if n == 0:
                 print(f"  ⚠️  {p.name}: no encontré dónde insertar el bloque social.")
 
-        # 2b. CSS del bloque social, una sola vez
-        if 'id="footer-social-css"' not in html:
+        # 2b. CSS del bloque social: reemplazar si existe, insertar si no
+        html, n = SOCIAL_CSS_RE.subn(lambda m: social_css, html, count=1)
+        if n == 0:
             html = html.replace("</head>", social_css + "\n</head>", 1)
 
         # 3. FOOTER — línea final
