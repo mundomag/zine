@@ -265,6 +265,20 @@ actualizado: 2026-08-11 — cobertura inicial de Release 05 (7 ago 2026)
 }
 .footer-social-links a:hover { color: var(--gold, #c9a24b); border-color: var(--gold, #c9a24b); }
 .footer-social-links svg { width: 14px; height: 14px; fill: currentColor; }
+
+/* Pie en una sola fila (solo en pantallas anchas) */
+@media (min-width: 900px) {
+  .site-footer .footer-top {
+    grid-template-columns: minmax(0, 1.3fr) max-content minmax(0, 2fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+  .site-footer .footer-top .footer-nav-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
 </style>
 </head>
 <body>
