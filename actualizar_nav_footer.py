@@ -1,28 +1,12 @@
 #!/usr/bin/env python3
 """
-actualizar_nav_footer.py — Aplica el nav y footer compartidos a todos los
-artículos en /articulos/, leyendo las plantillas en /_partials/.
+actualizar_nav_footer.py — Aplica el nav y footer compartidos usando las
+plantillas de /_partials/.
 
-QUÉ HACE
---------
-1. NAV: reemplaza el <nav class="site-nav">...</nav> completo de cada
-   artículo por el contenido de _partials/nav.html. Como es un reemplazo
-   total, agregar una sección nueva al nav (como pasó con Hitos Médicos)
-   se hace UNA vez en _partials/nav.html y se propaga sola a todos los
-   artículos la próxima vez que corra este script.
-
-2. FOOTER — social: si el artículo todavía no tiene el bloque de redes
-   sociales, lo inserta (desde _partials/footer-social.html) justo
-   después de la tarjeta de marca (.footer-brand), dentro de
-   .footer-nav-grid. También inserta el CSS necesario
-   (_partials/footer-social.css) una sola vez, si no está ya presente.
-
-3. FOOTER — línea final: cambia el texto de <p class="footer-copy"> por
-   COPY_LINE (abajo). Ojo: solo la línea corta del final, NO toca el
-   footer-signal (que identifica el artículo) ni el resto del footer.
-
-NO TOCA el contenido del artículo, ni la columna "// Artículos"
-(relacionados) que cada página ya trae curada a mano.
+- Artículos (/articulos/*.html): nav, bloque social del footer y línea final.
+- Secciones fijas (/seguimientos/*.html) y páginas de la raíz: solo el nav.
+- index.html: además, muestra la etiqueta NUEVO en los enlaces del nav
+  que tengan el atributo data-nuevo.
 
 Se corre solo vía GitHub Actions, o manual:
     python3 actualizar_nav_footer.py
@@ -37,6 +21,23 @@ ARTICULOS_DIR = ROOT / "articulos"
 PARTIALS_DIR = ROOT / "_partials"
 
 COPY_LINE = "Mundo Maravilloso · Hecho en El Salvador · 2026"
+
+# Estilo de la etiqueta NUEVO (solo se agrega a index.html)
+BADGE_CSS = """<style id="nav-nuevo-css">
+.site-nav a[data-nuevo]::after {
+  content: "NUEVO";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: #e63946;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+  vertical-align: middle;
+}
+</style>"""
 
 NAV_RE = re.compile(r'<nav class="site-nav">.*?</nav>', re.DOTALL)
 FOOTER_BRAND_CLOSE_RE = re.compile(
@@ -54,15 +55,13 @@ def cargar_partial(nombre: str) -> str:
     return p.read_text(encoding="utf-8").strip()
 
 
-def main():
+def actualizar_articulos(nav_nuevo: str):
     if not ARTICULOS_DIR.exists():
-        print("No existe /articulos — nada que hacer.")
+        print("No existe /articulos — se omite.")
         return
 
-    nav_nuevo = cargar_partial("nav.html")
     social_html = cargar_partial("footer-social.html")
     social_css = cargar_partial("footer-social.css")
-
     tocados = 0
 
     for p in sorted(ARTICULOS_DIR.glob("*.html")):
@@ -92,14 +91,61 @@ def main():
             html = html.replace("</head>", social_css + "\n</head>", 1)
 
         # 3. FOOTER — línea final
-        html, n = FOOTER_COPY_RE.subn(r'\g<1>' + COPY_LINE + r'\g<2>', html, count=1)
+        html = FOOTER_COPY_RE.sub(r'\g<1>' + COPY_LINE + r'\g<2>', html, count=1)
 
         if html != original:
             p.write_text(html, encoding="utf-8")
             tocados += 1
+            print(f"  ✓ articulos/{p.name}: actualizado.")
+
+    print(f"\n{tocados} artículo(s) actualizados.")
+
+
+def actualizar_raiz(nav_nuevo: str):
+    # En la raíz los enlaces no necesitan "../"
+    # (el logo apunta a "../", que en la raíz pasa a ser "./")
+    nav_raiz = (nav_nuevo.replace('href="../"', 'href="./"')
+                .replace('href="../', 'href="').replace('src="../', 'src="'))
+
+    for p in sorted(ROOT.glob("*.html")):
+        if p.name.startswith("_"):
+            continue
+
+        html = p.read_text(encoding="utf-8")
+        original = html
+
+        html = NAV_RE.sub(lambda m: nav_raiz, html, count=1)
+
+        if p.name == "index.html" and 'id="nav-nuevo-css"' not in html:
+            html = html.replace("</head>", BADGE_CSS + "\n</head>", 1)
+
+        if html != original:
+            p.write_text(html, encoding="utf-8")
             print(f"  ✓ {p.name}: actualizado.")
 
-    print(f"\n{tocados} artículo(s) actualizados de {len(list(ARTICULOS_DIR.glob('*.html')))}.")
+
+def actualizar_seguimientos(nav_nuevo: str):
+    # Misma profundidad que los artículos: el nav va tal cual (solo el nav)
+    for p in sorted((ROOT / "seguimientos").glob("*.html")):
+        if p.name.startswith("_"):
+            continue
+
+        html = p.read_text(encoding="utf-8")
+        if not NAV_RE.search(html):
+            print(f"  ⚠️  seguimientos/{p.name}: no encontré el nav.")
+            continue
+
+        nuevo = NAV_RE.sub(lambda m: nav_nuevo, html, count=1)
+        if nuevo != html:
+            p.write_text(nuevo, encoding="utf-8")
+            print(f"  ✓ seguimientos/{p.name}: nav actualizado.")
+
+
+def main():
+    nav_nuevo = cargar_partial("nav.html")
+    actualizar_articulos(nav_nuevo)
+    actualizar_seguimientos(nav_nuevo)
+    actualizar_raiz(nav_nuevo)
 
 
 if __name__ == "__main__":
