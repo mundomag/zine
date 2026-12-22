@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - "**.html"
+      - "_partials/**"
   workflow_dispatch:
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Actualizar nav y footer de artículos
+      - name: Actualizar nav y footer
         run: python3 actualizar_nav_footer.py
 
       - name: Generar articulos-data.json
@@ -45,7 +46,7 @@ jobs:
         run: |
           git config user.name "sitemap-bot"
           git config user.email "actions@github.com"
-          git add sitemap.xml articulos-data.json feed.xml index.html articulos/
+          git add sitemap.xml articulos-data.json feed.xml *.html articulos/ seguimientos/
           if git diff --cached --quiet; then
             echo "Sin cambios — nada que subir."
           else
