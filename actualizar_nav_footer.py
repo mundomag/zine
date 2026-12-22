@@ -69,6 +69,20 @@ def buscar_bloque_social(html: str):
     return None
 
 
+def quitar_social_viejo(html: str) -> str:
+    """Borra las columnas footer-nav-col que repiten las redes sociales."""
+    for m in reversed(list(re.finditer(r'<div class="footer-nav-col">', html))):
+        nivel = 0
+        for t in re.finditer(r'<div\b|</div>', html[m.start():]):
+            nivel += -1 if t.group() == "</div>" else 1
+            if nivel == 0:
+                fin = m.start() + t.end()
+                if "footer-social-links" in html[m.start():fin]:
+                    html = html[:m.start()].rstrip(" \t") + html[fin:].lstrip("\n")
+                break
+    return html
+
+
 def actualizar_articulos(nav_nuevo: str):
     if not ARTICULOS_DIR.exists():
         print("No existe /articulos — se omite.")
@@ -107,6 +121,9 @@ def actualizar_articulos(nav_nuevo: str):
             )
             if n == 0:
                 print(f"  ⚠️  {p.name}: no encontré dónde insertar el bloque social.")
+
+        # 2a. FOOTER — borrar el "Síguenos" repetido de las columnas
+        html = quitar_social_viejo(html)
 
         # 2b. CSS del bloque social: reemplazar si existe, insertar si no
         html, n = SOCIAL_CSS_RE.subn(lambda m: social_css, html, count=1)
