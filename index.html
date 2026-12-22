@@ -940,6 +940,21 @@
       .section-title { font-size: 0.78rem; }
     }
 	</style>
+<style id="nav-nuevo-css">
+.site-nav a[data-nuevo]::after {
+  content: "NUEVO";
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: #e63946;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+  vertical-align: middle;
+}
+</style>
 </head>
 <body>
 
@@ -964,32 +979,36 @@
 
   <!-- NAV (secciones fijas) -->
   <nav class="site-nav">
-    <div class="site-nav-inner">
-      <div class="site-nav-articles">
-        <a href="seguimientos/3i-atlas.html" class="site-nav-link">3I/ATLAS</a>
-        <a href="seguimientos/uap.html" class="site-nav-link">UAP WATCH</a>
-        <a href="seguimientos/pursue-releases.html" class="site-nav-link">PURSUE</a>
-        <a href="seguimientos/voyager-1.html" class="site-nav-link">VOYAGER 1</a>
-        <a href="seguimientos/hitos-medicos.html" class="site-nav-link">HITOS MÉDICOS</a>
-        <a href="glosario.html" class="site-nav-link"><span class="nav-dot"></span> Glosario</a>
-      </div>
-      <button class="site-nav-hamburger" id="navHamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDrawer">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-          <line x1="2" y1="5" x2="18" y2="5"/>
-          <line x1="2" y1="10" x2="18" y2="10"/>
-          <line x1="2" y1="15" x2="18" y2="15"/>
-        </svg>
-      </button>
+  <div class="site-nav-inner">
+    <a href="./" class="site-nav-logo">Mundo Maravilloso</a>
+    <div class="site-nav-sep"></div>
+    <div class="site-nav-articles">
+      <a href="articulos.html" class="site-nav-link">Artículos</a>
+      <a href="seguimientos/3i-atlas.html" class="site-nav-link">3I/ATLAS</a>
+      <a href="seguimientos/uap.html" class="site-nav-link">UAP WATCH</a>
+      <a href="seguimientos/pursue-releases.html" class="site-nav-link">PURSUE</a>
+      <a href="seguimientos/voyager-1.html" class="site-nav-link">VOYAGER 1</a>
+      <a href="seguimientos/hitos-medicos.html" class="site-nav-link">HITOS MÉDICOS</a>
+      <a href="glosario.html" class="site-nav-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
     </div>
-    <div class="site-nav-drawer" id="navDrawer">
-      <a href="seguimientos/3i-atlas.html" class="drawer-link">3I/ATLAS</a>
-      <a href="seguimientos/uap.html" class="drawer-link">UAP WATCH</a>
-      <a href="seguimientos/pursue-releases.html" class="drawer-link">PURSUE</a>
-      <a href="seguimientos/voyager-1.html" class="drawer-link">VOYAGER 1</a>
-      <a href="seguimientos/hitos-medicos.html" class="drawer-link">HITOS MÉDICOS</a>
-      <a href="glosario.html" class="drawer-link"><span class="nav-dot"></span> Glosario</a>
-    </div>
-  </nav>
+    <button class="site-nav-hamburger" id="navHamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDrawer">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <line x1="2" y1="5" x2="18" y2="5"/>
+        <line x1="2" y1="10" x2="18" y2="10"/>
+        <line x1="2" y1="15" x2="18" y2="15"/>
+      </svg>
+    </button>
+  </div>
+  <div class="site-nav-drawer" id="navDrawer">
+    <a href="articulos.html" class="drawer-link">Artículos</a>
+    <a href="seguimientos/3i-atlas.html" class="drawer-link">3I/ATLAS</a>
+    <a href="seguimientos/uap.html" class="drawer-link">UAP WATCH</a>
+    <a href="seguimientos/pursue-releases.html" class="drawer-link">PURSUE</a>
+    <a href="seguimientos/voyager-1.html" class="drawer-link">VOYAGER 1</a>
+    <a href="seguimientos/hitos-medicos.html" class="drawer-link">HITOS MÉDICOS</a>
+    <a href="glosario.html" class="drawer-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
+  </div>
+</nav>
 
   <div class="home-layout">
 
