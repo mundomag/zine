@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<!-- MM-META
+slug: telescopio-nancy-grace-roman
+titulo: Roman: el telescopio que heredó un espejo espía
+categoria: ciencia
+blurb: El Nancy Grace Roman ya está en L2 y publicó sus primeras imágenes. Su origen como espejo de reconocimiento, las cuatro encuestas que empiezan el 1 de enero de 2027, el balance entre lo prometido y lo alcanzado, y una galería con zoom profundo.
+fecha: 2026-12-23
+formato: ranking-editorial-v1
+actualizado: 2026-12-23 — primeras imágenes (7 dic), llegada a L2 (8 dic), índice, galería destacada, headers y subtítulos
+-->
+<html lang="es" data-page="roman-telescopio">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Roman: el telescopio que heredó un espejo espía | Mundo Maravilloso</title>
+  <meta name="description" content="El telescopio Nancy Grace Roman: espejo de un satélite espía, campo cien veces mayor que el Hubble, primeras imágenes, órbita L2 y las encuestas que empiezan en 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../css-articulos.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8483516296039231" crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LRSJ1EYEPD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LRSJ1EYEPD');
+  </script>
+  <style>
+    /* ══════════════════════════════════════════════════════════════════
+       RESET + BASE
+       ══════════════════════════════════════════════════════════════════ */
+    *{ box-sizing:border-box; }
+    html[data-page="roman-telescopio"]{
+      --ink:        #0d0d0f;
+      --ink-mid:    #161619;
+      --ink-soft:   #1e1e23;
+      --paper:      #f5f0e8;
+      --gold:       #c9a84c;
+      --gold-light: #e8c97a;
+      --ice:        #8fd3d8;
+      --violet:     #9a8cf0;
+      --red:        #c0392b;
+      --muted:      #6b6b7a;
+      --border:     rgba(201,168,76,0.16);
+    }
+    html[data-page="roman-telescopio"] body{
+      background:var(--ink); color:var(--paper); margin:0;
+      font-family:"Source Serif 4",Georgia,serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{ color:inherit; }
+
+    /* ══════════════════════════════════════════════════════════════════
+       HERO — fotografía de fondo + franja de datos debajo
+       ══════════════════════════════════════════════════════════════════ */
+    .hero-brief{
+      position:relative; min-height:78svh; overflow:hidden;
+      display:flex; align-items:flex-end; background:#08090a;
+    }
+    .hero-brief-bg{
+      position:absolute; inset:0; z-index:0;
+      background-image:
+        linear-gradient(rgba(3,3,3,0.05), rgba(3,3,3,0.05)),
+        radial-gradient(ellipse at 72% 28%, rgba(143,211,216,0.20), transparent 55%), url('hero/roman-hero.jpg'), linear-gradient(160deg,#10131a,#08090a);
+      background-size:cover; background-position:center 42%;
+    }
+    .hero-brief::after{
+      content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+      background:linear-gradient(to top, var(--ink) 0%, rgba(13,13,15,0.92) 20%, rgba(13,13,15,0.5) 50%, rgba(13,13,15,0.15) 75%, transparent 100%);
+    }
+    .hero-brief-stamp{
+      position:absolute; top:2.25rem; right:2.25rem; z-index:2;
+      font-family:"JetBrains Mono",monospace; font-size:0.58rem; letter-spacing:0.14em;
+      color:var(--gold-light); border:1px solid rgba(201,168,76,0.45);
+      padding:0.4rem 0.75rem; text-transform:uppercase; background:rgba(8,9,10,0.5);
+    }
+    .hero-brief-credit{
+      position:absolute; bottom:1rem; right:clamp(1.5rem,6vw,5rem); z-index:2;
+      font-family:"JetBrains Mono",monospace; font-size:0.52rem; letter-spacing:0.04em;
+      color:rgba(245,240,232,0.4); text-align:right;
+    }
+    .hero-brief-eyebrow{
+      display:inline-flex; align-items:center; gap:0.65rem;
+      font-family:"JetBrains Mono",monospace; font-size:0.62rem;
+      letter-spacing:0.32em; text-transform:uppercase; color:var(--ice);
+      margin-bottom:1.5rem; max-width:1040px; margin-left:auto; margin-right:auto;
+    }
+    .hero-brief-inner{ position:relative; z-index:2; max-width:1040px; margin:0 auto; width:100%; padding:0 clamp(1.5rem,6vw,5rem) 4rem; }
+    .hero-brief-eyebrow::before{ content:""; width:22px; height:1px; background:var(--ice); }
+    .hero-brief-title{
+      font-family:"Audiowide",sans-serif;
+      font-size:clamp(1.9rem,5vw,3.6rem);
+      font-weight:900; line-height:1.1; letter-spacing:-0.01em;
+      color:var(--paper); max-width:900px; text-shadow:0 4px 40px rgba(0,0,0,0.55);
+    }
+    .hero-brief-title .accent{ color:var(--gold-light); }
+    .hero-brief-subtitle{
+      font-family:"Space Grotesk",sans-serif; font-weight:500;
+      font-size:clamp(1rem,1.7vw,1.18rem); color:rgba(245,240,232,0.85);
+      max-width:66ch; margin-top:1.25rem; line-height:1.6;
+    }
+    .hero-brief-meta{
+      display:flex; flex-wrap:wrap; align-items:center; gap:0.9rem;
+      margin-top:1.9rem;
+      font-family:"JetBrains Mono",monospace; font-size:0.62rem;
+      letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.55);
+    }
+    .hero-brief-meta .dot{ width:3px; height:3px; border-radius:50%; background:var(--muted); }
+    .hero-brief-meta .tag{
+      color:var(--gold-light); border:1px solid rgba(201,168,76,0.35);
+      padding:0.3rem 0.65rem; border-radius:2px; letter-spacing:0.12em;
+    }
+    @media (max-width:600px){ .hero-brief-stamp{ display:none; } }
+
+    .hero-ticker{
+      position:relative; display:flex; flex-wrap:wrap;
+      max-width:1040px; margin:0 auto; padding:0 clamp(1.5rem,6vw,5rem);
+      border-top:1px solid var(--border); border-left:1px solid var(--border);
+      background:var(--ink);
+    }
+    .ticker-item{
+      flex:1 1 148px; padding:1.35rem 1.5rem;
+      border-right:1px solid var(--border); border-bottom:1px solid var(--border);
+    }
+    .ticker-val{ display:block; font-family:"Audiowide",sans-serif; font-size:1.5rem; color:var(--gold-light); }
+    .ticker-val.dim{ color:var(--muted); }
+    .ticker-label{ display:block; margin-top:0.35rem; font-family:"JetBrains Mono",monospace; font-size:0.55rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+
+    /* ══════════════════════════════════════════════════════════════════
+       LEAD + CONTEXTO
+       ══════════════════════════════════════════════════════════════════ */
+    .article{ max-width:820px; margin:0 auto; padding:0 2rem 6rem; }
+
+    .kicker-line{
+      display:flex; align-items:center; gap:0.75rem; max-width:720px; margin:4rem auto 1.25rem; padding:0 2rem;
+      font-family:"JetBrains Mono",monospace; font-size:0.6rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted);
+    }
+    .kicker-line::after{ content:""; flex:1; height:1px; background:var(--border); }
+
+    .lead-section{ max-width:720px; margin:0 auto; padding:0 2rem; }
+    .lead-section p{ font-size:1.1rem; color:rgba(245,240,232,0.85); line-height:1.85; margin-bottom:1.25rem; }
+
+    .context-strip{
+      max-width:820px; margin:2rem auto 3rem; padding:0 2rem;
+      display:grid; grid-template-columns:1fr 1fr; gap:1.25rem;
+    }
+    .context-card{ border:1px solid var(--border); background:var(--ink-mid); padding:1.5rem 1.75rem; }
+    .context-card .tag{ font-family:"JetBrains Mono",monospace; font-size:0.55rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--violet); margin-bottom:0.65rem; display:block; }
+    .context-card h4{ font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1rem; color:var(--paper); margin:0 0 0.6rem; }
+    .context-card p{ font-size:0.92rem; color:rgba(245,240,232,0.72); line-height:1.65; margin:0; }
+    @media (max-width:680px){ .context-strip{ grid-template-columns:1fr; } }
+
+    /* ══════════════════════════════════════════════════════════════════
+       RANKING
+       ══════════════════════════════════════════════════════════════════ */
+    .rank-head{ max-width:720px; margin:0 auto; padding:1rem 2rem 0.5rem; }
+    .rank-head p{ font-size:1.02rem; color:var(--muted); line-height:1.75; }
+
+    .rank-list{ max-width:820px; margin:1rem auto 0; padding:0 2rem; }
+    .rank-item{
+      display:grid; grid-template-columns:88px 1fr; gap:1.5rem;
+      padding:2.5rem 0; border-bottom:1px solid var(--border);
+    }
+    .rank-item:last-child{ border-bottom:none; }
+    .rank-num{ font-family:"Audiowide",sans-serif; font-size:2.4rem; line-height:1; color:var(--muted); }
+    .rank-item.top .rank-num{ color:var(--gold-light); }
+    .rank-body h3{ font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1.22rem; color:var(--paper); line-height:1.35; margin:0 0 0.75rem; }
+    .rank-chip{
+      display:inline-block; font-family:"JetBrains Mono",monospace; font-size:0.56rem;
+      letter-spacing:0.1em; text-transform:uppercase; color:var(--ice);
+      border:1px solid rgba(143,211,216,0.35); padding:0.25rem 0.6rem; margin-bottom:0.9rem;
+    }
+    .rank-body p{ font-size:0.98rem; line-height:1.78; color:rgba(245,240,232,0.82); margin-bottom:1rem; }
+    .rank-body p:last-child{ margin-bottom:0; }
+    .rank-body p strong{ color:var(--paper); }
+
+    .rank-photo{ margin:1.1rem 0 1.25rem; }
+    .rank-photo img{ width:100%; display:block; border:1px solid var(--border); background:var(--ink-mid); aspect-ratio:16/10; object-fit:cover; }
+    .rank-photo-caption{ font-family:"JetBrains Mono",monospace; font-size:0.62rem; line-height:1.6; color:var(--muted); margin-top:0.6rem; letter-spacing:0.01em; }
+    .rank-photo-caption .src-tag{ display:inline-block; margin-top:0.35rem; font-size:0.56rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-light); border:1px solid rgba(201,168,76,0.3); padding:0.15rem 0.5rem; }
+
+    .rank-photo-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1.1rem 0 1.25rem; }
+    .rank-photo-grid img{ width:100%; display:block; border:1px solid var(--border); background:var(--ink-mid); aspect-ratio:4/3; object-fit:cover; }
+    .rank-photo-grid .rank-photo-caption{ margin-top:0.5rem; }
+    @media (max-width:560px){ .rank-photo-grid{ grid-template-columns:1fr; } }
+
+    .doc-facsimile{ border:1px solid var(--border); background:var(--ink-mid); padding:1.5rem 1.75rem; margin:1.1rem 0 1.25rem; }
+    .doc-facsimile-head{ display:flex; justify-content:space-between; align-items:center; gap:1rem; font-family:"JetBrains Mono",monospace; font-size:0.54rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:1.1rem; padding-bottom:0.85rem; border-bottom:1px dashed var(--border); }
+    .doc-facsimile-head .stamp{ color:#e0776a; border:1px solid rgba(192,57,43,0.5); padding:0.2rem 0.55rem; white-space:nowrap; }
+    .doc-lines{ display:flex; flex-direction:column; gap:0.55rem; }
+    .doc-line{ height:7px; border-radius:1px; background:rgba(245,240,232,0.14); }
+    .doc-line.redacted{ background:repeating-linear-gradient(45deg, rgba(192,57,43,0.4), rgba(192,57,43,0.4) 4px, rgba(192,57,43,0.18) 4px, rgba(192,57,43,0.18) 8px); }
+    .doc-facsimile-note{ margin-top:1rem; font-size:0.72rem; color:var(--muted); font-style:italic; }
+
+    .audio-wave{ border:1px solid var(--border); background:var(--ink-mid); padding:1.5rem 1.75rem; margin:1.1rem 0 1.25rem; }
+    .audio-wave-head{ display:flex; justify-content:space-between; align-items:center; gap:1rem; font-family:"JetBrains Mono",monospace; font-size:0.54rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); margin-bottom:1.1rem; padding-bottom:0.85rem; border-bottom:1px dashed var(--border); }
+    .audio-wave-head .stamp{ color:var(--ice); border:1px solid rgba(143,211,216,0.4); padding:0.2rem 0.55rem; white-space:nowrap; }
+    .wave-bars{ display:flex; align-items:flex-end; gap:3px; height:56px; }
+    .wave-bars span{ flex:1; background:var(--ice); opacity:0.55; border-radius:1px; }
+    .audio-wave-note{ margin-top:1rem; font-size:0.72rem; color:var(--muted); font-style:italic; }
+
+    .img-placeholder{
+      border:1px dashed rgba(245,240,232,0.28); background:var(--ink-mid);
+      aspect-ratio:16/10; display:flex; flex-direction:column; align-items:center; justify-content:center;
+      text-align:center; gap:0.65rem; padding:1.5rem; margin:1.1rem 0 1.25rem;
+    }
+    .img-placeholder .ph-icon{ font-size:1.7rem; opacity:0.4; }
+    .img-placeholder .ph-label{ font-family:"JetBrains Mono",monospace; font-size:0.62rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .img-placeholder .ph-hint{ font-family:"JetBrains Mono",monospace; font-size:0.58rem; color:rgba(245,240,232,0.42); max-width:44ch; line-height:1.65; }
+
+    .opinion-box{ border:1px solid var(--border); border-left:2px solid var(--violet); background:rgba(154,140,240,0.06); padding:1.5rem 1.75rem; margin:1.25rem 0; }
+    .opinion-box .op-label{ font-family:"JetBrains Mono",monospace; font-size:0.54rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--violet); margin-bottom:0.85rem; }
+    .opinion-box p{ font-size:0.96rem; line-height:1.75; color:rgba(245,240,232,0.85); margin:0 0 0.85rem; }
+    .opinion-box p:last-child{ margin-bottom:0; }
+    .opinion-box footer{ margin-top:0.9rem; font-family:"JetBrains Mono",monospace; font-size:0.55rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); }
+
+    .quote-doc{
+      border-left:2px solid var(--ice); background:rgba(143,211,216,0.05);
+      padding:1.1rem 1.5rem; margin:1rem 0 1.25rem;
+    }
+    .quote-doc p{ font-style:italic; font-size:0.98rem; color:rgba(245,240,232,0.85); line-height:1.65; margin:0; }
+    .quote-doc footer{ margin-top:0.6rem; font-family:"JetBrains Mono",monospace; font-size:0.55rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); }
+
+    .quote-official{
+      max-width:720px; margin:3rem auto; padding:0 2rem;
+    }
+    .quote-official-inner{ border:1px solid var(--border); border-left:2px solid var(--gold); padding:1.75rem 2rem; background:var(--ink-mid); }
+    .quote-official-label{ font-family:"JetBrains Mono",monospace; font-size:0.56rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-light); margin-bottom:0.9rem; }
+    .quote-official p{ font-size:1rem; color:rgba(245,240,232,0.85); line-height:1.75; margin:0 0 0.9rem; }
+    .quote-official footer{ font-family:"JetBrains Mono",monospace; font-size:0.58rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); }
+
+    /* ══════════════════════════════════════════════════════════════════
+       VEREDICTO + CIFRAS
+       ══════════════════════════════════════════════════════════════════ */
+    .verdict-grid{
+      max-width:820px; margin:1rem auto 3rem; padding:0 2rem;
+      display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;
+    }
+    .verdict-col{ border:1px solid var(--border); padding:1.6rem 1.85rem; }
+    .verdict-col.change{ border-top:3px solid var(--ice); }
+    .verdict-col.same{ border-top:3px solid var(--red); }
+    .verdict-col h4{ font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:0.98rem; color:var(--paper); margin:0 0 1.1rem; }
+    .verdict-col ul{ list-style:none; margin:0; padding:0; }
+    .verdict-col li{
+      font-size:0.92rem; color:rgba(245,240,232,0.78); line-height:1.6;
+      padding:0.6rem 0 0.6rem 1.15rem; border-bottom:1px solid rgba(201,168,76,0.08); position:relative;
+    }
+    .verdict-col li:last-child{ border-bottom:none; }
+    .verdict-col li::before{ content:"—"; position:absolute; left:0; color:var(--muted); }
+    @media (max-width:680px){ .verdict-grid{ grid-template-columns:1fr; } }
+
+    .facts-band{ max-width:820px; margin:0 auto 3rem; padding:0 2rem; }
+    .facts-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--border); border:1px solid var(--border); }
+    .fact-card{ background:var(--ink-mid); padding:1.5rem 1rem; text-align:center; }
+    .fact-val{ display:block; font-family:"Audiowide",sans-serif; font-size:1.55rem; color:var(--gold-light); }
+    .fact-label{ display:block; margin-top:0.4rem; font-family:"JetBrains Mono",monospace; font-size:0.52rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); }
+    .facts-note{ font-family:"JetBrains Mono",monospace; font-size:0.6rem; letter-spacing:0.02em; color:var(--muted); line-height:1.7; margin-top:1rem; opacity:0.85; }
+
+    /* ══════════════════════════════════════════════════════════════════
+       CIERRE, FUENTES, RELACIONADOS
+       ══════════════════════════════════════════════════════════════════ */
+    .closing-note{ max-width:720px; margin:0 auto 3.5rem; padding:0 2rem; }
+    .closing-note p{ font-size:1.04rem; color:rgba(245,240,232,0.8); line-height:1.85; }
+
+    .sources-mini{ max-width:720px; margin:0 auto; padding:0 2rem; }
+    .sources-mini ol{ margin:0; padding-left:1.35rem; counter-reset:none; }
+    .sources-mini li{ font-size:0.9rem; color:rgba(245,240,232,0.72); line-height:1.75; margin-bottom:0.85rem; }
+    .sources-mini li:last-child{ margin-bottom:0; }
+    .sources-mini strong{ color:var(--paper); font-family:"Space Grotesk",sans-serif; }
+
+    .see-also{ max-width:820px; margin:4.5rem auto 0; padding:0 2rem; }
+    .see-also-label{ font-family:"JetBrains Mono",monospace; font-size:0.58rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted); margin-bottom:1.5rem; padding-bottom:1rem; border-bottom:1px solid var(--border); }
+    .see-also-grid{ display:grid; gap:1rem; }
+    .see-also-card{ display:block; border:1px solid var(--border); padding:1.25rem 1.5rem; text-decoration:none; transition:border-color 0.2s; }
+    .see-also-card:hover{ border-color:var(--gold); }
+    .see-also-cat{ font-family:"JetBrains Mono",monospace; font-size:0.52rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--violet); margin-bottom:0.6rem; }
+    .see-also-title{ font-family:"Space Grotesk",sans-serif; font-size:0.95rem; font-weight:600; color:var(--paper); line-height:1.4; }
+
+    @media (max-width:600px){
+      .article{ padding:0 1.25rem 4rem; }
+      .kicker-line, .lead-section, .context-strip, .rank-head, .rank-list, .quote-official, .verdict-grid, .facts-band, .closing-note, .sources-mini, .see-also{ padding-left:0; padding-right:0; }
+    }
+  
+    .rank-item.pz{display:block;padding:3rem 0}
+    .pz-head{display:flex;gap:1rem;align-items:baseline}.pz-head .rank-num{color:var(--gold-light)}
+    .pz-head h3{font-family:"Space Grotesk",sans-serif;font-size:1.45rem;margin:0;line-height:1.3}
+    .pz-ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--border);border:1px solid var(--gold);margin:1.25rem 0}
+    .pz-ficha div{background:var(--ink-soft);padding:.9rem 1rem}
+    .pz-ficha dt{font:.62rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ice);margin-bottom:.35rem}
+    .pz-ficha dd{margin:0;font:600 .95rem/1.4 "Space Grotesk",sans-serif}
+    .pz-ficha .pz-fecha dd{color:var(--gold-light);font-size:1.15rem}
+    .pz-ficha .pz-code{font-family:"JetBrains Mono",monospace;font-size:.82rem}
+    .pz-img{margin:0 0 1.5rem}.pz-img img{width:100%;display:block;border:1px solid var(--border)}
+    .pz-img .img-placeholder{display:none;margin:0}.pz-img.vacio img,.pz-img.vacio figcaption{display:none}.pz-img.vacio .img-placeholder{display:flex}
+    .pz h4{font:.7rem "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .8rem}
+    .pz p{line-height:1.8;margin:0 0 .85rem}.pz p:last-child{margin:0}
+    .pz-antes{border-left:2px dashed var(--muted);padding:.2rem 0 .2rem 1.25rem;margin-bottom:1.5rem;font-size:.93rem;color:rgba(245,240,232,.65)}
+    .pz-antes h4{color:#a5a5b4}
+    .pz-archivo{background:var(--ink-mid);border-top:3px solid var(--gold);padding:1.5rem;font-size:1.04rem;color:var(--paper);margin-bottom:1.5rem}
+    .pz-archivo h4{color:var(--gold-light)}
+    .pz-com{border-left:3px solid var(--violet);background:rgba(154,140,240,.09);padding:1.3rem 1.5rem;font-style:italic;font-size:1.03rem}
+    .pz-com h4{color:var(--violet);font-style:normal}
+  
+    /* ══ ROMAN: componentes propios ══ */
+    .rm-tabla-wrap{max-width:820px;margin:1rem auto 2.5rem;padding:0 2rem;overflow-x:auto}
+    .rm-tabla{width:100%;border-collapse:collapse;font-size:.9rem;line-height:1.55}
+    .rm-tabla th{font-family:"JetBrains Mono",monospace;font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ice);text-align:left;padding:.8rem .9rem;border:1px solid var(--border);background:var(--ink-soft)}
+    .rm-tabla td{padding:.8rem .9rem;border:1px solid var(--border);color:rgba(245,240,232,.8);vertical-align:top;background:var(--ink-mid)}
+    .rm-tabla td strong{color:var(--paper)}
+    .rm-linea{max-width:720px;margin:1rem auto 2.5rem;padding:0 2rem}
+    .rm-hito{display:grid;grid-template-columns:104px 1fr;gap:1.25rem;padding:1.1rem 0;border-bottom:1px solid var(--border)}
+    .rm-hito:last-child{border-bottom:none}
+    .rm-fecha{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.06em;color:var(--gold-light);padding-top:.25rem}
+    .rm-hito h4{font-family:"Space Grotesk",sans-serif;font-size:1rem;margin:0 0 .4rem;color:var(--paper)}
+    .rm-hito p{margin:0;font-size:.94rem;line-height:1.7;color:rgba(245,240,232,.78)}
+    .rm-encuestas{max-width:820px;margin:1rem auto 2.5rem;padding:0 2rem;display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+    .rm-encuesta{border:1px solid var(--border);background:var(--ink-mid);padding:1.5rem 1.6rem}
+    .rm-encuesta svg{width:26px;height:26px;stroke:var(--ice);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:.9rem}
+    .rm-encuesta .tag{font-family:"JetBrains Mono",monospace;font-size:.54rem;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);display:block;margin-bottom:.55rem}
+    .rm-encuesta h4{font-family:"Space Grotesk",sans-serif;font-size:1.02rem;margin:0 0 .6rem;color:var(--paper)}
+    .rm-encuesta p{margin:0;font-size:.92rem;line-height:1.68;color:rgba(245,240,232,.76)}
+    @media(max-width:680px){.rm-encuestas{grid-template-columns:1fr}.rm-hito{grid-template-columns:1fr;gap:.35rem}}
+    .rm-figura{max-width:820px;margin:1rem auto 2.5rem;padding:0 2rem}
+    .rm-figura img{width:100%;display:block;border:1px solid var(--border);background:var(--ink-mid)}
+    .rm-figura figcaption{font-family:"JetBrains Mono",monospace;font-size:.62rem;line-height:1.65;color:var(--muted);margin-top:.65rem}
+    .rm-figura figcaption .src-tag{display:inline-block;margin-top:.35rem;font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-light);border:1px solid rgba(201,168,76,.3);padding:.15rem .5rem}
+    /* galería deep-zoom, mismo lenguaje visual */
+    .roman-galeria{max-width:820px;margin:1rem auto 2.5rem;padding:0 2rem}
+    .rg-marco{position:relative;border:1px solid var(--border);background:#000}
+    #rg-visor{width:100%;height:70vh;min-height:340px;background:#000}
+    .rg-controles{position:absolute;top:.75rem;right:.75rem;z-index:5;display:flex;gap:.45rem}
+    .rg-controles button{width:38px;height:38px;display:grid;place-items:center;background:rgba(8,9,10,.72);border:1px solid rgba(201,168,76,.45);color:var(--gold-light);cursor:pointer;padding:0}
+    .rg-controles button:hover{border-color:var(--gold);color:var(--paper)}
+    .rg-controles svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    #rg-pie{font-family:"JetBrains Mono",monospace;font-size:.62rem;line-height:1.65;color:var(--muted);margin-top:.65rem}
+    #rg-pie a{color:var(--gold-light)}
+    .rg-grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:12px}
+    .rg-grilla button{padding:0;border:2px solid transparent;background:var(--ink-mid);color:var(--paper);cursor:pointer;font:inherit;text-align:left}
+    .rg-grilla button[aria-pressed="true"]{border-color:var(--gold)}
+    .rg-grilla img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+    .rg-grilla span{display:block;padding:7px 8px;font-family:"JetBrains Mono",monospace;font-size:.6rem;letter-spacing:.05em;text-transform:uppercase}
+    @media(max-width:600px){.rm-tabla-wrap,.rm-linea,.rm-encuestas,.rm-figura,.roman-galeria{padding-left:0;padding-right:0}}
+
+    html{scroll-behavior:smooth}
+    .kicker-line{scroll-margin-top:96px}
+    .kicker-line.destacada{color:var(--gold-light);font-size:.72rem}
+    .kicker-line.destacada::after{background:rgba(201,168,76,.55)}
+    .rm-indice{max-width:820px;margin:3rem auto 0;padding:0 2rem}
+    .rm-indice-caja{border:1px solid var(--border);background:var(--ink-mid);padding:1.6rem 1.75rem}
+    .rm-indice-label{font-family:"JetBrains Mono",monospace;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 1.1rem;padding-bottom:.9rem;border-bottom:1px solid var(--border)}
+    .rm-indice-grid{display:grid;grid-template-columns:1fr 1fr;gap:.35rem 2rem}
+    .rm-indice a{display:flex;align-items:baseline;gap:.8rem;padding:.55rem .6rem;text-decoration:none;border:1px solid transparent}
+    .rm-indice a:hover{border-color:var(--border);background:var(--ink-soft)}
+    .rm-indice .n{font-family:"JetBrains Mono",monospace;font-size:.62rem;color:var(--ice);flex:none}
+    .rm-indice .txt{font-family:"Space Grotesk",sans-serif;font-size:.94rem;font-weight:600;color:var(--paper);line-height:1.35}
+    .rm-indice a.destacado{border-color:rgba(201,168,76,.55);background:rgba(201,168,76,.07)}
+    .rm-indice a.destacado .n{color:var(--gold-light)}
+    .rm-indice .badge{margin-left:auto;flex:none;font-family:"JetBrains Mono",monospace;font-size:.52rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--gold-light);padding:.22rem .5rem}
+    .rm-indice svg{width:15px;height:15px;flex:none;align-self:center;stroke:var(--gold-light);fill:none;stroke-width:1.8;stroke-linecap:round}
+    @media(max-width:680px){.rm-indice-grid{grid-template-columns:1fr}}
+    .rm-zoom-datos{max-width:820px;margin:1rem auto 0;padding:0 2rem}
+    .rm-zoom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(201,168,76,.4);border:1px solid var(--gold)}
+    .rm-zoom-grid div{background:var(--ink-soft);padding:1.15rem 1rem;text-align:center}
+    .rm-zoom-grid .v{display:block;font-family:"Audiowide",sans-serif;font-size:1.35rem;color:var(--gold-light)}
+    .rm-zoom-grid .l{display:block;margin-top:.35rem;font-family:"JetBrains Mono",monospace;font-size:.52rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+    .roman-galeria .rg-marco{border:2px solid var(--gold);box-shadow:0 0 0 1px rgba(201,168,76,.25),0 22px 55px rgba(0,0,0,.5)}
+    @media(max-width:600px){.rm-indice,.rm-zoom-datos{padding-left:0;padding-right:0}.rm-zoom-grid{grid-template-columns:1fr}}
+
+    .rm-header{max-width:720px;margin:4.5rem auto 1.6rem;padding:0 2rem;scroll-margin-top:96px}
+    .rm-header-kicker{font-family:"JetBrains Mono",monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ice);margin:0 0 .8rem;display:flex;align-items:center;gap:.75rem}
+    .rm-header-kicker::after{content:"";flex:1;height:1px;background:var(--border)}
+    .rm-header h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.9rem,4.6vw,2.7rem);font-weight:700;line-height:1.08;letter-spacing:-.01em;color:var(--paper);margin:0}
+    .rm-header-deck{font-family:"Source Serif 4",serif;font-style:italic;font-size:1.08rem;line-height:1.6;color:var(--muted);margin:.85rem 0 0}
+    .rm-header.destacada .rm-header-kicker{color:var(--gold-light)}
+    .rm-header.destacada .rm-header-kicker::after{background:rgba(201,168,76,.55)}
+    .rm-header.destacada h2{color:var(--gold-light)}
+    .rm-sub{font-family:"Space Grotesk",sans-serif;font-size:1.28rem;font-weight:700;line-height:1.25;color:var(--paper);margin:2.4rem 0 .85rem;display:flex;align-items:center;gap:.75rem}
+    .rm-sub::before{content:"";flex:none;width:22px;height:2px;background:var(--gold)}
+    .lead-section .rm-sub:first-child{margin-top:.4rem}
+  </style>
+</head>
+<body>
+<!-- ══════════ NAV ══════════ -->
+<nav class="site-nav">
+  <div class="site-nav-inner">
+    <a href="../" class="site-nav-logo">Mundo Maravilloso</a>
+    <div class="site-nav-sep"></div>
+    <div class="site-nav-articles">
+      <a href="../articulos.html" class="site-nav-link">Artículos</a>
+      <a href="../seguimientos/3i-atlas.html" class="site-nav-link">3I/ATLAS</a>
+      <a href="../seguimientos/uap.html" class="site-nav-link">UAP WATCH</a>
+      <a href="../seguimientos/pursue-releases.html" class="site-nav-link">PURSUE</a>
+      <a href="../seguimientos/voyager-1.html" class="site-nav-link">VOYAGER 1</a>
+      <a href="../seguimientos/hitos-medicos.html" class="site-nav-link">HITOS MÉDICOS</a>
+      <a href="../glosario.html" class="site-nav-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
+    </div>
+    <button class="site-nav-hamburger" id="navHamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDrawer">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <line x1="2" y1="5" x2="18" y2="5"/><line x1="2" y1="10" x2="18" y2="10"/><line x1="2" y1="15" x2="18" y2="15"/>
+      </svg>
+    </button>
+  </div>
+  <div class="site-nav-drawer" id="navDrawer">
+    <a href="../articulos.html" class="drawer-link">Artículos</a>
+    <a href="../seguimientos/3i-atlas.html" class="drawer-link">3I/ATLAS</a>
+    <a href="../seguimientos/uap.html" class="drawer-link">UAP WATCH</a>
+    <a href="../seguimientos/pursue-releases.html" class="drawer-link">PURSUE</a>
+    <a href="../seguimientos/voyager-1.html" class="drawer-link">VOYAGER 1</a>
+    <a href="../seguimientos/hitos-medicos.html" class="drawer-link">HITOS MÉDICOS</a>
+    <a href="../glosario.html" class="drawer-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
+  </div>
+</nav>
+
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero-brief">
+  <div class="hero-brief-bg" role="img" aria-label="Ilustración del telescopio espacial Nancy Grace Roman"></div>
+  <div class="hero-brief-stamp">En L2 · Desde el 8 dic 2026</div>
+  <div class="hero-brief-inner">
+    <div class="hero-brief-eyebrow">Mundo Maravilloso · Ciencia · Astronomía</div>
+    <h1 class="hero-brief-title">ROMAN: <span class="accent">EL TELESCOPIO QUE HEREDÓ UN ESPEJO ESPÍA</span></h1>
+    <p class="hero-brief-subtitle">Mismo tamaño de espejo que el Hubble, pero con un campo cien veces mayor. Ya mandó sus primeras imágenes, ya llegó a L2 y el 1 de enero empieza a trabajar en serio: energía oscura, materia oscura y del orden de cien mil exoplanetas.</p>
+    <div class="hero-brief-meta"><span>La Redacción</span><span class="dot"></span><span>23 diciembre 2026</span><span class="dot"></span><span>~12 min de lectura</span><span class="tag">Telescopios</span></div>
+  </div>
+</section>
+<div class="hero-ticker">
+<div class="ticker-item"><span class="ticker-val">2,4 m</span><span class="ticker-label">Espejo primario</span></div>
+<div class="ticker-item"><span class="ticker-val">100×</span><span class="ticker-label">Campo del Hubble (IR)</span></div>
+<div class="ticker-item"><span class="ticker-val">30 ago</span><span class="ticker-label">Lanzamiento 2026</span></div>
+<div class="ticker-item"><span class="ticker-val">1,5 M km</span><span class="ticker-label">Distancia a L2</span></div>
+<div class="ticker-item"><span class="ticker-val">20 PB</span><span class="ticker-label">Datos en 5 años</span></div>
+<div class="ticker-item"><span class="ticker-val">22 años</span><span class="ticker-label">Combustible potencial</span></div>
+</div>
+
+<main>
+<nav class="rm-indice" aria-label="Índice del artículo">
+  <div class="rm-indice-caja">
+    <p class="rm-indice-label">// Índice</p>
+    <div class="rm-indice-grid">
+      <a href="#origen"><span class="n">01</span><span class="txt">El proyecto original: un espejo espía</span></a>
+      <a href="#meta"><span class="n">02</span><span class="txt">La meta: cuatro encuestas y una prueba</span></a>
+      <a href="#orbita"><span class="n">03</span><span class="txt">Dónde está: el punto L2</span></a>
+      <a href="#balance"><span class="n">04</span><span class="txt">Esperado, alcanzado, por venir</span></a>
+      <a href="#galeria" class="destacado"><span class="n">05</span><span class="txt">Zoom profundo: entra en las fotos</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg><span class="badge">Pruébala</span></a>
+      <a href="#titular"><span class="n">06</span><span class="txt">Lo que no sale en el titular</span></a>
+      <a href="#vecinos"><span class="n">07</span><span class="txt">Predecesores, vecinos y sucesor</span></a>
+      <a href="#fuentes"><span class="n">—</span><span class="txt">Fuentes</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="rm-header" id="inicio">
+  <p class="rm-header-kicker">// El punto de partida</p>
+  <h2>Ya está ahí arriba</h2>
+  <p class="rm-header-deck">Primeras imágenes el 7 de diciembre, llegada a L2 el 8. La ciencia empieza el 1 de enero.</p>
+</header>
+<div class="lead-section">
+<h3 class="rm-sub">Siete imágenes y una maniobra de seis segundos</h3>
+<p>El 7 de diciembre la NASA soltó las primeras siete imágenes de Roman. Todavía no es ciencia, es la prueba de que todo funciona. Y funciona de una manera que cuesta dimensionar: la imagen mayor, un mosaico del centro de la Vía Láctea, pasa de diez mil millones de píxeles y mete unos 300 millones de estrellas en 28 campos pegados. Al día siguiente el telescopio hizo una maniobra de seis segundos, cambió su velocidad en 13 centímetros por segundo y entró en su órbita alrededor de L2, a 1,5 millones de kilómetros.</p>
+<h3 class="rm-sub">La ciencia empieza en enero</h3>
+<p>Las fotos se tomaron en el camino, mientras lo calibraban. La ciencia en serio arranca el 1 de enero de 2027. Por eso conviene separar lo que Roman promete, lo que ya hizo y lo que por ahora es solo una proyección. En el artículo va en ese orden. Y si viniste por las fotos, <a href="#galeria" style="color:var(--gold-light)">están más abajo con zoom a resolución completa</a>.</p>
+</div>
+
+<div class="context-strip">
+<div class="context-card"><span class="tag">// La idea en una frase</span><h4>Hubble miraba hondo y angosto; Roman mira hondo y ancho</h4><p>El espejo mide lo mismo, 2,4 metros. Lo distinto es la cámara: en cada exposición abarca un pedazo de cielo al menos cien veces mayor que el campo infrarrojo del Hubble, más grande que la Luna llena. No ve más fino. Ve mucho más, mucho más rápido.</p></div>
+<div class="context-card"><span class="tag">// El nombre</span><h4>Nancy Grace Roman (1925–2018)</h4><p>Entró a la NASA en 1959 y en 1961 ya era su primera jefa de Astronomía, además de la primera mujer en un puesto ejecutivo de la agencia. Pasó años empujando la idea de un gran telescopio espacial. De ahí lo de «madre del Hubble». Antes de llevar su nombre, este telescopio se llamaba WFIRST.</p></div>
+</div>
+
+<header class="rm-header" id="origen">
+  <p class="rm-header-kicker">// 01 · Origen</p>
+  <h2>El proyecto original: un espejo espía</h2>
+  <p class="rm-header-deck">Nació como WFIRST, cambió de espejo en 2012 y de nombre en 2020.</p>
+</header>
+<div class="lead-section">
+<h3 class="rm-sub">Primero fue un pedido de la comunidad</h3>
+<p>Roman no salió de la nada. En 2010, la revisión que cada diez años ordena las prioridades de la astronomía en Estados Unidos pidió como misión principal un telescopio infrarrojo de campo ancho. Servía para dos cosas: medir la energía oscura y contar los planetas fríos que los métodos de entonces casi no detectaban. El diseño se llamaba WFIRST y al principio llevaba un espejo de 1,3 metros.</p>
+<h3 class="rm-sub">La oferta que lo cambió todo</h3>
+<p>Después apareció una oferta rara. La Oficina Nacional de Reconocimiento, la que opera los satélites espía, tenía guardados en Rochester dos conjuntos ópticos de 2,4 metros que nunca volaron. Eran restos de un programa cancelado después de años de sobrecostes. En 2012 se los ofreció a la NASA. Aceptar uno casi duplicaba el espejo previsto y dejaba sitio para sumar el coronógrafo. Eso sí, el resto hubo que hacerlo de nuevo: electrónica, instrumentos y nave. El espejo vino regalado. El telescopio, no.</p>
+<h3 class="rm-sub">Sobrevivió a los presupuestos</h3>
+<p>El proyecto arrancó formalmente en febrero de 2016, ya pensado para L2 y no para orbitar la Tierra. En 2020 la NASA aprobó construirlo y meses después le cambió el nombre por el de Nancy Grace Roman. En el camino, varios presupuestos federales intentaron cancelarlo y el Congreso lo salvó cada vez. Quedó ensamblado en noviembre de 2025 y despegó el 30 de agosto de 2026 en un Falcon Heavy desde Cabo Cañaveral, antes de lo previsto. Coste total estimado: unos 4.300 millones de dólares.</p>
+</div>
+
+<div class="rm-linea">
+<div class="rm-hito"><div class="rm-fecha">1959–1961</div><div><h4>Nancy Grace Roman entra a la NASA</h4><p>Seis meses después de creada la agencia. En 1961 se convierte en su primera jefa de Astronomía y empieza a construir el programa que desembocaría en el Hubble.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">2010</div><div><h4>La revisión decenal pide WFIRST</h4><p>Prioridad número uno entre las grandes misiones: energía oscura y censo de exoplanetas con un solo telescopio de campo ancho.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">2012</div><div><h4>El espejo espía cambia de manos</h4><p>La agencia de reconocimiento entrega a la NASA dos ópticas de 2,4 metros sin usar. Una será el corazón de Roman; la otra sigue sin misión financiada.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">2016</div><div><h4>Formulación y destino L2</h4><p>La NASA aprueba el proyecto y elige la órbita halo alrededor del punto L2 Sol–Tierra, la misma zona que ocupa el Webb.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">2020</div><div><h4>Aprobación y nuevo nombre</h4><p>Marzo: luz verde a la construcción. Mayo: WFIRST pasa a llamarse Nancy Grace Roman Space Telescope.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">2025</div><div><h4>Observatorio completo</h4><p>El 25 de noviembre, en el centro Goddard, Roman queda ensamblado como una sola nave por primera vez y entra en pruebas finales.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">30 ago 2026</div><div><h4>Lanzamiento</h4><p>Falcon Heavy, plataforma 39A, 7:26 hora de Florida. Comienza el viaje de unos cien días hacia L2.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">7–8 dic 2026</div><div><h4>Primeras imágenes y llegada</h4><p>Siete vistas de prueba el día 7; inserción en la órbita de L2 el día 8, con menos de un kilo de combustible.</p></div></div>
+<div class="rm-hito"><div class="rm-fecha">1 ene 2027</div><div><h4>Ciencia plena</h4><p>Fin de la puesta en marcha y arranque de las encuestas principales. La misión primaria dura cinco años.</p></div></div>
+</div>
+
+<div class="lead-section">
+<h3 class="rm-sub">Quién está detrás</h3>
+<p>La misión la lleva el centro Goddard. Julie McEnery es la científica senior del proyecto; Dominic Benford, el científico del programa en la sede de la NASA; Jason Rhodes lleva la parte científica en el Jet Propulsion Laboratory, donde se construyó el coronógrafo, y Tom Barclay está al frente de las operaciones científicas. El STScI opera la ciencia y guarda el archivo, Caltech/IPAC procesa datos y alertas, y en la industria pesan BAE Systems, L3Harris y Teledyne, con aportes de la agencia francesa CNES y del Instituto Max Planck. Las encuestas tampoco salieron de una oficina cerrada: según McEnery, fueron dos años de trabajo con más de mil científicos de unas 350 instituciones.</p>
+</div>
+
+<figure class="rm-figura">
+<img src="images/roman-telescopio.jpg" alt="Ilustración técnica del telescopio Roman" loading="lazy">
+<figcaption>El observatorio por partes: parasol con paneles solares arriba, barril óptico con el espejo de 2,4 m, la cámara de campo ancho (WFI) y el coronógrafo en la sección de instrumentos, y el módulo de la nave abajo. Ilustración propia basada en el diagrama oficial de la NASA; no es una foto.<br><span class="src-tag">// Infografía · Mundo Maravilloso</span></figcaption>
+</figure>
+
+<div class="facts-band"><div class="facts-grid">
+<div class="fact-card"><span class="fact-val">0,28°²</span><span class="fact-label">Campo por imagen</span></div>
+<div class="fact-card"><span class="fact-val">300 Mpx</span><span class="fact-label">Cámara WFI · 18 detectores</span></div>
+<div class="fact-card"><span class="fact-val">0,5–2,3 µm</span><span class="fact-label">Visible tardío a infrarrojo</span></div>
+<div class="fact-card"><span class="fact-val">8.056 kg</span><span class="fact-label">Masa al lanzamiento</span></div>
+<div class="fact-card"><span class="fact-val">1,4 TB</span><span class="fact-label">Datos bajados por día</span></div>
+<div class="fact-card"><span class="fact-val">5 + 5</span><span class="fact-label">Años de diseño</span></div>
+</div><p class="facts-note">La cámara no solo saca fotos. Con un prisma y una rejilla puede tomar espectros de miles de objetos al mismo tiempo, sin rendija. Para cosmología eso vale casi tanto como la imagen.</p></div>
+
+<header class="rm-header" id="meta">
+  <p class="rm-header-kicker">// 02 · La meta</p>
+  <h2>Cuatro encuestas y una prueba</h2>
+  <p class="rm-header-deck">Casi todo su tiempo ya está comprometido. Esto es lo que va a mirar.</p>
+</header>
+<div class="lead-section">
+<h3 class="rm-sub">No se alquila por horas</h3>
+<p>Con el Hubble, cada equipo pide horas y apunta a un blanco. Roman trabaja distinto: casi todo su tiempo de los primeros cinco años ya está comprometido en encuestas enormes, definidas por la comunidad y con los datos abiertos para cualquiera. Son tres encuestas centrales, una cuarta sobre la Vía Láctea y, aparte, la prueba del coronógrafo.</p>
+</div>
+
+<div class="rm-encuestas">
+<div class="rm-encuesta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M12 9.8c3-3.4 7.5-3.6 9.5-1.2M12 14.2c-3 3.4-7.5 3.6-9.5 1.2M14.2 12c3.4 3 3.6 7.5 1.2 9.5M9.8 12C6.4 9 6.2 4.5 8.6 2.5"/></svg><span class="tag">// Encuesta central</span><h4>Latitudes altas, área ancha</h4><p>Un mapa en tres dimensiones de miles de millones de galaxias en unos 5.100 grados cuadrados, cerca del 12 % del cielo. La forma deformada de esas galaxias delata dónde está la materia oscura; su distribución ayuda a medir cómo la energía oscura estira el universo.</p></div>
+<div class="rm-encuesta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="tag">// Encuesta central</span><h4>Latitudes altas, dominio temporal</h4><p>Volver a los mismos campos una y otra vez para atrapar supernovas de tipo Ia. Como su brillo real se conoce, sirven para medir distancias y seguir la expansión del universo en distintas épocas. En el camino también aparecerán miles de otros estallidos.</p></div>
+<div class="rm-encuesta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M3 15.5c5 2.6 13 2.6 18-1.5M3 15.5c-.8-1.6.5-3.4 3.4-4.7M21 14c.8 1.6-.5 3.4-3.4 4.7"/></svg><span class="tag">// Encuesta central</span><h4>Bulbo galáctico, dominio temporal</h4><p>Vigilar cientos de millones de estrellas del centro galáctico. Ahí se buscan dos cosas: el aumento de brillo que produce una microlente cuando un planeta se cruza por delante, y la pequeña caída de luz de un tránsito.</p></div>
+<div class="rm-encuesta"><svg viewBox="0 0 24 24"><path d="M3 18c6-1 12-5 18-12"/><path d="M3 21c7-1.5 13-6 18-13" opacity=".55"/><circle cx="7" cy="7" r="1.3"/><circle cx="17" cy="17" r="1.3"/></svg><span class="tag">// Astrofísica general</span><h4>Plano galáctico</h4><p>Unas 700 horas sobre 691 grados cuadrados del disco de la Vía Láctea. Sería más de diez veces más profundo que cualquier mapa infrarrojo anterior del plano galáctico, con un catálogo de unos 20.000 millones de fuentes.</p></div>
+</div>
+
+<figure class="rm-figura">
+<img src="images/roman-campo-vision.jpg" alt="Comparación esquemática de campos de visión sobre un campo de galaxias" loading="lazy">
+<figcaption>El rectángulo grande es, en esquema, una exposición de Roman; el cuadrado pequeño de la esquina, el campo infrarrojo típico del Hubble. Misma nitidez, cien veces más cielo por foto. Ilustración propia, no una imagen del telescopio.<br><span class="src-tag">// Infografía · Mundo Maravilloso</span></figcaption>
+</figure>
+
+<div class="lead-section">
+<h3 class="rm-sub">La pregunta de fondo: ¿la energía oscura cambia?</h3>
+<p>Hay una pregunta concreta detrás. Mediciones recientes desde tierra, como las de DESI, sugieren que la energía oscura podría estar cambiando con el tiempo. La señal todavía no alcanza para afirmarlo. Roman puede comprobarlo con tres métodos distintos sobre la misma época del universo: lentes gravitacionales, distribución de galaxias y supernovas. Si los tres apuntan a lo mismo, la cosa se pone seria. Si confirman una constante, también habremos aprendido algo: la pista de DESI quedaría cerrada.</p>
+<h3 class="rm-sub">Los cien mil planetas, desglosados</h3>
+<p>Con los exoplanetas pasa algo parecido: la cifra famosa es cien mil, pero conviene abrirla. Por microlente saldrían más de mil, entre ellos planetas fríos, lejanos y algunos sin estrella. Los cien mil vendrían por tránsitos, casi como subproducto de vigilar tantas estrellas a la vez. Hoy conocemos unos 6.200. El cambio no sería solo de cantidad. Roman debería encontrar muchos más planetas parecidos a los de nuestro sistema y menos gigantes calientes pegados a su estrella.</p>
+</div>
+
+<figure class="rm-figura">
+<img src="images/roman-coronografo.jpg" alt="Ilustración de un coronógrafo bloqueando la luz de una estrella" loading="lazy">
+<figcaption>El coronógrafo: máscaras y espejos deformables apagan la estrella para dejar ver lo que la orbita. La meta es detectar planetas hasta cien millones de veces más débiles que su estrella. Ilustración propia.<br><span class="src-tag">// Infografía · Mundo Maravilloso</span></figcaption>
+</figure>
+
+<div class="lead-section">
+<h3 class="rm-sub">El coronógrafo va por otro carril</h3>
+<p>El coronógrafo es otra historia. No es un instrumento científico más, sino una demostración tecnológica con unos seis meses de observación repartidos durante la misión. Tiene que probar en el espacio las máscaras y los espejos deformables que harán falta para fotografiar algún día un planeta como la Tierra. Si además consigue imágenes de gigantes gaseosos jóvenes, perfecto, pero la misión no depende de eso. La primera prueba ya la pasó: apagó la luz de Beta Carinae, una estrella a 113 años luz elegida porque no tiene planetas brillantes ni disco de polvo que ensucien el experimento.</p>
+</div>
+
+<header class="rm-header" id="orbita">
+  <p class="rm-header-kicker">// 03 · La órbita</p>
+  <h2>Dónde está: el punto L2</h2>
+  <p class="rm-header-deck">A 1,5 millones de kilómetros, acompañando a la Tierra alrededor del Sol.</p>
+</header>
+<figure class="rm-figura">
+<img src="images/roman-orbita-l2.jpg" alt="Ilustración del Sol, la Tierra y el telescopio en órbita halo alrededor de L2" loading="lazy">
+<figcaption>De izquierda a derecha: el Sol, la Tierra y el punto L2, con Roman describiendo una órbita halo a su alrededor. No está a escala; el punto L2 está a 1,5 millones de kilómetros de la Tierra, unas cuatro veces la distancia a la Luna. Ilustración propia basada en los diagramas oficiales.<br><span class="src-tag">// Infografía · Mundo Maravilloso</span></figcaption>
+</figure>
+<div class="lead-section">
+<h3 class="rm-sub">Por qué ahí y no en órbita terrestre</h3>
+<p>L2 es un punto donde la gravedad del Sol y la Tierra se combina de tal forma que una nave puede acompañar a nuestro planeta alrededor del Sol gastando muy poco combustible. Roman no se queda quieto ahí: describe una órbita halo amplia, parecida a la del Webb, con correcciones más o menos cada 28 días. La ventaja es práctica. El Sol, la Tierra y la Luna quedan siempre del mismo lado, un solo parasol protege la óptica y el calor de la Tierra no estorba al infrarrojo. La desventaja también: si algo se rompe, nadie va a ir a arreglarlo. Al Hubble lo repararon astronautas porque estaba a 540 kilómetros. Roman está a 1,5 millones.</p>
+</div>
+
+<header class="rm-header" id="balance">
+  <p class="rm-header-kicker">// 04 · Balance</p>
+  <h2>Esperado, alcanzado, por venir</h2>
+  <p class="rm-header-deck">Lo prometido contra lo que hay hoy, frente por frente.</p>
+</header>
+<div class="rm-tabla-wrap"><table class="rm-tabla">
+<tr><th>Frente</th><th>Lo esperado</th><th>Alcanzado al 23 dic 2026</th><th>Lo que falta</th></tr>
+<tr><td><strong>Lanzamiento y viaje</strong></td><td>Despegar hacia 2027 como fecha límite y cruzar hasta L2 en unos cien días</td><td>Despegó el 30 de agosto de 2026, por delante del calendario, y entró en órbita el 8 de diciembre</td><td>Nada: frente cerrado</td></tr>
+<tr><td><strong>Primeras imágenes</strong></td><td>Demostrar campo ancho con nitidez tipo Hubble</td><td>Siete vistas publicadas el 7 de diciembre; la mayor supera los 10.000 millones de píxeles</td><td>Que la calibración final afine aún más la imagen desde enero</td></tr>
+<tr><td><strong>Coronógrafo</strong></td><td>Apagar estrellas con contraste de hasta 100 millones a 1</td><td>Prueba superada con Beta Carinae durante la puesta en marcha</td><td>Apuntar a sistemas con planetas y discos conocidos</td></tr>
+<tr><td><strong>Energía y materia oscura</strong></td><td>Decidir si la energía oscura es constante, con tres métodos</td><td>Todavía nada: las encuestas no han empezado</td><td>Cinco años de encuestas; primeros resultados cosmológicos, a mitad de misión</td></tr>
+<tr><td><strong>Exoplanetas</strong></td><td>Más de mil por microlente y del orden de cien mil por tránsito</td><td>Ningún planeta aún; el mosaico del centro galáctico es el anticipo del campo de caza</td><td>La encuesta del bulbo, en temporadas repetidas</td></tr>
+<tr><td><strong>Vida útil</strong></td><td>Cinco años de misión primaria y cinco de extensión, según combustible</td><td>Queda combustible para al menos 22 años de operaciones potenciales</td><td>Que haya presupuesto y que la nave envejezca bien; el combustible no garantiza ninguna de las dos</td></tr>
+<tr><td><strong>Datos abiertos</strong></td><td>Publicar todo casi al momento, sin periodo de exclusividad</td><td>Las primeras imágenes ya son públicas con zoom profundo</td><td>Sostener 1,4 TB diarios y un archivo de 20 petabytes usable por cualquiera</td></tr>
+</table></div>
+<div class="lead-section">
+<h3 class="rm-sub">El combustible pone el techo</h3>
+<p>Hasta aquí, Roman ya resolvió la parte donde las misiones suelen morir: la ingeniería. La ciencia todavía no empieza. Y lo del combustible hay que leerlo con cuidado. La nave salió más ligera de lo calculado, la primera corrección de trayectoria gastó menos del diez por ciento de lo previsto y los tanques iban llenos. Por eso queda propelente para más de veinte años. Pero una misión también necesita presupuesto cada año, detectores sanos y ruedas de reacción que aguanten. El combustible pone el techo, no garantiza llegar.</p>
+</div>
+
+<header class="rm-header destacada" id="galeria">
+  <p class="rm-header-kicker">// 05 · Galería</p>
+  <h2>Zoom profundo: entra en las fotos</h2>
+  <p class="rm-header-deck">Cuatro imágenes a resolución completa. Acerca, y sigue acercando.</p>
+</header>
+<div class="lead-section">
+<h3 class="rm-sub">Recórrelas como un mapa</h3>
+<p>Aquí sí vale la pena detenerse. Cuatro de las primeras imágenes están publicadas a resolución completa y se pueden recorrer como un mapa, tesela a tesela. La del centro galáctico tiene 97.501 por 107.819 píxeles. Empieza viendo todo el campo y luego acerca sin miedo: las estrellas siguen apareciendo. Arrastra para moverte y usa los botones de la esquina para ampliar, reducir, volver al encuadre o pasar a pantalla completa.</p>
+</div>
+
+
+<div class="rm-zoom-datos"><div class="rm-zoom-grid">
+<div><span class="v">4</span><span class="l">Imágenes explorables</span></div>
+<div><span class="v">10,5 mil M</span><span class="l">Píxeles en la mayor</span></div>
+<div><span class="v">100 %</span><span class="l">Resolución completa</span></div>
+</div></div>
+
+<figure class="roman-galeria">
+  <div class="rg-marco">
+    <div id="rg-visor" aria-label="Visor de imágenes de Roman con zoom profundo"></div>
+    <div class="rg-controles">
+      <button type="button" id="rg-mas" aria-label="Acercar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></button>
+      <button type="button" id="rg-menos" aria-label="Alejar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6"/></svg></button>
+      <button type="button" id="rg-casa" aria-label="Volver al encuadre completo"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5"/></svg></button>
+      <button type="button" id="rg-pantalla" aria-label="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    </div>
+  </div>
+  <figcaption id="rg-pie">// Foto: NASA, STScI, Caltech/IPAC</figcaption>
+  <div class="rg-grilla" id="rg-grilla"></div>
+</figure>
+
+<div class="lead-section">
+<h3 class="rm-sub">Las tres que faltan</h3>
+<p>Faltan tres vistas del 7 de diciembre, y no es un olvido: no se publicaron con teselas de zoom. Son el complejo de Carina, con más de mil millones de píxeles; el núcleo de la Gran Nube de Magallanes, que sirvió para calibrar en un campo lleno de estrellas variables, y el vídeo del coronógrafo apagando Beta Carinae. La galería lee un archivo de datos actualizable, así que cuando la NASA publique más imágenes en este formato, se pueden sumar sin rehacer el artículo.</p>
+</div>
+
+<header class="rm-header" id="titular">
+  <p class="rm-header-kicker">// 06 · Detalles</p>
+  <h2>Lo que no sale en el titular</h2>
+  <p class="rm-header-deck">El espejo guardado, la recarga imposible y otras cosas que no caben en un comunicado.</p>
+</header>
+<div class="rank-list">
+<div class="rank-item"><div class="rank-num">1</div><div class="rank-body"><span class="rank-chip">// El hermano guardado</span><h3>Hubo dos espejos espía; uno sigue en un almacén</h3><p>La donación traía dos ópticas completas y piezas de una tercera. Roman usa una. La otra sigue sin misión y sin financiación, con una condición clara: no puede usarse para observar la Tierra. Cada tanto alguien propone convertirla en orbitador de Marte o en telescopio solar. Nadie ha puesto el dinero. En la práctica, hay un Hubble de repuesto guardado esperando presupuesto.</p></div></div>
+<div class="rank-item"><div class="rank-num">2</div><div class="rank-body"><span class="rank-chip">// Preparado para un futuro que no existe</span><h3>Se puede recargar, pero nadie puede ir a recargarlo</h3><p>Roman lleva una interfaz para reabastecerlo en el espacio. El problema es que hoy la NASA no tiene cómo atender un observatorio en L2. La idea es a futuro: si dentro de quince o veinte años la nave sigue sana, quizá exista un vehículo robótico capaz de llegar, acoplarse y llenarle el tanque. Es una pieza pensada para una capacidad que todavía no existe.</p></div></div>
+<div class="rank-item"><div class="rank-num">3</div><div class="rank-body"><span class="rank-chip">// Ciencia sin dueño</span><h3>Los datos son públicos casi al instante</h3><p>En muchas misiones, el equipo que pidió una observación se la queda un tiempo antes de publicarla. Aquí no. Los datos salen en cuanto están procesados: unos 1,4 terabytes al día, 20 petabytes en cinco años, guardados en el archivo MAST del STScI. Cualquiera puede trabajar con el mismo cielo que los equipos oficiales y al mismo tiempo. El límite ya no es el acceso. Es tener suficiente cómputo.</p></div></div>
+<div class="rank-item"><div class="rank-num">4</div><div class="rank-body"><span class="rank-chip">// Botín colateral</span><h3>Planetas sin estrella y asteroides de pasada</h3><p>La microlente tiene una ventaja curiosa: al planeta no le hace falta tener estrella. Roman puede hacer el primer censo serio de planetas errantes y estimar cuántos hay por cada estrella. Además, cada imagen que cruce el plano de la eclíptica va a capturar cientos de asteroides y otros cuerpos menores, aunque nadie los haya pedido. Y su sistema de alertas avisará de supernovas y otros estallidos para que otros telescopios apunten rápido.</p></div></div>
+<div class="rank-item"><div class="rank-num">5</div><div class="rank-body"><span class="rank-chip">// Los límites</span><h3>No mira hacia el Sol ni fotografiará una Tierra</h3><p>El parasol manda. Roman solo puede apuntar entre 54 y 126 grados respecto al Sol, así que Mercurio, Venus, la Tierra y la Luna quedan fuera. Tampoco sigue objetos que se muevan rápido. Y aunque su coronógrafo busca contraste de cien millones a uno, una gemela de la Tierra pediría del orden de diez mil millones a uno. Roman prepara esa foto. Todavía no puede tomarla.</p></div></div>
+</div>
+
+<header class="rm-header" id="vecinos">
+  <p class="rm-header-kicker">// 07 · Contexto</p>
+  <h2>Predecesores, vecinos y sucesor</h2>
+  <p class="rm-header-deck">Hubble, Webb, Euclid y Rubin no sobran. Cada uno hace otra cosa.</p>
+</header>
+<div class="lead-section">
+<h3 class="rm-sub">Cada telescopio, lo suyo</h3>
+<p>Roman no viene a sustituir a nadie. El Hubble tiene el mismo tamaño de espejo y sigue siendo mejor para detalle en visible y ultravioleta, pero su campo es pequeño. El Webb ve más hondo y trabaja más frío, también con un campo pequeño. Kepler y TESS enseñaron a encontrar planetas por tránsitos; sondeos terrestres como OGLE hicieron lo mismo con la microlente. Roman junta esas lecciones y, de paso, les va a encontrar trabajo a los demás: cada objeto raro que aparezca en sus barridos será candidato para que el Webb lo examine de cerca.</p>
+<h3 class="rm-sub">Euclid y Rubin, los compañeros de censo</h3>
+<p>Sus compañeros de encuesta son Euclid y Rubin. Euclid, de la Agencia Espacial Europea, mapea un tercio del cielo desde 2023, con menos detalle. Roman cubre cerca del 12 %, pero llega más hondo y mide con más precisión. Donde ambos se solapan, Roman puede ayudar a corregir los datos de Euclid y extender esa corrección al resto del mapa. Rubin, desde Chile, fotografía el cielo austral en luz visible una y otra vez. Roman aporta el infrarrojo nítido que la atmósfera no deja ver desde tierra. Entre los tres van a levantar el censo del universo oscuro de esta década.</p>
+</div>
+
+<div class="rm-tabla-wrap"><table class="rm-tabla">
+<tr><th>Observatorio</th><th>Espejo</th><th>Campo por imagen</th><th>Dónde</th><th>Su trabajo</th></tr>
+<tr><td><strong>Hubble</strong> (1990)</td><td>2,4 m</td><td>~0,003°² en infrarrojo</td><td>Órbita baja, 540 km</td><td>Detalle en visible y ultravioleta</td></tr>
+<tr><td><strong>Webb</strong> (2021)</td><td>6,5 m</td><td>~0,003°²</td><td>L2</td><td>Lo más hondo y lo más frío</td></tr>
+<tr><td><strong>Euclid</strong> (2023)</td><td>1,2 m</td><td>~0,57°²</td><td>L2</td><td>Un tercio del cielo, energía oscura</td></tr>
+<tr><td><strong>Rubin</strong> (2025)</td><td>8,4 m</td><td>~9,6°²</td><td>Cerro Pachón, Chile</td><td>El cielo austral en visible, en vídeo</td></tr>
+<tr><td><strong>Roman</strong> (2026)</td><td>2,4 m</td><td>0,28°²</td><td>L2</td><td>Ancho y nítido en infrarrojo, a velocidad</td></tr>
+</table></div>
+
+<div class="lead-section">
+<h3 class="rm-sub">Y después, a fotografiar otra Tierra</h3>
+<p>El siguiente ya tiene nombre: Habitable Worlds Observatory. Sería un telescopio de unos seis metros, pensado para fotografiar planetas como la Tierra y analizar su luz en busca de señales de vida. No antes de los años cuarenta. Lo que el coronógrafo de Roman demuestre ahora (qué contraste se puede mantener, qué tan estable es la óptica, cuánto cuesta limpiar la luz de una estrella) se convertirá en requisitos para ese observatorio. Roman es una misión completa y, al mismo tiempo, el ensayo de la próxima.</p>
+</div>
+
+<div class="quote-official"><div class="quote-official-inner"><p class="quote-official-label">// Declaración oficial · NASA · 7 diciembre 2026</p>
+<p>«El equipo de Roman construyó algo extraordinario, y estas imágenes iniciales son la primera prueba de lo que puede hacer. Lo que vemos hoy es solo el comienzo.»</p>
+<footer>Jared Isaacman, administrador de la NASA · traducción propia</footer></div></div>
+
+<header class="rm-header" id="resumen">
+  <p class="rm-header-kicker">// El resumen</p>
+  <h2>Lo que cambió y lo que no</h2>
+</header>
+<div class="verdict-grid"><div class="verdict-col change"><h4>Lo que ya cambió</h4><ul><li>Hay un telescopio de campo ancho y nitidez tipo Hubble operando en L2</li><li>El coronógrafo de nueva generación funciona en el espacio</li><li>El combustible alcanza, en teoría, para más de dos décadas</li><li>Las primeras imágenes ya se pueden explorar a resolución completa</li></ul></div>
+<div class="verdict-col same"><h4>Lo que aún no cambia</h4><ul><li>La energía oscura sigue sin explicación; Roman aún no mide nada</li><li>Ningún exoplaneta nuevo lleva todavía su firma</li><li>Una Tierra gemela sigue fuera del alcance de su coronógrafo</li><li>El segundo espejo espía sigue guardado y sin misión</li></ul></div>
+</div>
+
+<div class="closing-note"><p>Roman pasó años entre presupuestos que querían cancelarlo y un espejo que nació para mirar hacia la Tierra. Ahora está en L2, mirando hacia afuera con el campo de visión más ambicioso que la NASA ha puesto en el espacio. El 1 de enero empieza el barrido. La primera respuesta no será si hay algo ahí fuera. Será cuánto hay: cuántas galaxias, cuántos planetas y cuánta oscuridad entre ellos. De ese conteo saldrá, o no, física nueva.</p></div>
+
+<header class="rm-header" id="fuentes">
+  <p class="rm-header-kicker">// Fuentes</p>
+  <h2>De dónde salió cada dato</h2>
+</header>
+<div class="sources-mini"><ol>
+<li><strong>NASA</strong> — «NASA Releases First Images From Nancy Grace Roman Space Telescope», comunicado 26-101, 7 de diciembre de 2026, y página de primeras imágenes con las fichas de Carina, Gran Nube de Magallanes, Beta Carinae, Fornax A, Abell 3128, centro galáctico y Orión.</li>
+<li><strong>NASA Science, blog de Roman</strong> — lanzamiento del 30 de agosto de 2026; «Fuel Savings Double Potential Lifetime», 14 de septiembre de 2026; llegada a L2, 11 de diciembre de 2026.</li>
+<li><strong>STScI</strong> — definición de las encuestas centrales y del plano galáctico, y plataforma científica de Roman (20 petabytes, archivo MAST).</li>
+<li><strong>NASA</strong> — sistema terrestre de Roman: 1,4 TB diarios, datos públicos a los pocos días; ficha rápida de la misión (campo, 100.000 exoplanetas por métodos combinados).</li>
+<li><strong>NASA / ESA-Hubble</strong> — biografía de Nancy Grace Roman: primera jefa de Astronomía, «madre del Hubble».</li>
+<li><strong>Scientific American</strong> — cómo un satélite espía se convirtió en el telescopio Roman: la oferta de 2011–2012, los dos conjuntos ópticos y el tercero parcial.</li>
+<li><strong>Documentación de usuario de Roman (IPAC/STScI)</strong> — coronógrafo como demostración tecnológica, unos seis meses de observación y restricciones de apuntamiento.</li>
+<li><strong>The Planetary Society</strong> — contexto de la misión y del equipo científico (McEnery, Rhodes).</li>
+</ol></div>
+
+<div class="see-also"><p class="see-also-label">// Seguir explorando</p><div class="see-also-grid">
+<a href="../articulos.html" class="see-also-card"><p class="see-also-cat">// Mundo Maravilloso</p><p class="see-also-title">Todos los artículos publicados</p></a>
+<a href="https://science.nasa.gov/mission/roman-space-telescope/first-images/" class="see-also-card" target="_blank" rel="noopener"><p class="see-also-cat">// NASA · Fuente primaria</p><p class="see-also-title">Las primeras imágenes de Roman, en el sitio oficial</p></a>
+</div></div>
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-kicker">// Revista de exploración y pensamiento</p>
+        <a href="../" class="footer-logo">Mundo Maravilloso</a>
+        <p class="footer-tagline">Ciencia · Misterio · Fenómenos · Futuro</p>
+        <p class="footer-desc">Una publicación independiente sobre los grandes misterios que la ciencia todavía no ha resuelto.</p>
+        <span class="footer-edition-badge">Ciencia · Astronomía · Actualizado 23 Dic 2026</span>
+      </div>
+      <div class="footer-nav-grid">
+        <div class="footer-nav-col">
+          <p class="footer-nav-col-label">// Artículos</p>
+          <ul class="footer-nav-list">
+            <li><a href="../articulos.html">Todos los artículos</a></li>
+            <li><a href="telescopio-nancy-grace-roman.html" class="active">El telescopio Nancy Grace Roman</a></li>
+            <li><a href="../glosario.html">Glosario</a></li>
+          </ul>
+          <p class="footer-nav-col-label" style="margin-top:1.5rem;">// Publicación</p>
+          <ul class="footer-nav-list">
+            <li><a href="../acerca-de.html">Acerca de</a></li>
+            <li><a href="../contacto.html">Contacto</a></li>
+            <li><a href="../privacidad.html">Privacidad</a></li>
+            <li><a href="../terminos.html">Términos</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-col-label">// Seguimientos</p>
+          <ul class="footer-nav-list">
+            <li><a href="../seguimientos/3i-atlas.html">3I/ATLAS</a></li>
+            <li><a href="../seguimientos/uap.html">UAP WATCH</a></li>
+            <li><a href="../seguimientos/pursue-releases.html">PURSUE RELEASES</a></li>
+            <li><a href="../seguimientos/voyager-1.html">VOYAGER 1</a></li>
+            <li><a href="../seguimientos/hitos-medicos.html">HITOS MÉDICOS</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <p class="footer-nav-col-label">// Síguenos</p>
+          <div class="footer-social-links">
+            <a href="https://www.facebook.com/revistamundo" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M16 8a8 8 0 1 0-9.25 7.9v-5.6H4.9V8h1.85V6.4c0-1.83 1.09-2.84 2.76-2.84.8 0 1.64.14 1.64.14v1.8h-.92c-.91 0-1.19.56-1.19 1.14V8h2.03l-.32 2.3H9.04v5.6A8 8 0 0 0 16 8z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/mundo.m.mag/" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M4.7 0h6.6A4.7 4.7 0 0 1 16 4.7v6.6a4.7 4.7 0 0 1-4.7 4.7H4.7A4.7 4.7 0 0 1 0 11.3V4.7A4.7 4.7 0 0 1 4.7 0zm-.15 1.5A3.05 3.05 0 0 0 1.5 4.55v6.9a3.05 3.05 0 0 0 3.05 3.05h6.9a3.05 3.05 0 0 0 3.05-3.05v-6.9A3.05 3.05 0 0 0 11.45 1.5h-6.9zM8 4.1a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 0 1 0-7.8zm0 1.5a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8zm4.05-2.65a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9z"/></svg>
+            </a>
+            <a href="https://x.com/uap_mag" aria-label="X (Twitter)" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M12.6 1h2.45L9.95 6.91 15.7 15h-4.5l-3.52-4.6L3.7 15H1.25l5.4-6.18L1.15 1h4.62l3.19 4.22L12.6 1zm-.86 12.6h1.36L4.32 2.32H2.86l8.88 11.28z"/></svg>
+            </a>
+            <a href="https://substack.com/@mundomag" aria-label="Substack" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16"><path d="M1.5 1.5h13v2.3h-13V1.5zm0 4.1h13v2.1h-13V5.6zm0 4.1 6.5 5.8 6.5-5.8H1.5z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">Mundo Maravilloso · Hecho en El Salvador · 2026</p>
+      <p class="footer-signal">// Artículo · telescopio-nancy-grace-roman</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('navDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(){
+    var isOpen = drawer.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.1/openseadragon.min.js"></script>
+<script src="imagenes.js"></script>
+<script>
+(function () {
+  var NOMBRES = { "Galactic Center": "Centro galáctico", "Orion Nebula": "Nebulosa de Orión",
+                  "Abell 3128": "Cúmulo Abell 3128", "Fornax A": "Galaxia Fornax A" };
+  var fotos = window.ROMAN || [], grilla = document.getElementById("rg-grilla"),
+      pie = document.getElementById("rg-pie");
+  if (!fotos.length) { pie.textContent = "// Falta imagenes.js: ejecuta actualizar.py"; return; }
+  var visor = OpenSeadragon({
+    id: "rg-visor",
+    prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.1/images/",
+    showNavigator: true, showNavigationControl: false,
+    gestureSettingsMouse: { scrollToZoom: false }
+  });
+  function abrir(i) {
+    var f = fotos[i], titulo = NOMBRES[f.titulo] || f.titulo;
+    visor.open({ Image: { xmlns: "http://schemas.microsoft.com/deepzoom/2008", Url: f.teselas,
+      Format: f.formato, Overlap: f.solape, TileSize: f.tesela,
+      Size: { Width: f.ancho, Height: f.alto } } });
+    pie.textContent = "// Foto: NASA, STScI, Caltech/IPAC · " + titulo + " · " +
+      Number(f.ancho).toLocaleString("es") + " × " + Number(f.alto).toLocaleString("es") + " px · ";
+    var a = document.createElement("a");
+    a.href = f.pagina; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Ficha en NASA";
+    pie.appendChild(a);
+    [].forEach.call(grilla.children, function (b, n) { b.setAttribute("aria-pressed", n === i); });
+  }
+  fotos.forEach(function (f, i) {
+    var b = document.createElement("button"), img = new Image(), t = document.createElement("span");
+    b.type = "button"; img.loading = "lazy"; img.src = f.mini;
+    img.alt = NOMBRES[f.titulo] || f.titulo; t.textContent = img.alt;
+    b.appendChild(img); b.appendChild(t);
+    b.onclick = function () { abrir(i); document.getElementById("rg-visor").scrollIntoView({ behavior: "smooth", block: "nearest" }); };
+    grilla.appendChild(b);
+  });
+  document.getElementById("rg-mas").onclick = function () { visor.viewport.zoomBy(1.6); visor.viewport.applyConstraints(); };
+  document.getElementById("rg-menos").onclick = function () { visor.viewport.zoomBy(0.625); visor.viewport.applyConstraints(); };
+  document.getElementById("rg-casa").onclick = function () { visor.viewport.goHome(); };
+  document.getElementById("rg-pantalla").onclick = function () { visor.setFullScreen(true); };
+  abrir(0);
+})();
+</script>
+</body>
+</html>
+
