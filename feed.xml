@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:19:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:19:43 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Roman: el telescopio que heredó un espejo espía</title>
+      <link>https://mundomag.fyi/articulos/telescopio-nancy-grace-roman.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/telescopio-nancy-grace-roman.html</guid>
+      <description>El Nancy Grace Roman ya está en L2 y publicó sus primeras imágenes. Su origen como espejo de reconocimiento, las cuatro encuestas que empiezan el 1 de enero de 2027, el balance entre lo prometido y lo alcanzado, y una…</description>
+      <category>ciencia</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Comprar más días: la carrera por rejuvenecer células y alargar la vida</title>
       <link>https://mundomag.fyi/articulos/Comprar-Mas-Dias-Longevidad-Rejuvenecimiento-Celular.html</link>
@@ -236,14 +244,6 @@
       <link>https://mundomag.fyi/articulos/torio-energia-nuclear.html</link>
       <guid isPermaLink="true">https://mundomag.fyi/articulos/torio-energia-nuclear.html</guid>
       <description>China e India apuestan por el torio como combustible nuclear del futuro: más abundante que el uranio, más seguro y con residuos de menor vida media.</description>
-      <category>ciencia</category>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tunguska 1908</title>
-      <link>https://mundomag.fyi/articulos/tunguska-evento-1908.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/tunguska-evento-1908.html</guid>
-      <description>Una explosión aérea devastó 2,000 km² de bosque siberiano. Nuevos datos geoquímicos reescriben el mayor impacto cósmico.</description>
       <category>ciencia</category>
       <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
     </item>

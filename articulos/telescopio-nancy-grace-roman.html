@@ -380,6 +380,33 @@ actualizado: 2026-12-23 — primeras imágenes (7 dic), llegada a L2 (8 dic), í
     .rm-sub::before{content:"";flex:none;width:22px;height:2px;background:var(--gold)}
     .lead-section .rm-sub:first-child{margin-top:.4rem}
   </style>
+<style id="footer-social-css">
+.footer-social-links { display: flex; gap: 0.85rem; margin-top: 0.6rem; }
+.footer-social-links a {
+  width: 30px; height: 30px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border, #2a2a2e);
+  border-radius: 50%;
+  color: var(--muted, #7a7a82);
+  transition: color 0.2s, border-color 0.2s;
+}
+.footer-social-links a:hover { color: var(--gold, #c9a24b); border-color: var(--gold, #c9a24b); }
+.footer-social-links svg { width: 14px; height: 14px; fill: currentColor; }
+
+/* Pie en una sola fila (solo en pantallas anchas) */
+@media (min-width: 900px) {
+  .site-footer .footer-top {
+    grid-template-columns: minmax(0, 1.3fr) max-content minmax(0, 2fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+  .site-footer .footer-top .footer-nav-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+</style>
 </head>
 <body>
 <!-- ══════════ NAV ══════════ -->
@@ -394,11 +421,14 @@ actualizado: 2026-12-23 — primeras imágenes (7 dic), llegada a L2 (8 dic), í
       <a href="../seguimientos/pursue-releases.html" class="site-nav-link">PURSUE</a>
       <a href="../seguimientos/voyager-1.html" class="site-nav-link">VOYAGER 1</a>
       <a href="../seguimientos/hitos-medicos.html" class="site-nav-link">HITOS MÉDICOS</a>
+      <a href="../seguimientos/catalogo-sistema-solar.html" class="site-nav-link" data-nuevo>SISTEMA SOLAR</a>
       <a href="../glosario.html" class="site-nav-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
     </div>
     <button class="site-nav-hamburger" id="navHamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDrawer">
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-        <line x1="2" y1="5" x2="18" y2="5"/><line x1="2" y1="10" x2="18" y2="10"/><line x1="2" y1="15" x2="18" y2="15"/>
+        <line x1="2" y1="5" x2="18" y2="5"/>
+        <line x1="2" y1="10" x2="18" y2="10"/>
+        <line x1="2" y1="15" x2="18" y2="15"/>
       </svg>
     </button>
   </div>
@@ -409,6 +439,7 @@ actualizado: 2026-12-23 — primeras imágenes (7 dic), llegada a L2 (8 dic), í
     <a href="../seguimientos/pursue-releases.html" class="drawer-link">PURSUE</a>
     <a href="../seguimientos/voyager-1.html" class="drawer-link">VOYAGER 1</a>
     <a href="../seguimientos/hitos-medicos.html" class="drawer-link">HITOS MÉDICOS</a>
+    <a href="../seguimientos/catalogo-sistema-solar.html" class="drawer-link" data-nuevo>SISTEMA SOLAR</a>
     <a href="../glosario.html" class="drawer-link"><span class="nav-dot"></span>&nbsp;Glosario</a>
   </div>
 </nav>
@@ -707,6 +738,20 @@ actualizado: 2026-12-23 — primeras imágenes (7 dic), llegada a L2 (8 dic), í
         <p class="footer-desc">Una publicación independiente sobre los grandes misterios que la ciencia todavía no ha resuelto.</p>
         <span class="footer-edition-badge">Ciencia · Astronomía · Actualizado 23 Dic 2026</span>
       </div>
+      <div class="footer-social">
+        <p class="footer-nav-col-label">// Síguenos</p>
+        <div class="footer-social-links">
+          <a href="https://www.facebook.com/revistamundo" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16"><path d="M16 8a8 8 0 1 0-9.25 7.9v-5.6H4.9V8h1.85V6.4c0-1.83 1.09-2.84 2.76-2.84.8 0 1.64.14 1.64.14v1.8h-.92c-.91 0-1.19.56-1.19 1.14V8h2.03l-.32 2.3H9.04v5.6A8 8 0 0 0 16 8z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/mundo.m.mag/" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16"><path d="M4.7 0h6.6A4.7 4.7 0 0 1 16 4.7v6.6a4.7 4.7 0 0 1-4.7 4.7H4.7A4.7 4.7 0 0 1 0 11.3V4.7A4.7 4.7 0 0 1 4.7 0zm-.15 1.5A3.05 3.05 0 0 0 1.5 4.55v6.9a3.05 3.05 0 0 0 3.05 3.05h6.9a3.05 3.05 0 0 0 3.05-3.05v-6.9A3.05 3.05 0 0 0 11.45 1.5h-6.9zM8 4.1a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 0 1 0-7.8zm0 1.5a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8zm4.05-2.65a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9z"/></svg>
+          </a>
+          <a href="https://x.com/uap_mag" aria-label="X (Twitter)" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16"><path d="M12.6 1h2.45L9.95 6.91 15.7 15h-4.5l-3.52-4.6L3.7 15H1.25l5.4-6.18L1.15 1h4.62l3.19 4.22L12.6 1zm-.86 12.6h1.36L4.32 2.32H2.86l8.88 11.28z"/></svg>
+          </a>
+        </div>
+      </div>
       <div class="footer-nav-grid">
         <div class="footer-nav-col">
           <p class="footer-nav-col-label">// Artículos</p>
@@ -732,23 +777,6 @@ actualizado: 2026-12-23 — primeras imágenes (7 dic), llegada a L2 (8 dic), í
             <li><a href="../seguimientos/voyager-1.html">VOYAGER 1</a></li>
             <li><a href="../seguimientos/hitos-medicos.html">HITOS MÉDICOS</a></li>
           </ul>
-        </div>
-        <div class="footer-nav-col">
-          <p class="footer-nav-col-label">// Síguenos</p>
-          <div class="footer-social-links">
-            <a href="https://www.facebook.com/revistamundo" aria-label="Facebook" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16"><path d="M16 8a8 8 0 1 0-9.25 7.9v-5.6H4.9V8h1.85V6.4c0-1.83 1.09-2.84 2.76-2.84.8 0 1.64.14 1.64.14v1.8h-.92c-.91 0-1.19.56-1.19 1.14V8h2.03l-.32 2.3H9.04v5.6A8 8 0 0 0 16 8z"/></svg>
-            </a>
-            <a href="https://www.instagram.com/mundo.m.mag/" aria-label="Instagram" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16"><path d="M4.7 0h6.6A4.7 4.7 0 0 1 16 4.7v6.6a4.7 4.7 0 0 1-4.7 4.7H4.7A4.7 4.7 0 0 1 0 11.3V4.7A4.7 4.7 0 0 1 4.7 0zm-.15 1.5A3.05 3.05 0 0 0 1.5 4.55v6.9a3.05 3.05 0 0 0 3.05 3.05h6.9a3.05 3.05 0 0 0 3.05-3.05v-6.9A3.05 3.05 0 0 0 11.45 1.5h-6.9zM8 4.1a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 0 1 0-7.8zm0 1.5a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8zm4.05-2.65a.95.95 0 1 1 0 1.9.95.95 0 0 1 0-1.9z"/></svg>
-            </a>
-            <a href="https://x.com/uap_mag" aria-label="X (Twitter)" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16"><path d="M12.6 1h2.45L9.95 6.91 15.7 15h-4.5l-3.52-4.6L3.7 15H1.25l5.4-6.18L1.15 1h4.62l3.19 4.22L12.6 1zm-.86 12.6h1.36L4.32 2.32H2.86l8.88 11.28z"/></svg>
-            </a>
-            <a href="https://substack.com/@mundomag" aria-label="Substack" target="_blank" rel="noopener">
-              <svg viewBox="0 0 16 16"><path d="M1.5 1.5h13v2.3h-13V1.5zm0 4.1h13v2.1h-13V5.6zm0 4.1 6.5 5.8 6.5-5.8H1.5z"/></svg>
-            </a>
-          </div>
         </div>
       </div>
     </div>
