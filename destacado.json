@@ -1,5 +1,13 @@
 [
  {
+   "titulo": "Roman: El gran retrato del cielo",
+    "descripcion": "Hay fotos que se miran y fotos en las que uno se pierde. La que el telescopio Nancy Grace Roman tomó del centro de la Vía Láctea es de las segundas: unos 10.500 millones de píxeles, tantos que harían falta más de mil pantallas 4K para verla entera a tamaño real.",
+    "categoria": "ciencia",
+    "fecha": "23 dic 2026",
+    "imagen": "articulos/hero/roman-hero.jpg",
+    "url": "articulos/telescopio-nancy-grace-roman.html"
+    },
+ {
 
    "titulo": "Comprar más días: la carrera por rejuvenecer células y alargar la vida",
     "descripcion": "Reprogramación parcial, rapamicina, Altos Labs, Retro Biosciences y el primer ensayo humano de rejuvenecimiento celular.",
@@ -16,16 +24,6 @@
     "fecha": "16 dic 2026",
     "imagen": "articulos/hero/9rel.jpg",
     "url": "articulos/pursue-release-09-la-tanda-del-verano-de-1952.html"
-  
-  },
- 
- {
-   "titulo": "J. J. Benítez y Gog: no es una profecía, sino una advertencia",
-    "descripcion": "Un recorrido por el libro Gog (2018), las declaraciones de J. J. Benítez sobre agosto de 2027, el mecanismo de la verdad disfrazada de mentira y el debate entre creadores, entrevistadores y analistas.",
-    "categoria": "medios-y-desinformacion",
-    "fecha": "04 dic 2026",
-    "imagen": "articulos/hero/gog.jpg",
-    "url": "articulos/jj-benitez-gog-advertencia-desinformacion.html"
   
   }
 ]
