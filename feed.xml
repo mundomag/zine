@@ -5,8 +5,16 @@
     <link>https://mundomag.fyi/</link>
     <description>Ciencia, misterio, fenómenos y futuro — revista digital independiente.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:50:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:28:07 +0000</lastBuildDate>
     <atom:link href="https://mundomag.fyi/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>El efecto Mandela: memorias probables</title>
+      <link>https://mundomag.fyi/articulos/Efecto-Mandela.html</link>
+      <guid isPermaLink="true">https://mundomag.fyi/articulos/Efecto-Mandela.html</guid>
+      <description>Qué es el efecto Mandela: casos, teorías, CERN, multiverso y lo que dice la psicología de la memoria.</description>
+      <category>fenomenos</category>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Roman: el telescopio que heredó un espejo espía</title>
       <link>https://mundomag.fyi/articulos/telescopio-nancy-grace-roman.html</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://mundomag.fyi/articulos/observador-ed3.html</guid>
       <description>Columna de opinión sobre el documento australiano de 1971: solo vimos la punta del iceberg de un encubrimiento metódico que dura décadas.</description>
       <category>columna</category>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El Torio: El Combustible Nuclear del Futuro</title>
-      <link>https://mundomag.fyi/articulos/torio-energia-nuclear.html</link>
-      <guid isPermaLink="true">https://mundomag.fyi/articulos/torio-energia-nuclear.html</guid>
-      <description>China e India apuestan por el torio como combustible nuclear del futuro: más abundante que el uranio, más seguro y con residuos de menor vida media.</description>
-      <category>ciencia</category>
       <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

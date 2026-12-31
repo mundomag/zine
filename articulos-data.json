@@ -8,6 +8,14 @@
     "imagen": "articulos/hero/comprar-mas-dias.jpg"
   },
   {
+    "slug": "Efecto-Mandela",
+    "titulo": "El efecto Mandela: memorias probables",
+    "resumen": "Qué es el efecto Mandela: casos, teorías, CERN, multiverso y lo que dice la psicología de la memoria.",
+    "categoria": "fenomenos",
+    "fecha": "2026-12-31",
+    "imagen": "articulos/hero/efecto-mandela-hero.jpg"
+  },
+  {
     "slug": "antartida-parte-1",
     "titulo": "Antártida: Lo Que No Se Dice (Parte I)",
     "resumen": "Visitas de alto nivel sin explicación en 2016, el detector IceCube, el testimonio del contratista de Raytheon y los archivos desclasificados. La primera mitad de la investigación sobre los secretos de la Antártida.",
