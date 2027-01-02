@@ -941,8 +941,252 @@
   vertical-align: middle;
 }
 </style>
+<style>
+/* ── HERO ESPECIAL GUIZA (sobre la portada) ── */
+.mm-guiza {
+  position: relative; isolation: isolate;
+  display: flex; align-items: flex-end;
+  min-height: min(760px, calc(100vh - 72px));
+  min-height: min(760px, calc(100svh - 72px));
+  background: #0d0d0f;
+  border-bottom: 2px solid var(--gold);
+}
+.mm-guiza-img {
+  position: absolute; inset: 0; z-index: -2;
+  width: 100%; height: 100%; object-fit: cover; object-position: center;
+}
+.mm-guiza::after {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(13,13,15,.88) 0%, rgba(13,13,15,.55) 45%, rgba(13,13,15,0) 75%),
+    linear-gradient(0deg, rgba(13,13,15,.92) 0%, rgba(13,13,15,0) 55%);
+}
+.mm-guiza-inner { width: 100%; max-width: 1400px; margin: 0 auto; padding: 5rem 3rem 2.5rem; }
+.mm-guiza-kicker { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 1rem; color: var(--gold-light); }
+.mm-guiza-title {
+  font-family: 'Audiowide', system-ui, sans-serif; font-weight: 400;
+  font-size: clamp(3.4rem, 12vw, 9rem); line-height: 1; letter-spacing: .04em;
+  color: var(--paper); margin: .35rem 0 1rem;
+}
+.mm-guiza-lead { max-width: 34rem; font-size: 1.15rem; line-height: 1.6; color: var(--paper); }
+.mm-guiza-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.mm-guiza-btn {
+  display: inline-block; padding: .85rem 1.6rem;
+  font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 1rem; font-weight: 600;
+  text-decoration: none; border: 1px solid var(--gold); border-radius: 2px;
+  color: var(--paper); background: rgba(13,13,15,.55);
+  transition: background-color .2s, color .2s;
+}
+.mm-guiza-btn:hover { background: rgba(201,168,76,.22); }
+.mm-guiza-btn.principal { background: var(--gold); color: var(--ink); }
+.mm-guiza-btn.principal:hover { background: var(--gold-light); }
+.mm-guiza a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+.mm-guiza-foot {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+  margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border);
+  font-family: 'Space Grotesk', system-ui, sans-serif; font-size: .85rem;
+}
+.mm-guiza-foot a { color: var(--gold-light); text-underline-offset: 4px; }
+.mm-guiza-foot span { color: #b9b4aa; }
+@media (max-width: 700px) {
+  .mm-guiza { display: block; min-height: 0; }
+  .mm-guiza-img { position: static; display: block; height: 42svh; min-height: 240px; }
+  .mm-guiza::after { display: none; }
+  .mm-guiza-inner { padding: 1.5rem 1.25rem 1.5rem; }
+  .mm-guiza-btn { flex: 1 1 100%; text-align: center; }
+}
+
+/* Texto a la derecha para dejar libre el rostro de la Esfinge */
+button.mm-guiza-btn { cursor: pointer; line-height: inherit; }
+@media (min-width: 701px) {
+  .mm-guiza::after {
+    background:
+      linear-gradient(270deg, rgba(13,13,15,.9) 0%, rgba(13,13,15,.6) 35%, rgba(13,13,15,0) 65%),
+      linear-gradient(0deg, rgba(13,13,15,.8) 0%, rgba(13,13,15,0) 35%);
+  }
+  .mm-guiza-kicker, .mm-guiza-title, .mm-guiza-lead, .mm-guiza-actions { margin-left: auto; max-width: 30rem; }
+  .mm-guiza-title { font-size: clamp(3.4rem, 8vw, 6.5rem); }
+}
+/* Alto según la proporción del video: no se recorta arriba ni abajo */
+@media (min-width: 701px) {
+  .mm-guiza { min-height: max(600px, 56.25vw); align-items: center; }
+  .mm-guiza-img { object-position: center top; }
+}
+/* Logo oficial, igual que en la cabecera del sitio */
+.mm-guiza-logo {
+  font-family: 'Audiowide', system-ui, sans-serif; font-size: clamp(1.25rem, 2.2vw, 1.9rem);
+  line-height: 1.2; letter-spacing: .04em; color: var(--gold);
+  text-shadow: 0 2px 10px rgba(0,0,0,.85); margin-bottom: .25rem;
+}
+@media (min-width: 701px) { .mm-guiza-logo { margin-left: auto; max-width: 30rem; } }
+.mm-guiza .mm-guiza-kicker { color: #fff; text-transform: uppercase; letter-spacing: .12em; font-size: .9rem; margin-top: .9rem; }
+.mm-guiza-datos {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; list-style: none;
+  margin-bottom: 1.25rem; padding: .85rem 0;
+  border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+}
+.mm-guiza-datos strong { display: block; font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 1.35rem; color: var(--gold-light); line-height: 1.2; white-space: nowrap; }
+.mm-guiza-datos span { display: block; font-size: .85rem; line-height: 1.35; color: var(--paper); }
+@media (min-width: 701px) { .mm-guiza-datos { margin-left: auto; max-width: 30rem; } }
+@media (max-width: 420px) { .mm-guiza-datos { gap: .6rem; } .mm-guiza-datos strong { font-size: 1.05rem; } }
+/* Grilla discreta de cifras */
+.mm-guiza-datos { grid-template-columns: repeat(4, 1fr); gap: 0; padding: 0; margin-bottom: 1.1rem; border: 0; }
+.mm-guiza-datos li { padding: .45rem .55rem; border: 1px solid var(--border); margin: 0 -1px -1px 0; background: rgba(13,13,15,.35); }
+.mm-guiza-datos strong { font-size: .95rem; font-weight: 600; }
+.mm-guiza-datos span { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: .68rem; line-height: 1.3; color: #b9b4aa; }
+@media (max-width: 420px) {
+  .mm-guiza-datos { grid-template-columns: repeat(2, 1fr); gap: 0; }
+  .mm-guiza-datos strong { font-size: .95rem; }
+}
+.mm-guiza-creditos { margin-top: 1rem; font-family: 'Space Grotesk', system-ui, sans-serif; font-size: .68rem; font-weight: 300; line-height: 1.5; color: rgba(245,240,232,.55); }
+.mm-guiza-creditos a { color: inherit; }
+@media (min-width: 701px) { .mm-guiza-creditos { margin-left: auto; max-width: 30rem; } }
+/* Rotador de cifras: los cuatro grupos ocupan la misma celda para que no salte la página */
+.mm-guiza-rotador { margin-bottom: 1rem; }
+.mm-guiza-grupos { display: grid; }
+.mm-guiza-grupos .mm-guiza-datos { grid-area: 1 / 1; margin-bottom: 0; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .5s, transform .5s, visibility .5s; }
+.mm-guiza-grupos .mm-guiza-datos.activo { opacity: 1; visibility: visible; transform: none; }
+.mm-guiza-puntos { display: flex; gap: .15rem; margin-top: .25rem; }
+.mm-guiza-puntos button { width: 30px; height: 24px; border: 0; background: none; cursor: pointer; }
+.mm-guiza-puntos button::before { content: ''; display: block; height: 2px; background: rgba(245,240,232,.25); }
+.mm-guiza-puntos button[aria-pressed="true"]::before { background: var(--gold); }
+.mm-guiza-puntos button:focus-visible { outline: 2px solid var(--cyan); }
+@media (min-width: 701px) { .mm-guiza-rotador { margin-left: auto; max-width: 30rem; } }
+@media (prefers-reduced-motion: reduce) { .mm-guiza-grupos .mm-guiza-datos { transition: none; transform: none; } }
+</style>
 </head>
 <body>
+
+  <!-- HERO ESPECIAL GUIZA: inicio (para retirarlo, borrar hasta "fin") -->
+  <section class="mm-guiza" aria-labelledby="mmGuizaTitulo">
+    <video class="mm-guiza-img" id="mmGuizaVideo" autoplay muted loop playsinline preload="metadata"
+           poster="guiza/video/hero-portada.jpg" aria-hidden="true">
+      <source src="guiza/video/hero-portada.mp4" type="video/mp4">
+    </video>
+    <div class="mm-guiza-inner">
+      <p class="mm-guiza-logo">MUNDO MARAVILLOSO</p>
+      <p class="mm-guiza-kicker">presenta documental especial:</p>
+      <h2 class="mm-guiza-title" id="mmGuizaTitulo">GUIZA</h2>
+      <div class="mm-guiza-rotador" id="mmGuizaRotador">
+        <div class="mm-guiza-grupos">
+          <ul class="mm-guiza-datos activo">
+            <li><strong>146,6 m</strong><span>altura original de la Gran Pirámide</span></li>
+            <li><strong>230,3 m</strong><span>por lado en la base de Keops</span></li>
+            <li><strong>≈2,3 M</strong><span>de bloques estimados</span></li>
+            <li><strong>&lt;0,1°</strong><span>de error en su orientación</span></li>
+          </ul>
+          <ul class="mm-guiza-datos">
+            <li><strong>4.500</strong><span>años de historia, aprox.</span></li>
+            <li><strong>3</strong><span>reyes: Keops, Kefrén y Micerinos</span></li>
+            <li><strong>IV</strong><span>dinastía, la de las tres pirámides</span></li>
+            <li><strong>1</strong><span>diario de obra, el del capataz Merer</span></li>
+          </ul>
+          <ul class="mm-guiza-datos">
+            <li><strong>30 m</strong><span>o más mide el gran vacío</span></li>
+            <li><strong>2017</strong><span>año en que se detectó el vacío</span></li>
+            <li><strong>2023</strong><span>se confirma el corredor norte</span></li>
+            <li><strong>4</strong><span>capítulos dedicados a la ciencia</span></li>
+          </ul>
+          <ul class="mm-guiza-datos">
+            <li><strong>19</strong><span>capítulos</span></li>
+            <li><strong>13</strong><span>capítulos de historia</span></li>
+            <li><strong>3</strong><span>rutas de lectura</span></li>
+            <li><strong>1922</strong><span>hallazgo de la tumba de Tutankamón</span></li>
+          </ul>
+        </div>
+        <div class="mm-guiza-puntos">
+          <button type="button" aria-label="Ver cifras, grupo 1 de 4" aria-pressed="true"></button>
+          <button type="button" aria-label="Ver cifras, grupo 2 de 4" aria-pressed="false"></button>
+          <button type="button" aria-label="Ver cifras, grupo 3 de 4" aria-pressed="false"></button>
+          <button type="button" aria-label="Ver cifras, grupo 4 de 4" aria-pressed="false"></button>
+        </div>
+      </div>
+      <p class="mm-guiza-lead">Hace unos 4.500 años, tres reyes levantaron en la meseta de Guiza algunas de las tumbas más grandes que se conocen. Desde entonces han sido saqueadas, medidas, excavadas y discutidas. Hoy la ciencia las explora con muones que llegan del cosmos y ha detectado espacios cuya función aún se desconoce. En diecinueve capítulos, con sus fuentes, recorremos la historia, la ciencia y los mitos que rodean a las pirámides y la Esfinge.</p>
+      <div class="mm-guiza-actions">
+        <a class="mm-guiza-btn principal" href="guiza/capitulo-01.html">Empezar a leer</a>
+        <button class="mm-guiza-btn mm-guiza-sonido" id="mmGuizaSonido" type="button" aria-pressed="false">Activar sonido</button>
+        <audio id="mmGuizaAudio" src="guiza/audio/ambiente-portada.mp3" preload="none" loop></audio>
+      </div>
+      <p class="mm-guiza-creditos">© 2027 Mundo Maravilloso. Una creación de Gerardo Ventura. Hecho en El Salvador. Video ilustrativo. Las fuentes figuran al final de cada capítulo. El uso de este sitio está sujeto a los <a href="terminos.html">términos</a> y a la <a href="privacidad.html">política de privacidad</a>.</p>
+      <div class="mm-guiza-foot">
+        <a href="#portada">Seguir a la portada</a>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function () {
+    var hero = document.querySelector('.mm-guiza'),
+        video = document.getElementById('mmGuizaVideo'),
+        audio = document.getElementById('mmGuizaAudio'),
+        boton = document.getElementById('mmGuizaSonido'),
+        quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        quiereSonido = false;
+
+    if (quieto) { video.removeAttribute('autoplay'); video.pause(); }
+
+    function pintar(texto) {
+      boton.textContent = texto;
+      boton.setAttribute('aria-pressed', String(quiereSonido));
+    }
+    function sonar() {
+      pintar('Cargando sonido…');
+      audio.play().then(function () {
+        if (quiereSonido) pintar('Silenciar');
+      }).catch(function (e) {
+        if (e.name === 'AbortError') return;
+        quiereSonido = false;
+        pintar('No se pudo cargar. Reintentar');
+        audio.load();
+      });
+    }
+    boton.addEventListener('click', function () {
+      quiereSonido = !quiereSonido;
+      if (quiereSonido) sonar();
+      else { audio.pause(); pintar('Activar sonido'); }
+    });
+
+    /* Pausa video y audio cuando el hero sale de la pantalla */
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entradas) {
+        var visible = entradas[entradas.length - 1].isIntersecting;
+        if (!visible) { video.pause(); audio.pause(); return; }
+        if (!quieto) video.play().catch(function () {});
+        if (quiereSonido && audio.paused) sonar();
+      }).observe(hero);
+    }
+  })();
+  </script>
+  <script>
+  (function () {
+    var caja = document.getElementById('mmGuizaRotador'),
+        grupos = caja.querySelectorAll('.mm-guiza-datos'),
+        puntos = caja.querySelectorAll('.mm-guiza-puntos button'),
+        actual = 0, reloj = null;
+
+    function mostrar(i) {
+      actual = i;
+      for (var k = 0; k < grupos.length; k++) {
+        grupos[k].classList.toggle('activo', k === i);
+        puntos[k].setAttribute('aria-pressed', String(k === i));
+      }
+    }
+    function parar() { clearInterval(reloj); }
+    function seguir() {
+      parar();
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      reloj = setInterval(function () { mostrar((actual + 1) % grupos.length); }, 6000);
+    }
+    Array.prototype.forEach.call(puntos, function (b, i) {
+      b.addEventListener('click', function () { mostrar(i); seguir(); });
+    });
+    caja.addEventListener('mouseenter', parar);
+    caja.addEventListener('mouseleave', seguir);
+    seguir();
+  })();
+  </script>
+  <!-- HERO ESPECIAL GUIZA: fin -->
+  <div id="portada"></div>
+
 
   <!-- MARQUESINA DE AVISOS -->
   <div class="ticker-bar" id="tickerBar">
