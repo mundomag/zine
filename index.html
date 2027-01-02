@@ -1053,7 +1053,24 @@ button.mm-guiza-btn { cursor: pointer; line-height: inherit; }
 .mm-guiza-puntos button:focus-visible { outline: 2px solid var(--cyan); }
 @media (min-width: 701px) { .mm-guiza-rotador { margin-left: auto; max-width: 30rem; } }
 @media (prefers-reduced-motion: reduce) { .mm-guiza-grupos .mm-guiza-datos { transition: none; transform: none; } }
+/* Bloque de texto a la izquierda */
+@media (min-width: 701px) {
+  .mm-guiza::after {
+    background:
+      linear-gradient(90deg, rgba(13,13,15,.92) 0%, rgba(13,13,15,.65) 28%, rgba(13,13,15,0) 55%),
+      linear-gradient(0deg, rgba(13,13,15,.8) 0%, rgba(13,13,15,0) 35%);
+  }
+  .mm-guiza-inner { max-width: none; padding-left: clamp(1.25rem, 3vw, 3rem); }
+  .mm-guiza .mm-guiza-logo, .mm-guiza .mm-guiza-kicker, .mm-guiza .mm-guiza-title, .mm-guiza .mm-guiza-rotador,
+  .mm-guiza .mm-guiza-lead, .mm-guiza .mm-guiza-actions, .mm-guiza .mm-guiza-creditos { margin-left: 0; max-width: 30rem; }
+  .mm-guiza .mm-guiza-datos { margin-left: 0; max-width: none; width: 100%; }
+  .mm-guiza .mm-guiza-logo { font-size: clamp(1.1rem, 1.8vw, 1.7rem); }
+}
+@media (min-width: 701px) and (max-width: 1300px) {
+  .mm-guiza .mm-guiza-datos { grid-template-columns: repeat(4, 1fr); }
+}
 </style>
+<style>.mm-guiza .mm-guiza-logo { margin-bottom: 0; line-height: 1.1; } .mm-guiza .mm-guiza-kicker { margin-top: .1rem; line-height: 1.2; }</style>
 </head>
 <body>
 
